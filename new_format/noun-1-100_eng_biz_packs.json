@@ -2,10 +2,9 @@
   "title": "名詞 Level 1 第 1 組（頁碼 90-91）",
   "active_pack_id": "noun_level1_sec_01_90_91",
   "description": "",
-  "words": [
-    {
+  "words": {
+    "duty": {
       "word": "duty",
-      "word_key": "n1-1-duty",
       "ipa": "[ˈdjutɪ]",
       "class_type": [
         {
@@ -35,9 +34,8 @@
         }
       ]
     },
-    {
+    "policy": {
       "word": "policy",
-      "word_key": "n1-2-policy",
       "ipa": "[ˈpɑləsɪ]",
       "class_type": [
         {
@@ -71,9 +69,8 @@
         }
       ]
     },
-    {
+    "room": {
       "word": "room",
-      "word_key": "n1-3-room",
       "ipa": "[rum]",
       "class_type": [
         {
@@ -107,9 +104,8 @@
         }
       ]
     },
-    {
+    "factor": {
       "word": "factor",
-      "word_key": "n1-4-factor",
       "ipa": "[ˈfæktɚ]",
       "class_type": [
         {
@@ -147,9 +143,8 @@
         }
       ]
     },
-    {
+    "fun": {
       "word": "fun",
-      "word_key": "n1-5-fun",
       "ipa": "[fʌn]",
       "class_type": [
         {
@@ -183,9 +178,8 @@
         }
       ]
     },
-    {
+    "rest": {
       "word": "rest",
-      "word_key": "n1-6-rest",
       "ipa": "[rɛst]",
       "class_type": [
         {
@@ -215,9 +209,8 @@
         }
       ]
     },
-    {
+    "fee": {
       "word": "fee",
-      "word_key": "n1-7-fee",
       "ipa": "[fi]",
       "class_type": [
         {
@@ -247,9 +240,8 @@
         }
       ]
     },
-    {
+    "role": {
       "word": "role",
-      "word_key": "n1-8-role",
       "ipa": "[rol]",
       "class_type": [
         {
@@ -279,9 +271,8 @@
         }
       ]
     },
-    {
+    "decade": {
       "word": "decade",
-      "word_key": "n1-9-decade",
       "ipa": "[ˈdɛked]",
       "class_type": [
         {
@@ -307,9 +298,8 @@
         }
       ]
     },
-    {
+    "delay": {
       "word": "delay",
-      "word_key": "n1-10-delay",
       "ipa": "[dɪˈle]",
       "class_type": [
         {
@@ -339,9 +329,8 @@
         }
       ]
     },
-    {
+    "field": {
       "word": "field",
-      "word_key": "n1-11-field",
       "ipa": "[fild]",
       "class_type": [
         {
@@ -371,9 +360,8 @@
         }
       ]
     },
-    {
+    "public": {
       "word": "public",
-      "word_key": "n1-12-public",
       "ipa": "[ˈpʌblɪk]",
       "class_type": [
         {
@@ -411,9 +399,8 @@
         }
       ]
     },
-    {
+    "quality": {
       "word": "quality",
-      "word_key": "n1-13-quality",
       "ipa": "[ˈkwɑlətɪ]",
       "class_type": [
         {
@@ -451,9 +438,8 @@
         }
       ]
     },
-    {
+    "addition": {
       "word": "addition",
-      "word_key": "n1-14-addition",
       "ipa": "[əˈdɪʃən]",
       "class_type": [
         {
@@ -479,9 +465,8 @@
         }
       ]
     },
-    {
+    "move": {
       "word": "move",
-      "word_key": "n1-15-move",
       "ipa": "[muv]",
       "class_type": [
         {
@@ -511,9 +496,8 @@
         }
       ]
     },
-    {
+    "matter": {
       "word": "matter",
-      "word_key": "n1-16-matter",
       "ipa": "[ˈmætɚ]",
       "class_type": [
         {
@@ -547,9 +531,8 @@
         }
       ]
     },
-    {
+    "stuff": {
       "word": "stuff",
-      "word_key": "n1-17-stuff",
       "ipa": "[stʌf]",
       "class_type": [
         {
@@ -583,9 +566,8 @@
         }
       ]
     },
-    {
+    "line": {
       "word": "line",
-      "word_key": "n1-18-line",
       "ipa": "[laɪn]",
       "class_type": [
         {
@@ -615,9 +597,8 @@
         }
       ]
     },
-    {
+    "unit": {
       "word": "unit",
-      "word_key": "n1-19-unit",
       "ipa": "[ˈjunɪt]",
       "class_type": [
         {
@@ -655,9 +636,8 @@
         }
       ]
     },
-    {
+    "amount": {
       "word": "amount",
-      "word_key": "n1-20-amount",
       "ipa": "[əˈmaʊnt]",
       "class_type": [
         {
@@ -683,9 +663,8 @@
         }
       ]
     },
-    {
+    "deal": {
       "word": "deal",
-      "word_key": "n1-21-deal",
       "ipa": "[dil]",
       "class_type": [
         {
@@ -715,9 +694,8 @@
         }
       ]
     },
-    {
+    "rate": {
       "word": "rate",
-      "word_key": "n1-22-rate",
       "ipa": "[ret]",
       "class_type": [
         {
@@ -755,9 +733,8 @@
         }
       ]
     },
-    {
+    "item": {
       "word": "item",
-      "word_key": "n1-23-item",
       "ipa": "[ˈaɪtəm]",
       "class_type": [
         {
@@ -787,9 +764,8 @@
         }
       ]
     },
-    {
+    "demand": {
       "word": "demand",
-      "word_key": "n1-24-demand",
       "ipa": "[dɪˈmænd]",
       "class_type": [
         {
@@ -819,9 +795,8 @@
         }
       ]
     },
-    {
+    "manner": {
       "word": "manner",
-      "word_key": "n1-25-manner",
       "ipa": "[ˈmænɚ]",
       "class_type": [
         {
@@ -855,9 +830,8 @@
         }
       ]
     },
-    {
+    "content": {
       "word": "content",
-      "word_key": "n1-26-content",
       "ipa": "[ˈkɑntɛnt]",
       "class_type": [
         {
@@ -891,9 +865,8 @@
         }
       ]
     },
-    {
+    "element": {
       "word": "element",
-      "word_key": "n1-27-element",
       "ipa": "[ˈɛləmənt]",
       "class_type": [
         {
@@ -927,9 +900,8 @@
         }
       ]
     },
-    {
+    "view": {
       "word": "view",
-      "word_key": "n1-28-view",
       "ipa": "[vju]",
       "class_type": [
         {
@@ -959,9 +931,8 @@
         }
       ]
     },
-    {
+    "review": {
       "word": "review",
-      "word_key": "n1-29-review",
       "ipa": "[rɪˈvju]",
       "class_type": [
         {
@@ -999,9 +970,8 @@
         }
       ]
     },
-    {
+    "aim": {
       "word": "aim",
-      "word_key": "n1-30-aim",
       "ipa": "[em]",
       "class_type": [
         {
@@ -1031,9 +1001,8 @@
         }
       ]
     },
-    {
+    "generation": {
       "word": "generation",
-      "word_key": "n1-31-generation",
       "ipa": "[ˌdʒɛnəˈreʃən]",
       "class_type": [
         {
@@ -1059,9 +1028,8 @@
         }
       ]
     },
-    {
+    "fair": {
       "word": "fair",
-      "word_key": "n1-32-fair",
       "ipa": "[fɛr]",
       "class_type": [
         {
@@ -1099,9 +1067,8 @@
         }
       ]
     },
-    {
+    "condition": {
       "word": "condition",
-      "word_key": "n1-33-condition",
       "ipa": "[kənˈdɪʃən]",
       "class_type": [
         {
@@ -1131,9 +1098,8 @@
         }
       ]
     },
-    {
+    "state": {
       "word": "state",
-      "word_key": "n1-34-state",
       "ipa": "[stet]",
       "class_type": [
         {
@@ -1163,9 +1129,8 @@
         }
       ]
     },
-    {
+    "mind": {
       "word": "mind",
-      "word_key": "n1-35-mind",
       "ipa": "[maɪnd]",
       "class_type": [
         {
@@ -1199,9 +1164,8 @@
         }
       ]
     },
-    {
+    "tip": {
       "word": "tip",
-      "word_key": "n1-36-tip",
       "ipa": "[tɪp]",
       "class_type": [
         {
@@ -1235,9 +1199,8 @@
         }
       ]
     },
-    {
+    "benefit": {
       "word": "benefit",
-      "word_key": "n1-37-benefit",
       "ipa": "[ˈbɛnəfɪt]",
       "class_type": [
         {
@@ -1267,9 +1230,8 @@
         }
       ]
     },
-    {
+    "operation": {
       "word": "operation",
-      "word_key": "n1-38-operation",
       "ipa": "[ˌɑpəˈreʃən]",
       "class_type": [
         {
@@ -1303,9 +1265,8 @@
         }
       ]
     },
-    {
+    "cooperation": {
       "word": "cooperation",
-      "word_key": "n1-39-cooperation",
       "ipa": "[koˌɑpəˈreʃən]",
       "class_type": [
         {
@@ -1331,9 +1292,8 @@
         }
       ]
     },
-    {
+    "company": {
       "word": "company",
-      "word_key": "n1-40-company",
       "ipa": "[ˈkʌmpənɪ]",
       "class_type": [
         {
@@ -1363,9 +1323,8 @@
         }
       ]
     },
-    {
+    "code": {
       "word": "code",
-      "word_key": "n1-41-code",
       "ipa": "[kod]",
       "class_type": [
         {
@@ -1407,9 +1366,8 @@
         }
       ]
     },
-    {
+    "fine": {
       "word": "fine",
-      "word_key": "n1-42-fine",
       "ipa": "[faɪn]",
       "class_type": [
         {
@@ -1439,9 +1397,8 @@
         }
       ]
     },
-    {
+    "site": {
       "word": "site",
-      "word_key": "n1-43-site",
       "ipa": "[saɪt]",
       "class_type": [
         {
@@ -1475,9 +1432,8 @@
         }
       ]
     },
-    {
+    "domain": {
       "word": "domain",
-      "word_key": "n1-44-domain",
       "ipa": "[doˈmen]",
       "class_type": [
         {
@@ -1507,9 +1463,8 @@
         }
       ]
     },
-    {
+    "suggestion": {
       "word": "suggestion",
-      "word_key": "n1-45-suggestion",
       "ipa": "[səˈdʒɛstʃən]",
       "class_type": [
         {
@@ -1535,9 +1490,8 @@
         }
       ]
     },
-    {
+    "round": {
       "word": "round",
-      "word_key": "n1-46-round",
       "ipa": "[raʊnd]",
       "class_type": [
         {
@@ -1567,9 +1521,8 @@
         }
       ]
     },
-    {
+    "session": {
       "word": "session",
-      "word_key": "n1-47-session",
       "ipa": "[ˈsɛʃən]",
       "class_type": [
         {
@@ -1607,9 +1560,8 @@
         }
       ]
     },
-    {
+    "priority": {
       "word": "priority",
-      "word_key": "n1-48-priority",
       "ipa": "[praɪˈɔrətɪ]",
       "class_type": [
         {
@@ -1643,9 +1595,8 @@
         }
       ]
     },
-    {
+    "representative": {
       "word": "representative",
-      "word_key": "n1-49-representative",
       "ipa": "[ˌrɛprɪˈzɛntətɪv]",
       "class_type": [
         {
@@ -1675,9 +1626,8 @@
         }
       ]
     },
-    {
+    "feature": {
       "word": "feature",
-      "word_key": "n1-50-feature",
       "ipa": "[ˈfitʃɚ]",
       "class_type": [
         {
@@ -1707,9 +1657,8 @@
         }
       ]
     },
-    {
+    "account": {
       "word": "account",
-      "word_key": "n1-51-account",
       "ipa": "[əˈkaʊnt]",
       "class_type": [
         {
@@ -1743,9 +1692,8 @@
         }
       ]
     },
-    {
+    "loyalty": {
       "word": "loyalty",
-      "word_key": "n1-52-loyalty",
       "ipa": "[ˈlɔɪəltɪ]",
       "class_type": [
         {
@@ -1775,9 +1723,8 @@
         }
       ]
     },
-    {
+    "opportunity": {
       "word": "opportunity",
-      "word_key": "n1-53-opportunity",
       "ipa": "[ˌɑpɚˈtjunətɪ]",
       "class_type": [
         {
@@ -1811,9 +1758,8 @@
         }
       ]
     },
-    {
+    "issue": {
       "word": "issue",
-      "word_key": "n1-54-issue",
       "ipa": "[ˈɪʃu]",
       "class_type": [
         {
@@ -1843,9 +1789,8 @@
         }
       ]
     },
-    {
+    "effect": {
       "word": "effect",
-      "word_key": "n1-55-effect",
       "ipa": "[ɪˈfɛkt]",
       "class_type": [
         {
@@ -1879,9 +1824,8 @@
         }
       ]
     },
-    {
+    "option": {
       "word": "option",
-      "word_key": "n1-56-option",
       "ipa": "[ˈɑpʃən]",
       "class_type": [
         {
@@ -1911,9 +1855,8 @@
         }
       ]
     },
-    {
+    "pleasure": {
       "word": "pleasure",
-      "word_key": "n1-57-pleasure",
       "ipa": "[ˈplɛʒɚ]",
       "class_type": [
         {
@@ -1939,9 +1882,8 @@
         }
       ]
     },
-    {
+    "gratitude": {
       "word": "gratitude",
-      "word_key": "n1-58-gratitude",
       "ipa": "[ˈgrætəˌtjud]",
       "class_type": [
         {
@@ -1971,9 +1913,8 @@
         }
       ]
     },
-    {
+    "relief": {
       "word": "relief",
-      "word_key": "n1-59-relief",
       "ipa": "[rɪˈlif]",
       "class_type": [
         {
@@ -1999,9 +1940,8 @@
         }
       ]
     },
-    {
+    "measure": {
       "word": "measure",
-      "word_key": "n1-60-measure",
       "ipa": "[ˈmɛʒɚ]",
       "class_type": [
         {
@@ -2035,9 +1975,8 @@
         }
       ]
     },
-    {
+    "method": {
       "word": "method",
-      "word_key": "n1-61-method",
       "ipa": "[ˈmɛθəd]",
       "class_type": [
         {
@@ -2071,9 +2010,8 @@
         }
       ]
     },
-    {
+    "procedure": {
       "word": "procedure",
-      "word_key": "n1-62-procedure",
       "ipa": "[prəˈsidʒɚ]",
       "class_type": [
         {
@@ -2103,9 +2041,8 @@
         }
       ]
     },
-    {
+    "prospect": {
       "word": "prospect",
-      "word_key": "n1-63-prospect",
       "ipa": "[ˈprɑspɛkt]",
       "class_type": [
         {
@@ -2135,9 +2072,8 @@
         }
       ]
     },
-    {
+    "fortune": {
       "word": "fortune",
-      "word_key": "n1-64-fortune",
       "ipa": "[ˈfɔrtʃən]",
       "class_type": [
         {
@@ -2163,9 +2099,8 @@
         }
       ]
     },
-    {
+    "organization": {
       "word": "organization",
-      "word_key": "n1-65-organization",
       "ipa": "[ˌɔrgənəˈzeʃən]",
       "class_type": [
         {
@@ -2195,9 +2130,8 @@
         }
       ]
     },
-    {
+    "anniversary": {
       "word": "anniversary",
-      "word_key": "n1-66-anniversary",
       "ipa": "[ˌænəˈvɝsərɪ]",
       "class_type": [
         {
@@ -2227,9 +2161,8 @@
         }
       ]
     },
-    {
+    "profession": {
       "word": "profession",
-      "word_key": "n1-67-profession",
       "ipa": "[prəˈfɛʃən]",
       "class_type": [
         {
@@ -2255,9 +2188,8 @@
         }
       ]
     },
-    {
+    "status": {
       "word": "status",
-      "word_key": "n1-68-status",
       "ipa": "[ˈstetəs]",
       "class_type": [
         {
@@ -2295,9 +2227,8 @@
         }
       ]
     },
-    {
+    "circumstance": {
       "word": "circumstance",
-      "word_key": "n1-69-circumstance",
       "ipa": "[ˈsɝkəmˌstæns]",
       "class_type": [
         {
@@ -2327,9 +2258,8 @@
         }
       ]
     },
-    {
+    "solution": {
       "word": "solution",
-      "word_key": "n1-70-solution",
       "ipa": "[səˈluʃən]",
       "class_type": [
         {
@@ -2359,9 +2289,8 @@
         }
       ]
     },
-    {
+    "influence": {
       "word": "influence",
-      "word_key": "n1-71-influence",
       "ipa": "[ˈɪnfluəns]",
       "class_type": [
         {
@@ -2391,9 +2320,8 @@
         }
       ]
     },
-    {
+    "tendency": {
       "word": "tendency",
-      "word_key": "n1-72-tendency",
       "ipa": "[ˈtɛndənsɪ]",
       "class_type": [
         {
@@ -2419,9 +2347,8 @@
         }
       ]
     },
-    {
+    "custom": {
       "word": "custom",
-      "word_key": "n1-73-custom",
       "ipa": "[ˈkʌstəm]",
       "class_type": [
         {
@@ -2455,9 +2382,8 @@
         }
       ]
     },
-    {
+    "reward": {
       "word": "reward",
-      "word_key": "n1-74-reward",
       "ipa": "[rɪˈwɔrd]",
       "class_type": [
         {
@@ -2487,9 +2413,8 @@
         }
       ]
     },
-    {
+    "attempt": {
       "word": "attempt",
-      "word_key": "n1-75-attempt",
       "ipa": "[əˈtɛmpt]",
       "class_type": [
         {
@@ -2519,9 +2444,8 @@
         }
       ]
     },
-    {
+    "majority": {
       "word": "majority",
-      "word_key": "n1-76-majority",
       "ipa": "[məˈdʒɔrətɪ]",
       "class_type": [
         {
@@ -2555,9 +2479,8 @@
         }
       ]
     },
-    {
+    "resident": {
       "word": "resident",
-      "word_key": "n1-77-resident",
       "ipa": "[ˈrɛzədənt]",
       "class_type": [
         {
@@ -2583,9 +2506,8 @@
         }
       ]
     },
-    {
+    "honor": {
       "word": "honor",
-      "word_key": "n1-78-honor",
       "ipa": "[ˈɑnɚ]",
       "class_type": [
         {
@@ -2615,9 +2537,8 @@
         }
       ]
     },
-    {
+    "packet": {
       "word": "packet",
-      "word_key": "n1-79-packet",
       "ipa": "[ˈpækɪt]",
       "class_type": [
         {
@@ -2651,9 +2572,8 @@
         }
       ]
     },
-    {
+    "development": {
       "word": "development",
-      "word_key": "n1-80-development",
       "ipa": "[dɪˈvɛləpmənt]",
       "class_type": [
         {
@@ -2683,9 +2603,8 @@
         }
       ]
     },
-    {
+    "controversy": {
       "word": "controversy",
-      "word_key": "n1-81-controversy",
       "ipa": "[ˈkɑntrəˌvɝsɪ]",
       "class_type": [
         {
@@ -2711,9 +2630,8 @@
         }
       ]
     },
-    {
+    "caution": {
       "word": "caution",
-      "word_key": "n1-82-caution",
       "ipa": "[ˈkɔʃən]",
       "class_type": [
         {
@@ -2739,9 +2657,8 @@
         }
       ]
     },
-    {
+    "concern": {
       "word": "concern",
-      "word_key": "n1-83-concern",
       "ipa": "[kənˈsɝn]",
       "class_type": [
         {
@@ -2771,9 +2688,8 @@
         }
       ]
     },
-    {
+    "attitude": {
       "word": "attitude",
-      "word_key": "n1-84-attitude",
       "ipa": "[ˈætəˌtjud]",
       "class_type": [
         {
@@ -2799,9 +2715,8 @@
         }
       ]
     },
-    {
+    "rumor": {
       "word": "rumor",
-      "word_key": "n1-85-rumor",
       "ipa": "[ˈrumɚ]",
       "class_type": [
         {
@@ -2831,9 +2746,8 @@
         }
       ]
     },
-    {
+    "outcome": {
       "word": "outcome",
-      "word_key": "n1-86-outcome",
       "ipa": "[ˈaʊtˌkʌm]",
       "class_type": [
         {
@@ -2863,9 +2777,8 @@
         }
       ]
     },
-    {
+    "objective": {
       "word": "objective",
-      "word_key": "n1-87-objective",
       "ipa": "[əbˈdʒɛktɪv]",
       "class_type": [
         {
@@ -2895,9 +2808,8 @@
         }
       ]
     },
-    {
+    "purpose": {
       "word": "purpose",
-      "word_key": "n1-88-purpose",
       "ipa": "[ˈpɝpəs]",
       "class_type": [
         {
@@ -2927,9 +2839,8 @@
         }
       ]
     },
-    {
+    "finding": {
       "word": "finding",
-      "word_key": "n1-89-finding",
       "ipa": "[ˈfaɪndɪŋ]",
       "class_type": [
         {
@@ -2959,9 +2870,8 @@
         }
       ]
     },
-    {
+    "waste": {
       "word": "waste",
-      "word_key": "n1-90-waste",
       "ipa": "[west]",
       "class_type": [
         {
@@ -2995,9 +2905,8 @@
         }
       ]
     },
-    {
+    "complex": {
       "word": "complex",
-      "word_key": "n1-91-complex",
       "ipa": "[ˈkɑmplɛks]",
       "class_type": [
         {
@@ -3027,9 +2936,8 @@
         }
       ]
     },
-    {
+    "basis": {
       "word": "basis",
-      "word_key": "n1-92-basis",
       "ipa": "[ˈbesɪs]",
       "class_type": [
         {
@@ -3063,9 +2971,8 @@
         }
       ]
     },
-    {
+    "patron": {
       "word": "patron",
-      "word_key": "n1-93-patron",
       "ipa": "[ˈpetrən]",
       "class_type": [
         {
@@ -3095,9 +3002,8 @@
         }
       ]
     },
-    {
+    "coverage": {
       "word": "coverage",
-      "word_key": "n1-94-coverage",
       "ipa": "[ˈkʌvərɪdʒ]",
       "class_type": [
         {
@@ -3127,9 +3033,8 @@
         }
       ]
     },
-    {
+    "frequency": {
       "word": "frequency",
-      "word_key": "n1-95-frequency",
       "ipa": "[ˈfrikwənsɪ]",
       "class_type": [
         {
@@ -3159,9 +3064,8 @@
         }
       ]
     },
-    {
+    "surface": {
       "word": "surface",
-      "word_key": "n1-96-surface",
       "ipa": "[ˈsɝfɪs]",
       "class_type": [
         {
@@ -3187,9 +3091,8 @@
         }
       ]
     },
-    {
+    "agency": {
       "word": "agency",
-      "word_key": "n1-97-agency",
       "ipa": "[ˈedʒənsɪ]",
       "class_type": [
         {
@@ -3227,9 +3130,8 @@
         }
       ]
     },
-    {
+    "panel": {
       "word": "panel",
-      "word_key": "n1-98-panel",
       "ipa": "[ˈpænl]",
       "class_type": [
         {
@@ -3259,9 +3161,8 @@
         }
       ]
     },
-    {
+    "reform": {
       "word": "reform",
-      "word_key": "n1-99-reform",
       "ipa": "[rɪˈfɔrm]",
       "class_type": [
         {
@@ -3287,9 +3188,8 @@
         }
       ]
     },
-    {
+    "principle": {
       "word": "principle",
-      "word_key": "n1-100-principle",
       "ipa": "[ˈprɪnsəpəl]",
       "class_type": [
         {
@@ -3323,5 +3223,5 @@
         }
       ]
     }
-  ]
+  }
 }

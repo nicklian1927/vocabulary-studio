@@ -2,10 +2,9 @@
   "title": "形容詞 Level 2 第 1 組（頁碼 68-69）",
   "active_pack_id": "adj_level2_sec_01_68_69",
   "description": "",
-  "words": [
-    {
+  "words": {
+    "inevitable": {
       "word": "inevitable",
-      "word_key": "a2-101-inevitable",
       "ipa": "[ɪnˈɛvətəbəl]",
       "class_type": [
         {
@@ -22,9 +21,8 @@
         }
       ]
     },
-    {
+    "legitimate": {
       "word": "legitimate",
-      "word_key": "a2-102-legitimate",
       "ipa": "[ləˈdʒɪtəmət]",
       "class_type": [
         {
@@ -41,9 +39,8 @@
         }
       ]
     },
-    {
+    "superficial": {
       "word": "superficial",
-      "word_key": "a2-103-superficial",
       "ipa": "[ˌsupɚˈfɪʃəl]",
       "class_type": [
         {
@@ -60,9 +57,8 @@
         }
       ]
     },
-    {
+    "humble": {
       "word": "humble",
-      "word_key": "a2-104-humble",
       "ipa": "[ˈhʌmbəl]",
       "class_type": [
         {
@@ -79,9 +75,8 @@
         }
       ]
     },
-    {
+    "mandatory": {
       "word": "mandatory",
-      "word_key": "a2-105-mandatory",
       "ipa": "[ˈmændəˌtɔrɪ]",
       "class_type": [
         {
@@ -98,9 +93,8 @@
         }
       ]
     },
-    {
+    "adjacent": {
       "word": "adjacent",
-      "word_key": "a2-106-adjacent",
       "ipa": "[əˈdʒesənt]",
       "class_type": [
         {
@@ -122,9 +116,8 @@
         }
       ]
     },
-    {
+    "confidential": {
       "word": "confidential",
-      "word_key": "a2-107-confidential",
       "ipa": "[ˌkɑnfəˈdɛnʃəl]",
       "class_type": [
         {
@@ -141,9 +134,8 @@
         }
       ]
     },
-    {
+    "courteous": {
       "word": "courteous",
-      "word_key": "a2-108-courteous",
       "ipa": "[ˈkɝtɪəs]",
       "class_type": [
         {
@@ -160,9 +152,8 @@
         }
       ]
     },
-    {
+    "consecutive": {
       "word": "consecutive",
-      "word_key": "a2-109-consecutive",
       "ipa": "[kənˈsɛkjʊtɪv]",
       "class_type": [
         {
@@ -179,9 +170,8 @@
         }
       ]
     },
-    {
+    "diverse": {
       "word": "diverse",
-      "word_key": "a2-110-diverse",
       "ipa": "[daɪˈvɝs]",
       "class_type": [
         {
@@ -198,9 +188,8 @@
         }
       ]
     },
-    {
+    "intense": {
       "word": "intense",
-      "word_key": "a2-111-intense",
       "ipa": "[ɪnˈtɛns]",
       "class_type": [
         {
@@ -217,9 +206,8 @@
         }
       ]
     },
-    {
+    "relevant": {
       "word": "relevant",
-      "word_key": "a2-112-relevant",
       "ipa": "[ˈrɛləvənt]",
       "class_type": [
         {
@@ -236,9 +224,8 @@
         }
       ]
     },
-    {
+    "feasible": {
       "word": "feasible",
-      "word_key": "a2-113-feasible",
       "ipa": "[ˈfizəbəl]",
       "class_type": [
         {
@@ -255,9 +242,8 @@
         }
       ]
     },
-    {
+    "remote": {
       "word": "remote",
-      "word_key": "a2-114-remote",
       "ipa": "[rɪˈmot]",
       "class_type": [
         {
@@ -279,9 +265,8 @@
         }
       ]
     },
-    {
+    "synthetic": {
       "word": "synthetic",
-      "word_key": "a2-115-synthetic",
       "ipa": "[sɪnˈθɛtɪk]",
       "class_type": [
         {
@@ -298,9 +283,8 @@
         }
       ]
     },
-    {
+    "preceding": {
       "word": "preceding",
-      "word_key": "a2-116-preceding",
       "ipa": "[prɪˈsidɪŋ]",
       "class_type": [
         {
@@ -317,9 +301,8 @@
         }
       ]
     },
-    {
+    "discreet": {
       "word": "discreet",
-      "word_key": "a2-117-discreet",
       "ipa": "[dɪˈskrit]",
       "class_type": [
         {
@@ -336,9 +319,8 @@
         }
       ]
     },
-    {
+    "abundant": {
       "word": "abundant",
-      "word_key": "a2-118-abundant",
       "ipa": "[əˈbʌndənt]",
       "class_type": [
         {
@@ -355,9 +337,8 @@
         }
       ]
     },
-    {
+    "genuine": {
       "word": "genuine",
-      "word_key": "a2-119-genuine",
       "ipa": "[ˈdʒɛnjuɪn]",
       "class_type": [
         {
@@ -374,9 +355,8 @@
         }
       ]
     },
-    {
+    "enormous": {
       "word": "enormous",
-      "word_key": "a2-120-enormous",
       "ipa": "[ɪˈnɔrməs]",
       "class_type": [
         {
@@ -393,9 +373,8 @@
         }
       ]
     },
-    {
+    "terse": {
       "word": "terse",
-      "word_key": "a2-121-terse",
       "ipa": "[tɝs]",
       "class_type": [
         {
@@ -417,9 +396,8 @@
         }
       ]
     },
-    {
+    "intensive": {
       "word": "intensive",
-      "word_key": "a2-122-intensive",
       "ipa": "[ɪnˈtɛnsɪv]",
       "class_type": [
         {
@@ -441,9 +419,8 @@
         }
       ]
     },
-    {
+    "fragile": {
       "word": "fragile",
-      "word_key": "a2-123-fragile",
       "ipa": "[ˈfrædʒəl]",
       "class_type": [
         {
@@ -460,9 +437,8 @@
         }
       ]
     },
-    {
+    "overwhelming": {
       "word": "overwhelming",
-      "word_key": "a2-124-overwhelming",
       "ipa": "[ˌovɚˈhwɛlmɪŋ]",
       "class_type": [
         {
@@ -484,9 +460,8 @@
         }
       ]
     },
-    {
+    "obsolete": {
       "word": "obsolete",
-      "word_key": "a2-125-obsolete",
       "ipa": "[ˌɑbsəˈlit]",
       "class_type": [
         {
@@ -503,9 +478,8 @@
         }
       ]
     },
-    {
+    "complimentary": {
       "word": "complimentary",
-      "word_key": "a2-126-complimentary",
       "ipa": "[ˌkɑmpləˈmɛntərɪ]",
       "class_type": [
         {
@@ -522,9 +496,8 @@
         }
       ]
     },
-    {
+    "splendid": {
       "word": "splendid",
-      "word_key": "a2-127-splendid",
       "ipa": "[ˈsplɛndɪd]",
       "class_type": [
         {
@@ -541,9 +514,8 @@
         }
       ]
     },
-    {
+    "cozy": {
       "word": "cozy",
-      "word_key": "a2-128-cozy",
       "ipa": "[ˈkozɪ]",
       "class_type": [
         {
@@ -560,9 +532,8 @@
         }
       ]
     },
-    {
+    "rigid": {
       "word": "rigid",
-      "word_key": "a2-129-rigid",
       "ipa": "[ˈrɪdʒɪd]",
       "class_type": [
         {
@@ -579,9 +550,8 @@
         }
       ]
     },
-    {
+    "consistent": {
       "word": "consistent",
-      "word_key": "a2-130-consistent",
       "ipa": "[kənˈsɪstənt]",
       "class_type": [
         {
@@ -598,9 +568,8 @@
         }
       ]
     },
-    {
+    "sustainable": {
       "word": "sustainable",
-      "word_key": "a2-131-sustainable",
       "ipa": "[səˈstenəbəl]",
       "class_type": [
         {
@@ -617,9 +586,8 @@
         }
       ]
     },
-    {
+    "impeccable": {
       "word": "impeccable",
-      "word_key": "a2-132-impeccable",
       "ipa": "[ɪmˈpɛkəbəl]",
       "class_type": [
         {
@@ -636,9 +604,8 @@
         }
       ]
     },
-    {
+    "versatile": {
       "word": "versatile",
-      "word_key": "a2-133-versatile",
       "ipa": "[ˈvɝsətl]",
       "class_type": [
         {
@@ -660,9 +627,8 @@
         }
       ]
     },
-    {
+    "spacious": {
       "word": "spacious",
-      "word_key": "a2-134-spacious",
       "ipa": "[ˈspesəs]",
       "class_type": [
         {
@@ -679,9 +645,8 @@
         }
       ]
     },
-    {
+    "unprecedented": {
       "word": "unprecedented",
-      "word_key": "a2-135-unprecedented",
       "ipa": "[ʌnˈprɛsəˌdɛntɪd]",
       "class_type": [
         {
@@ -698,9 +663,8 @@
         }
       ]
     },
-    {
+    "outstanding": {
       "word": "outstanding",
-      "word_key": "a2-136-outstanding",
       "ipa": "[aʊtˈstændɪŋ]",
       "class_type": [
         {
@@ -722,9 +686,8 @@
         }
       ]
     },
-    {
+    "cordial": {
       "word": "cordial",
-      "word_key": "a2-137-cordial",
       "ipa": "[ˈkɔrdʒəl]",
       "class_type": [
         {
@@ -741,9 +704,8 @@
         }
       ]
     },
-    {
+    "in-depth": {
       "word": "in-depth",
-      "word_key": "a2-138-in-depth",
       "ipa": "[ˈɪnˈdɛpθ]",
       "class_type": [
         {
@@ -760,9 +722,8 @@
         }
       ]
     },
-    {
+    "hostile": {
       "word": "hostile",
-      "word_key": "a2-139-hostile",
       "ipa": "[ˈhɑstl]",
       "class_type": [
         {
@@ -779,9 +740,8 @@
         }
       ]
     },
-    {
+    "extraordinary": {
       "word": "extraordinary",
-      "word_key": "a2-140-extraordinary",
       "ipa": "[ɪkˈstrɔrdnˌɛrɪ]",
       "class_type": [
         {
@@ -798,9 +758,8 @@
         }
       ]
     },
-    {
+    "tidy": {
       "word": "tidy",
-      "word_key": "a2-141-tidy",
       "ipa": "[ˈtaɪdɪ]",
       "class_type": [
         {
@@ -817,9 +776,8 @@
         }
       ]
     },
-    {
+    "preliminary": {
       "word": "preliminary",
-      "word_key": "a2-142-preliminary",
       "ipa": "[prɪˈlɪməˌnɛrɪ]",
       "class_type": [
         {
@@ -841,9 +799,8 @@
         }
       ]
     },
-    {
+    "durable": {
       "word": "durable",
-      "word_key": "a2-143-durable",
       "ipa": "[ˈdʒʊrəbəl]",
       "class_type": [
         {
@@ -860,9 +817,8 @@
         }
       ]
     },
-    {
+    "acclaimed": {
       "word": "acclaimed",
-      "word_key": "a2-144-acclaimed",
       "ipa": "[əˈklemd]",
       "class_type": [
         {
@@ -879,9 +835,8 @@
         }
       ]
     },
-    {
+    "redundant": {
       "word": "redundant",
-      "word_key": "a2-145-redundant",
       "ipa": "[rɪˈdʌndənt]",
       "class_type": [
         {
@@ -898,9 +853,8 @@
         }
       ]
     },
-    {
+    "vulnerable": {
       "word": "vulnerable",
-      "word_key": "a2-146-vulnerable",
       "ipa": "[ˈvʌlnərəbəl]",
       "class_type": [
         {
@@ -922,9 +876,8 @@
         }
       ]
     },
-    {
+    "negligible": {
       "word": "negligible",
-      "word_key": "a2-147-negligible",
       "ipa": "[ˈnɛglɪdʒəbəl]",
       "class_type": [
         {
@@ -941,9 +894,8 @@
         }
       ]
     },
-    {
+    "indispensable": {
       "word": "indispensable",
-      "word_key": "a2-148-indispensable",
       "ipa": "[ˌɪndɪˈspɛnsəbəl]",
       "class_type": [
         {
@@ -960,9 +912,8 @@
         }
       ]
     },
-    {
+    "cutting-edge": {
       "word": "cutting-edge",
-      "word_key": "a2-149-cutting-edge",
       "ipa": "[ˈkʌtɪŋˌɛdʒ]",
       "class_type": [
         {
@@ -979,9 +930,8 @@
         }
       ]
     },
-    {
+    "high-profile": {
       "word": "high-profile",
-      "word_key": "a2-150-high-profile",
       "ipa": "[ˈhaɪˈprofaɪl]",
       "class_type": [
         {
@@ -998,9 +948,8 @@
         }
       ]
     },
-    {
+    "top-notch": {
       "word": "top-notch",
-      "word_key": "a2-151-top-notch",
       "ipa": "[ˈtɑpˈnɑtʃ]",
       "class_type": [
         {
@@ -1017,9 +966,8 @@
         }
       ]
     },
-    {
+    "commensurate": {
       "word": "commensurate",
-      "word_key": "a2-152-commensurate",
       "ipa": "[kəˈmɛnsərət]",
       "class_type": [
         {
@@ -1041,9 +989,8 @@
         }
       ]
     },
-    {
+    "irrevocable": {
       "word": "irrevocable",
-      "word_key": "a2-153-irrevocable",
       "ipa": "[ɪˈrɛvəkəbəl]",
       "class_type": [
         {
@@ -1060,9 +1007,8 @@
         }
       ]
     },
-    {
+    "assorted": {
       "word": "assorted",
-      "word_key": "a2-154-assorted",
       "ipa": "[əˈsɔrtɪd]",
       "class_type": [
         {
@@ -1079,9 +1025,8 @@
         }
       ]
     },
-    {
+    "ardent": {
       "word": "ardent",
-      "word_key": "a2-155-ardent",
       "ipa": "[ˈɑrdnt]",
       "class_type": [
         {
@@ -1098,9 +1043,8 @@
         }
       ]
     },
-    {
+    "pertinent": {
       "word": "pertinent",
-      "word_key": "a2-156-pertinent",
       "ipa": "[ˈpɝtnənt]",
       "class_type": [
         {
@@ -1126,9 +1070,8 @@
         }
       ]
     },
-    {
+    "comprehensive": {
       "word": "comprehensive",
-      "word_key": "a2-157-comprehensive",
       "ipa": "[ˌkɑmprɪˈhɛnsɪv]",
       "class_type": [
         {
@@ -1145,9 +1088,8 @@
         }
       ]
     },
-    {
+    "substantial": {
       "word": "substantial",
-      "word_key": "a2-158-substantial",
       "ipa": "[səbˈstænʃəl]",
       "class_type": [
         {
@@ -1169,9 +1111,8 @@
         }
       ]
     },
-    {
+    "multiple": {
       "word": "multiple",
-      "word_key": "a2-159-multiple",
       "ipa": "[ˈmʌltəpəl]",
       "class_type": [
         {
@@ -1188,9 +1129,8 @@
         }
       ]
     },
-    {
+    "mature": {
       "word": "mature",
-      "word_key": "a2-160-mature",
       "ipa": "[məˈtʃʊr]",
       "class_type": [
         {
@@ -1207,9 +1147,8 @@
         }
       ]
     },
-    {
+    "eligible": {
       "word": "eligible",
-      "word_key": "a2-161-eligible",
       "ipa": "[ˈɛlɪdʒəbəl]",
       "class_type": [
         {
@@ -1235,9 +1174,8 @@
         }
       ]
     },
-    {
+    "prominent": {
       "word": "prominent",
-      "word_key": "a2-162-prominent",
       "ipa": "[ˈprɑmənənt]",
       "class_type": [
         {
@@ -1254,9 +1192,8 @@
         }
       ]
     },
-    {
+    "ultimate": {
       "word": "ultimate",
-      "word_key": "a2-163-ultimate",
       "ipa": "[ˈʌltəmət]",
       "class_type": [
         {
@@ -1273,9 +1210,8 @@
         }
       ]
     },
-    {
+    "intact": {
       "word": "intact",
-      "word_key": "a2-164-intact",
       "ipa": "[ɪnˈtækt]",
       "class_type": [
         {
@@ -1292,9 +1228,8 @@
         }
       ]
     },
-    {
+    "utmost": {
       "word": "utmost",
-      "word_key": "a2-165-utmost",
       "ipa": "[ˈʌtˌmost]",
       "class_type": [
         {
@@ -1316,9 +1251,8 @@
         }
       ]
     },
-    {
+    "concerted": {
       "word": "concerted",
-      "word_key": "a2-166-concerted",
       "ipa": "[kənˈsɝtɪd]",
       "class_type": [
         {
@@ -1340,9 +1274,8 @@
         }
       ]
     },
-    {
+    "exquisite": {
       "word": "exquisite",
-      "word_key": "a2-167-exquisite",
       "ipa": "[ɪkˈskwɪzɪt]",
       "class_type": [
         {
@@ -1359,9 +1292,8 @@
         }
       ]
     },
-    {
+    "iconic": {
       "word": "iconic",
-      "word_key": "a2-168-iconic",
       "ipa": "[aɪˈkɑnɪk]",
       "class_type": [
         {
@@ -1378,9 +1310,8 @@
         }
       ]
     },
-    {
+    "anonymous": {
       "word": "anonymous",
-      "word_key": "a2-169-anonymous",
       "ipa": "[əˈnɑnəməs]",
       "class_type": [
         {
@@ -1406,9 +1337,8 @@
         }
       ]
     },
-    {
+    "commendable": {
       "word": "commendable",
-      "word_key": "a2-170-commendable",
       "ipa": "[kəˈmɛndəbəl]",
       "class_type": [
         {
@@ -1425,9 +1355,8 @@
         }
       ]
     },
-    {
+    "congenial": {
       "word": "congenial",
-      "word_key": "a2-171-congenial",
       "ipa": "[kənˈdʒinjəl]",
       "class_type": [
         {
@@ -1444,9 +1373,8 @@
         }
       ]
     },
-    {
+    "cumulative": {
       "word": "cumulative",
-      "word_key": "a2-172-cumulative",
       "ipa": "[ˈkjumjʊlətɪv]",
       "class_type": [
         {
@@ -1463,9 +1391,8 @@
         }
       ]
     },
-    {
+    "touching": {
       "word": "touching",
-      "word_key": "a2-173-touching",
       "ipa": "[ˈtʌtʃɪŋ]",
       "class_type": [
         {
@@ -1487,9 +1414,8 @@
         }
       ]
     },
-    {
+    "sweeping": {
       "word": "sweeping",
-      "word_key": "a2-174-sweeping",
       "ipa": "[ˈswipɪŋ]",
       "class_type": [
         {
@@ -1511,9 +1437,8 @@
         }
       ]
     },
-    {
+    "optimal": {
       "word": "optimal",
-      "word_key": "a2-175-optimal",
       "ipa": "[ˈɑptəməl]",
       "class_type": [
         {
@@ -1530,9 +1455,8 @@
         }
       ]
     },
-    {
+    "pivotal": {
       "word": "pivotal",
-      "word_key": "a2-176-pivotal",
       "ipa": "[ˈpɪvətl]",
       "class_type": [
         {
@@ -1549,9 +1473,8 @@
         }
       ]
     },
-    {
+    "ubiquitous": {
       "word": "ubiquitous",
-      "word_key": "a2-177-ubiquitous",
       "ipa": "[juˈbɪkwətəs]",
       "class_type": [
         {
@@ -1568,9 +1491,8 @@
         }
       ]
     },
-    {
+    "prevailing": {
       "word": "prevailing",
-      "word_key": "a2-178-prevailing",
       "ipa": "[prɪˈvelɪŋ]",
       "class_type": [
         {
@@ -1587,9 +1509,8 @@
         }
       ]
     },
-    {
+    "agile": {
       "word": "agile",
-      "word_key": "a2-179-agile",
       "ipa": "[ˈædʒəl]",
       "class_type": [
         {
@@ -1606,9 +1527,8 @@
         }
       ]
     },
-    {
+    "robust": {
       "word": "robust",
-      "word_key": "a2-180-robust",
       "ipa": "[roˈbʌst]",
       "class_type": [
         {
@@ -1625,9 +1545,8 @@
         }
       ]
     },
-    {
+    "stagnant": {
       "word": "stagnant",
-      "word_key": "a2-181-stagnant",
       "ipa": "[ˈstægnənt]",
       "class_type": [
         {
@@ -1644,9 +1563,8 @@
         }
       ]
     },
-    {
+    "contentious": {
       "word": "contentious",
-      "word_key": "a2-182-contentious",
       "ipa": "[kənˈtɛnʃəs]",
       "class_type": [
         {
@@ -1663,9 +1581,8 @@
         }
       ]
     },
-    {
+    "austere": {
       "word": "austere",
-      "word_key": "a2-183-austere",
       "ipa": "[ɔˈstɪr]",
       "class_type": [
         {
@@ -1682,9 +1599,8 @@
         }
       ]
     },
-    {
+    "beforehand": {
       "word": "beforehand",
-      "word_key": "a2-184-beforehand",
       "ipa": "[bɪˈforˌhænd]",
       "class_type": [
         {
@@ -1701,9 +1617,8 @@
         }
       ]
     },
-    {
+    "literally": {
       "word": "literally",
-      "word_key": "a2-185-literally",
       "ipa": "[ˈlɪtərəlɪ]",
       "class_type": [
         {
@@ -1720,9 +1635,8 @@
         }
       ]
     },
-    {
+    "regrettably": {
       "word": "regrettably",
-      "word_key": "a2-186-regrettably",
       "ipa": "[rɪˈgrɛtəblɪ]",
       "class_type": [
         {
@@ -1739,9 +1653,8 @@
         }
       ]
     },
-    {
+    "virtually": {
       "word": "virtually",
-      "word_key": "a2-187-virtually",
       "ipa": "[ˈvɝtʃʊəlɪ]",
       "class_type": [
         {
@@ -1758,9 +1671,8 @@
         }
       ]
     },
-    {
+    "drastically": {
       "word": "drastically",
-      "word_key": "a2-188-drastically",
       "ipa": "[ˈdræstɪklɪ]",
       "class_type": [
         {
@@ -1777,9 +1689,8 @@
         }
       ]
     },
-    {
+    "separately": {
       "word": "separately",
-      "word_key": "a2-189-separately",
       "ipa": "[ˈsɛpərɪtlɪ]",
       "class_type": [
         {
@@ -1796,9 +1707,8 @@
         }
       ]
     },
-    {
+    "definitely": {
       "word": "definitely",
-      "word_key": "a2-190-definitely",
       "ipa": "[ˈdɛfənɪtlɪ]",
       "class_type": [
         {
@@ -1815,9 +1725,8 @@
         }
       ]
     },
-    {
+    "hence": {
       "word": "hence",
-      "word_key": "a2-191-hence",
       "ipa": "[hɛns]",
       "class_type": [
         {
@@ -1834,9 +1743,8 @@
         }
       ]
     },
-    {
+    "subsequently": {
       "word": "subsequently",
-      "word_key": "a2-192-subsequently",
       "ipa": "[ˈsʌbsɪˌkwɛntlɪ]",
       "class_type": [
         {
@@ -1853,9 +1761,8 @@
         }
       ]
     },
-    {
+    "arguably": {
       "word": "arguably",
-      "word_key": "a2-193-arguably",
       "ipa": "[ˈɑrgjʊəblɪ]",
       "class_type": [
         {
@@ -1872,9 +1779,8 @@
         }
       ]
     },
-    {
+    "clockwise": {
       "word": "clockwise",
-      "word_key": "a2-194-clockwise",
       "ipa": "[ˈklɑkˌwaɪz]",
       "class_type": [
         {
@@ -1891,9 +1797,8 @@
         }
       ]
     },
-    {
+    "eloquently": {
       "word": "eloquently",
-      "word_key": "a2-195-eloquently",
       "ipa": "[ˈɛləkwəntlɪ]",
       "class_type": [
         {
@@ -1910,9 +1815,8 @@
         }
       ]
     },
-    {
+    "legibly": {
       "word": "legibly",
-      "word_key": "a2-196-legibly",
       "ipa": "[ˈlɛdʒəblɪ]",
       "class_type": [
         {
@@ -1929,9 +1833,8 @@
         }
       ]
     },
-    {
+    "incidentally": {
       "word": "incidentally",
-      "word_key": "a2-197-incidentally",
       "ipa": "[ˌɪnsəˈdɛntəlɪ]",
       "class_type": [
         {
@@ -1948,9 +1851,8 @@
         }
       ]
     },
-    {
+    "simultaneously": {
       "word": "simultaneously",
-      "word_key": "a2-198-simultaneously",
       "ipa": "[ˌsaɪməlˈtenɪəslɪ]",
       "class_type": [
         {
@@ -1967,9 +1869,8 @@
         }
       ]
     },
-    {
+    "presumably": {
       "word": "presumably",
-      "word_key": "a2-199-presumably",
       "ipa": "[prɪˈzuməblɪ]",
       "class_type": [
         {
@@ -1986,9 +1887,8 @@
         }
       ]
     },
-    {
+    "exponentially": {
       "word": "exponentially",
-      "word_key": "a2-200-exponentially",
       "ipa": "[ˌɛkspoˈnɛnʃəlɪ]",
       "class_type": [
         {
@@ -2005,5 +1905,5 @@
         }
       ]
     }
-  ]
+  }
 }

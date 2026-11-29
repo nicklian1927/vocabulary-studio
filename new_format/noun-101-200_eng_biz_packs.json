@@ -2,10 +2,9 @@
   "title": "名詞 Level 2 第 1 組（頁碼 112-113）",
   "active_pack_id": "noun_level2_sec_01_112_113",
   "description": "",
-  "words": [
-    {
+  "words": {
+    "statement": {
       "word": "statement",
-      "word_key": "n2-101-statement",
       "ipa": "[ˈstetmənt]",
       "class_type": [
         {
@@ -31,9 +30,8 @@
         }
       ]
     },
-    {
+    "drive": {
       "word": "drive",
-      "word_key": "n2-102-drive",
       "ipa": "[draɪv]",
       "class_type": [
         {
@@ -55,9 +53,8 @@
         }
       ]
     },
-    {
+    "input": {
       "word": "input",
-      "word_key": "n2-103-input",
       "ipa": "[ˈɪnˌpʊt]",
       "class_type": [
         {
@@ -74,9 +71,8 @@
         }
       ]
     },
-    {
+    "feedback": {
       "word": "feedback",
-      "word_key": "n2-104-feedback",
       "ipa": "[ˈfidˌbæk]",
       "class_type": [
         {
@@ -93,9 +89,8 @@
         }
       ]
     },
-    {
+    "regulation": {
       "word": "regulation",
-      "word_key": "n2-105-regulation",
       "ipa": "[ˌrɛgjəˈleʃən]",
       "class_type": [
         {
@@ -117,9 +112,8 @@
         }
       ]
     },
-    {
+    "shortcoming": {
       "word": "shortcoming",
-      "word_key": "n2-106-shortcoming",
       "ipa": "[ˈʃɔrtˌkʌmɪŋ]",
       "class_type": [
         {
@@ -136,9 +130,8 @@
         }
       ]
     },
-    {
+    "deficit": {
       "word": "deficit",
-      "word_key": "n2-107-deficit",
       "ipa": "[ˈdɛfəsɪt]",
       "class_type": [
         {
@@ -155,9 +148,8 @@
         }
       ]
     },
-    {
+    "inconvenience": {
       "word": "inconvenience",
-      "word_key": "n2-108-inconvenience",
       "ipa": "[ˌɪnkənˈvinjəns]",
       "class_type": [
         {
@@ -174,9 +166,8 @@
         }
       ]
     },
-    {
+    "fare": {
       "word": "fare",
-      "word_key": "n2-109-fare",
       "ipa": "[fɛr]",
       "class_type": [
         {
@@ -202,9 +193,8 @@
         }
       ]
     },
-    {
+    "comparison": {
       "word": "comparison",
-      "word_key": "n2-110-comparison",
       "ipa": "[kəmˈpærəsn]",
       "class_type": [
         {
@@ -221,9 +211,8 @@
         }
       ]
     },
-    {
+    "obstacle": {
       "word": "obstacle",
-      "word_key": "n2-111-obstacle",
       "ipa": "[ˈɑbstəkəl]",
       "class_type": [
         {
@@ -245,9 +234,8 @@
         }
       ]
     },
-    {
+    "scope": {
       "word": "scope",
-      "word_key": "n2-112-scope",
       "ipa": "[skop]",
       "class_type": [
         {
@@ -269,9 +257,8 @@
         }
       ]
     },
-    {
+    "portion": {
       "word": "portion",
-      "word_key": "n2-113-portion",
       "ipa": "[ˈporʃən]",
       "class_type": [
         {
@@ -288,9 +275,8 @@
         }
       ]
     },
-    {
+    "aspect": {
       "word": "aspect",
-      "word_key": "n2-114-aspect",
       "ipa": "[ˈæspɛkt]",
       "class_type": [
         {
@@ -307,9 +293,8 @@
         }
       ]
     },
-    {
+    "perception": {
       "word": "perception",
-      "word_key": "n2-115-perception",
       "ipa": "[pɚˈsɛpʃən]",
       "class_type": [
         {
@@ -326,9 +311,8 @@
         }
       ]
     },
-    {
+    "harvest": {
       "word": "harvest",
-      "word_key": "n2-116-harvest",
       "ipa": "[ˈhɑrvɪst]",
       "class_type": [
         {
@@ -354,9 +338,8 @@
         }
       ]
     },
-    {
+    "initiative": {
       "word": "initiative",
-      "word_key": "n2-117-initiative",
       "ipa": "[ɪˈnɪʃətɪv]",
       "class_type": [
         {
@@ -378,9 +361,8 @@
         }
       ]
     },
-    {
+    "vision": {
       "word": "vision",
-      "word_key": "n2-118-vision",
       "ipa": "[ˈvɪʒən]",
       "class_type": [
         {
@@ -397,9 +379,8 @@
         }
       ]
     },
-    {
+    "preference": {
       "word": "preference",
-      "word_key": "n2-119-preference",
       "ipa": "[ˈprɛfərəns]",
       "class_type": [
         {
@@ -421,9 +402,8 @@
         }
       ]
     },
-    {
+    "criterion": {
       "word": "criterion",
-      "word_key": "n2-120-criterion",
       "ipa": "[kraɪˈtɪrɪən]",
       "class_type": [
         {
@@ -440,9 +420,8 @@
         }
       ]
     },
-    {
+    "certificate": {
       "word": "certificate",
-      "word_key": "n2-121-certificate",
       "ipa": "[sɚˈtɪfɪkət]",
       "class_type": [
         {
@@ -459,9 +438,8 @@
         }
       ]
     },
-    {
+    "reminder": {
       "word": "reminder",
-      "word_key": "n2-122-reminder",
       "ipa": "[rɪˈmaɪndɚ]",
       "class_type": [
         {
@@ -478,9 +456,8 @@
         }
       ]
     },
-    {
+    "patronage": {
       "word": "patronage",
-      "word_key": "n2-123-patronage",
       "ipa": "[ˈpetrənɪdʒ]",
       "class_type": [
         {
@@ -497,9 +474,8 @@
         }
       ]
     },
-    {
+    "acquaintance": {
       "word": "acquaintance",
-      "word_key": "n2-124-acquaintance",
       "ipa": "[əˈkwentəns]",
       "class_type": [
         {
@@ -516,9 +492,8 @@
         }
       ]
     },
-    {
+    "hospitality": {
       "word": "hospitality",
-      "word_key": "n2-125-hospitality",
       "ipa": "[ˌhɑspɪˈtælətɪ]",
       "class_type": [
         {
@@ -544,9 +519,8 @@
         }
       ]
     },
-    {
+    "pity": {
       "word": "pity",
-      "word_key": "n2-126-pity",
       "ipa": "[ˈpɪtɪ]",
       "class_type": [
         {
@@ -568,9 +542,8 @@
         }
       ]
     },
-    {
+    "enthusiasm": {
       "word": "enthusiasm",
-      "word_key": "n2-127-enthusiasm",
       "ipa": "[ɪnˈθjuziˌæzəm]",
       "class_type": [
         {
@@ -587,9 +560,8 @@
         }
       ]
     },
-    {
+    "quest": {
       "word": "quest",
-      "word_key": "n2-128-quest",
       "ipa": "[kwɛst]",
       "class_type": [
         {
@@ -611,9 +583,8 @@
         }
       ]
     },
-    {
+    "endeavor": {
       "word": "endeavor",
-      "word_key": "n2-129-endeavor",
       "ipa": "[ɪnˈdɛvɚ]",
       "class_type": [
         {
@@ -630,9 +601,8 @@
         }
       ]
     },
-    {
+    "evolution": {
       "word": "evolution",
-      "word_key": "n2-130-evolution",
       "ipa": "[ˌɛvəˈluʃən]",
       "class_type": [
         {
@@ -649,9 +619,8 @@
         }
       ]
     },
-    {
+    "transition": {
       "word": "transition",
-      "word_key": "n2-131-transition",
       "ipa": "[trænˈzɪʃən]",
       "class_type": [
         {
@@ -668,9 +637,8 @@
         }
       ]
     },
-    {
+    "compliance": {
       "word": "compliance",
-      "word_key": "n2-132-compliance",
       "ipa": "[kəmˈplaɪəns]",
       "class_type": [
         {
@@ -687,9 +655,8 @@
         }
       ]
     },
-    {
+    "cluster": {
       "word": "cluster",
-      "word_key": "n2-133-cluster",
       "ipa": "[ˈklʌstɚ]",
       "class_type": [
         {
@@ -706,9 +673,8 @@
         }
       ]
     },
-    {
+    "quota": {
       "word": "quota",
-      "word_key": "n2-134-quota",
       "ipa": "[ˈkwotə]",
       "class_type": [
         {
@@ -725,9 +691,8 @@
         }
       ]
     },
-    {
+    "array": {
       "word": "array",
-      "word_key": "n2-135-array",
       "ipa": "[əˈre]",
       "class_type": [
         {
@@ -749,9 +714,8 @@
         }
       ]
     },
-    {
+    "phase": {
       "word": "phase",
-      "word_key": "n2-136-phase",
       "ipa": "[fez]",
       "class_type": [
         {
@@ -768,9 +732,8 @@
         }
       ]
     },
-    {
+    "spectrum": {
       "word": "spectrum",
-      "word_key": "n2-137-spectrum",
       "ipa": "[ˈspɛktrəm]",
       "class_type": [
         {
@@ -792,9 +755,8 @@
         }
       ]
     },
-    {
+    "fraction": {
       "word": "fraction",
-      "word_key": "n2-138-fraction",
       "ipa": "[ˈfrækʃən]",
       "class_type": [
         {
@@ -816,9 +778,8 @@
         }
       ]
     },
-    {
+    "bulk": {
       "word": "bulk",
-      "word_key": "n2-139-bulk",
       "ipa": "[bʌlk]",
       "class_type": [
         {
@@ -844,9 +805,8 @@
         }
       ]
     },
-    {
+    "stake": {
       "word": "stake",
-      "word_key": "n2-140-stake",
       "ipa": "[stek]",
       "class_type": [
         {
@@ -868,9 +828,8 @@
         }
       ]
     },
-    {
+    "venue": {
       "word": "venue",
-      "word_key": "n2-141-venue",
       "ipa": "[ˈvɛnju]",
       "class_type": [
         {
@@ -887,9 +846,8 @@
         }
       ]
     },
-    {
+    "premise": {
       "word": "premise",
-      "word_key": "n2-142-premise",
       "ipa": "[ˈprɛmɪs]",
       "class_type": [
         {
@@ -906,9 +864,8 @@
         }
       ]
     },
-    {
+    "receptacle": {
       "word": "receptacle",
-      "word_key": "n2-143-receptacle",
       "ipa": "[rɪˈsɛptəkəl]",
       "class_type": [
         {
@@ -925,9 +882,8 @@
         }
       ]
     },
-    {
+    "literature": {
       "word": "literature",
-      "word_key": "n2-144-literature",
       "ipa": "[ˈlɪtərətʃɚ]",
       "class_type": [
         {
@@ -944,9 +900,8 @@
         }
       ]
     },
-    {
+    "framework": {
       "word": "framework",
-      "word_key": "n2-145-framework",
       "ipa": "[ˈfremˌwɝk]",
       "class_type": [
         {
@@ -968,9 +923,8 @@
         }
       ]
     },
-    {
+    "predecessor": {
       "word": "predecessor",
-      "word_key": "n2-146-predecessor",
       "ipa": "[ˈprɛdəˌsɛsɚ]",
       "class_type": [
         {
@@ -987,9 +941,8 @@
         }
       ]
     },
-    {
+    "legacy": {
       "word": "legacy",
-      "word_key": "n2-147-legacy",
       "ipa": "[ˈlɛgəsɪ]",
       "class_type": [
         {
@@ -1006,9 +959,8 @@
         }
       ]
     },
-    {
+    "prerequisite": {
       "word": "prerequisite",
-      "word_key": "n2-148-prerequisite",
       "ipa": "[priˈrɛkwəzɪt]",
       "class_type": [
         {
@@ -1030,9 +982,8 @@
         }
       ]
     },
-    {
+    "tribute": {
       "word": "tribute",
-      "word_key": "n2-149-tribute",
       "ipa": "[ˈtrɪbjut]",
       "class_type": [
         {
@@ -1054,9 +1005,8 @@
         }
       ]
     },
-    {
+    "foundation": {
       "word": "foundation",
-      "word_key": "n2-150-foundation",
       "ipa": "[faʊnˈdeʃən]",
       "class_type": [
         {
@@ -1073,9 +1023,8 @@
         }
       ]
     },
-    {
+    "intuition": {
       "word": "intuition",
-      "word_key": "n2-151-intuition",
       "ipa": "[ˌɪntjuˈɪʃən]",
       "class_type": [
         {
@@ -1092,9 +1041,8 @@
         }
       ]
     },
-    {
+    "scrutiny": {
       "word": "scrutiny",
-      "word_key": "n2-152-scrutiny",
       "ipa": "[ˈskrutnɪ]",
       "class_type": [
         {
@@ -1111,9 +1059,8 @@
         }
       ]
     },
-    {
+    "aptitude": {
       "word": "aptitude",
-      "word_key": "n2-153-aptitude",
       "ipa": "[ˈæptəˌtjud]",
       "class_type": [
         {
@@ -1130,9 +1077,8 @@
         }
       ]
     },
-    {
+    "privilege": {
       "word": "privilege",
-      "word_key": "n2-154-privilege",
       "ipa": "[ˈprɪvəlɪdʒ]",
       "class_type": [
         {
@@ -1149,9 +1095,8 @@
         }
       ]
     },
-    {
+    "dignity": {
       "word": "dignity",
-      "word_key": "n2-155-dignity",
       "ipa": "[ˈdɪgnətɪ]",
       "class_type": [
         {
@@ -1173,9 +1118,8 @@
         }
       ]
     },
-    {
+    "phenomenon": {
       "word": "phenomenon",
-      "word_key": "n2-156-phenomenon",
       "ipa": "[fəˈnɑməˌnɑn]",
       "class_type": [
         {
@@ -1192,9 +1136,8 @@
         }
       ]
     },
-    {
+    "contingency": {
       "word": "contingency",
-      "word_key": "n2-157-contingency",
       "ipa": "[kənˈtɪndʒənsɪ]",
       "class_type": [
         {
@@ -1211,9 +1154,8 @@
         }
       ]
     },
-    {
+    "discrepancy": {
       "word": "discrepancy",
-      "word_key": "n2-158-discrepancy",
       "ipa": "[dɪˈskrɛpənsɪ]",
       "class_type": [
         {
@@ -1230,9 +1172,8 @@
         }
       ]
     },
-    {
+    "flaw": {
       "word": "flaw",
-      "word_key": "n2-159-flaw",
       "ipa": "[flɔ]",
       "class_type": [
         {
@@ -1249,9 +1190,8 @@
         }
       ]
     },
-    {
+    "burden": {
       "word": "burden",
-      "word_key": "n2-160-burden",
       "ipa": "[ˈbɝdn]",
       "class_type": [
         {
@@ -1277,9 +1217,8 @@
         }
       ]
     },
-    {
+    "bias": {
       "word": "bias",
-      "word_key": "n2-161-bias",
       "ipa": "[ˈbaɪəs]",
       "class_type": [
         {
@@ -1301,9 +1240,8 @@
         }
       ]
     },
-    {
+    "fatigue": {
       "word": "fatigue",
-      "word_key": "n2-162-fatigue",
       "ipa": "[fəˈtig]",
       "class_type": [
         {
@@ -1320,9 +1258,8 @@
         }
       ]
     },
-    {
+    "plight": {
       "word": "plight",
-      "word_key": "n2-163-plight",
       "ipa": "[plaɪt]",
       "class_type": [
         {
@@ -1339,9 +1276,8 @@
         }
       ]
     },
-    {
+    "remedy": {
       "word": "remedy",
-      "word_key": "n2-164-remedy",
       "ipa": "[ˈrɛmədɪ]",
       "class_type": [
         {
@@ -1358,9 +1294,8 @@
         }
       ]
     },
-    {
+    "proximity": {
       "word": "proximity",
-      "word_key": "n2-165-proximity",
       "ipa": "[prɑkˈsɪmətɪ]",
       "class_type": [
         {
@@ -1377,9 +1312,8 @@
         }
       ]
     },
-    {
+    "liaison": {
       "word": "liaison",
-      "word_key": "n2-166-liaison",
       "ipa": "[ˈlieˌzɑn]",
       "class_type": [
         {
@@ -1396,9 +1330,8 @@
         }
       ]
     },
-    {
+    "protocol": {
       "word": "protocol",
-      "word_key": "n2-167-protocol",
       "ipa": "[ˈprotəˌkɑl]",
       "class_type": [
         {
@@ -1415,9 +1348,8 @@
         }
       ]
     },
-    {
+    "conflict": {
       "word": "conflict",
-      "word_key": "n2-168-conflict",
       "ipa": "[ˈkɑnflɪkt]",
       "class_type": [
         {
@@ -1434,9 +1366,8 @@
         }
       ]
     },
-    {
+    "ambience": {
       "word": "ambience",
-      "word_key": "n2-169-ambience",
       "ipa": "[ˈæmbrəns]",
       "class_type": [
         {
@@ -1453,9 +1384,8 @@
         }
       ]
     },
-    {
+    "allure": {
       "word": "allure",
-      "word_key": "n2-170-allure",
       "ipa": "[əˈlʊr]",
       "class_type": [
         {
@@ -1472,9 +1402,8 @@
         }
       ]
     },
-    {
+    "bustle": {
       "word": "bustle",
-      "word_key": "n2-171-bustle",
       "ipa": "[ˈbʌsl]",
       "class_type": [
         {
@@ -1496,9 +1425,8 @@
         }
       ]
     },
-    {
+    "disclosure": {
       "word": "disclosure",
-      "word_key": "n2-172-disclosure",
       "ipa": "[dɪsˈkloʒɚ]",
       "class_type": [
         {
@@ -1515,9 +1443,8 @@
         }
       ]
     },
-    {
+    "momentum": {
       "word": "momentum",
-      "word_key": "n2-173-momentum",
       "ipa": "[moˈmɛntəm]",
       "class_type": [
         {
@@ -1543,9 +1470,8 @@
         }
       ]
     },
-    {
+    "leverage": {
       "word": "leverage",
-      "word_key": "n2-174-leverage",
       "ipa": "[ˈlɛvərɪdʒ]",
       "class_type": [
         {
@@ -1562,9 +1488,8 @@
         }
       ]
     },
-    {
+    "preoccupation": {
       "word": "preoccupation",
-      "word_key": "n2-175-preoccupation",
       "ipa": "[priˌɑkjəˈpeʃən]",
       "class_type": [
         {
@@ -1581,9 +1506,8 @@
         }
       ]
     },
-    {
+    "surplus": {
       "word": "surplus",
-      "word_key": "n2-176-surplus",
       "ipa": "[ˈsɝpləs]",
       "class_type": [
         {
@@ -1600,9 +1524,8 @@
         }
       ]
     },
-    {
+    "outfit": {
       "word": "outfit",
-      "word_key": "n2-177-outfit",
       "ipa": "[ˈaʊtˌfɪt]",
       "class_type": [
         {
@@ -1619,9 +1542,8 @@
         }
       ]
     },
-    {
+    "turnout": {
       "word": "turnout",
-      "word_key": "n2-178-turnout",
       "ipa": "[ˈtɝnˌaʊt]",
       "class_type": [
         {
@@ -1638,9 +1560,8 @@
         }
       ]
     },
-    {
+    "oversight": {
       "word": "oversight",
-      "word_key": "n2-179-oversight",
       "ipa": "[ˈovɚˌsaɪt]",
       "class_type": [
         {
@@ -1662,9 +1583,8 @@
         }
       ]
     },
-    {
+    "discretion": {
       "word": "discretion",
-      "word_key": "n2-180-discretion",
       "ipa": "[dɪˈskrɛʃən]",
       "class_type": [
         {
@@ -1690,9 +1610,8 @@
         }
       ]
     },
-    {
+    "ingredient": {
       "word": "ingredient",
-      "word_key": "n2-181-ingredient",
       "ipa": "[ɪnˈgridɪənt]",
       "class_type": [
         {
@@ -1709,9 +1628,8 @@
         }
       ]
     },
-    {
+    "appetite": {
       "word": "appetite",
-      "word_key": "n2-182-appetite",
       "ipa": "[ˈæpəˌtaɪt]",
       "class_type": [
         {
@@ -1728,9 +1646,8 @@
         }
       ]
     },
-    {
+    "showcase": {
       "word": "showcase",
-      "word_key": "n2-183-showcase",
       "ipa": "[ˈʃoˌkes]",
       "class_type": [
         {
@@ -1747,9 +1664,8 @@
         }
       ]
     },
-    {
+    "fanfare": {
       "word": "fanfare",
-      "word_key": "n2-184-fanfare",
       "ipa": "[ˈfænˌfɛr]",
       "class_type": [
         {
@@ -1766,9 +1682,8 @@
         }
       ]
     },
-    {
+    "typo": {
       "word": "typo",
-      "word_key": "n2-185-typo",
       "ipa": "[ˈtaɪpo]",
       "class_type": [
         {
@@ -1785,9 +1700,8 @@
         }
       ]
     },
-    {
+    "resilience": {
       "word": "resilience",
-      "word_key": "n2-186-resilience",
       "ipa": "[rɪˈzɪlɪəns]",
       "class_type": [
         {
@@ -1804,9 +1718,8 @@
         }
       ]
     },
-    {
+    "odds": {
       "word": "odds",
-      "word_key": "n2-187-odds",
       "ipa": "[ɑdz]",
       "class_type": [
         {
@@ -1828,9 +1741,8 @@
         }
       ]
     },
-    {
+    "proponent": {
       "word": "proponent",
-      "word_key": "n2-188-proponent",
       "ipa": "[prəˈponənt]",
       "class_type": [
         {
@@ -1847,9 +1759,8 @@
         }
       ]
     },
-    {
+    "proprietor": {
       "word": "proprietor",
-      "word_key": "n2-189-proprietor",
       "ipa": "[prəˈpraɪətɚ]",
       "class_type": [
         {
@@ -1866,9 +1777,8 @@
         }
       ]
     },
-    {
+    "intermission": {
       "word": "intermission",
-      "word_key": "n2-190-intermission",
       "ipa": "[ˌɪntɚˈmɪʃən]",
       "class_type": [
         {
@@ -1885,9 +1795,8 @@
         }
       ]
     },
-    {
+    "norm": {
       "word": "norm",
-      "word_key": "n2-191-norm",
       "ipa": "[nɔrm]",
       "class_type": [
         {
@@ -1909,9 +1818,8 @@
         }
       ]
     },
-    {
+    "outreach": {
       "word": "outreach",
-      "word_key": "n2-192-outreach",
       "ipa": "[ˈaʊtˌritʃ]",
       "class_type": [
         {
@@ -1928,9 +1836,8 @@
         }
       ]
     },
-    {
+    "inception": {
       "word": "inception",
-      "word_key": "n2-193-inception",
       "ipa": "[ɪnˈsɛpʃən]",
       "class_type": [
         {
@@ -1947,9 +1854,8 @@
         }
       ]
     },
-    {
+    "disruption": {
       "word": "disruption",
-      "word_key": "n2-194-disruption",
       "ipa": "[dɪsˈrʌpʃən]",
       "class_type": [
         {
@@ -1966,9 +1872,8 @@
         }
       ]
     },
-    {
+    "twist": {
       "word": "twist",
-      "word_key": "n2-195-twist",
       "ipa": "[twɪst]",
       "class_type": [
         {
@@ -1990,9 +1895,8 @@
         }
       ]
     },
-    {
+    "realignment": {
       "word": "realignment",
-      "word_key": "n2-196-realignment",
       "ipa": "[ˌriəˈlaɪnmənt]",
       "class_type": [
         {
@@ -2009,9 +1913,8 @@
         }
       ]
     },
-    {
+    "stalemate": {
       "word": "stalemate",
-      "word_key": "n2-197-stalemate",
       "ipa": "[ˈstelˌmet]",
       "class_type": [
         {
@@ -2028,9 +1931,8 @@
         }
       ]
     },
-    {
+    "implication": {
       "word": "implication",
-      "word_key": "n2-198-implication",
       "ipa": "[ˌɪmpləˈkeʃən]",
       "class_type": [
         {
@@ -2047,9 +1949,8 @@
         }
       ]
     },
-    {
+    "extravaganza": {
       "word": "extravaganza",
-      "word_key": "n2-199-extravaganza",
       "ipa": "[ɪkˌstrævəˈgænzə]",
       "class_type": [
         {
@@ -2066,9 +1967,8 @@
         }
       ]
     },
-    {
+    "juncture": {
       "word": "juncture",
-      "word_key": "n2-200-juncture",
       "ipa": "[ˈdʒʌŋktʃɚ]",
       "class_type": [
         {
@@ -2090,5 +1990,5 @@
         }
       ]
     }
-  ]
+  }
 }

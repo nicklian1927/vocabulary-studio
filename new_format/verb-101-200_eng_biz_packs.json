@@ -2,10 +2,9 @@
   "title": "動詞 Level 2 第 1 組（頁碼 24-25）",
   "active_pack_id": "verb_level2_sec_01_24_25",
   "description": "",
-  "words": [
-    {
+  "words": {
+    "proceed": {
       "word": "proceed",
-      "word_key": "v2-101-proceed",
       "ipa": "[prəˈsid]",
       "class_type": [
         {
@@ -27,9 +26,8 @@
         }
       ]
     },
-    {
+    "accommodate": {
       "word": "accommodate",
-      "word_key": "v2-102-accommodate",
       "ipa": "[əˈkɑməˌdet]",
       "class_type": [
         {
@@ -51,9 +49,8 @@
         }
       ]
     },
-    {
+    "perform": {
       "word": "perform",
-      "word_key": "v2-103-perform",
       "ipa": "[pɚˈfɔrm]",
       "class_type": [
         {
@@ -79,9 +76,8 @@
         }
       ]
     },
-    {
+    "undergo": {
       "word": "undergo",
-      "word_key": "v2-104-undergo",
       "ipa": "[ˌʌndɚˈgo]",
       "class_type": [
         {
@@ -98,9 +94,8 @@
         }
       ]
     },
-    {
+    "evaluate": {
       "word": "evaluate",
-      "word_key": "v2-105-evaluate",
       "ipa": "[ɪˈvæljuˌet]",
       "class_type": [
         {
@@ -126,9 +121,8 @@
         }
       ]
     },
-    {
+    "assess": {
       "word": "assess",
-      "word_key": "v2-106-assess",
       "ipa": "[əˈsɛs]",
       "class_type": [
         {
@@ -145,9 +139,8 @@
         }
       ]
     },
-    {
+    "demonstrate": {
       "word": "demonstrate",
-      "word_key": "v2-107-demonstrate",
       "ipa": "[ˈdɛmənˌstret]",
       "class_type": [
         {
@@ -164,9 +157,8 @@
         }
       ]
     },
-    {
+    "collaborate": {
       "word": "collaborate",
-      "word_key": "v2-108-collaborate",
       "ipa": "[kəˈlæbəˌret]",
       "class_type": [
         {
@@ -183,9 +175,8 @@
         }
       ]
     },
-    {
+    "reimburse": {
       "word": "reimburse",
-      "word_key": "v2-109-reimburse",
       "ipa": "[ˌriɪmˈbɝs]",
       "class_type": [
         {
@@ -202,9 +193,8 @@
         }
       ]
     },
-    {
+    "stack": {
       "word": "stack",
-      "word_key": "v2-110-stack",
       "ipa": "[stæk]",
       "class_type": [
         {
@@ -221,9 +211,8 @@
         }
       ]
     },
-    {
+    "facilitate": {
       "word": "facilitate",
-      "word_key": "v2-111-facilitate",
       "ipa": "[fəˈsɪləˌtet]",
       "class_type": [
         {
@@ -249,9 +238,8 @@
         }
       ]
     },
-    {
+    "renovate": {
       "word": "renovate",
-      "word_key": "v2-112-renovate",
       "ipa": "[ˈrɛnəˌvet]",
       "class_type": [
         {
@@ -268,9 +256,8 @@
         }
       ]
     },
-    {
+    "compile": {
       "word": "compile",
-      "word_key": "v2-113-compile",
       "ipa": "[kəmˈpaɪl]",
       "class_type": [
         {
@@ -287,9 +274,8 @@
         }
       ]
     },
-    {
+    "browse": {
       "word": "browse",
-      "word_key": "v2-114-browse",
       "ipa": "[braʊz]",
       "class_type": [
         {
@@ -306,9 +292,8 @@
         }
       ]
     },
-    {
+    "secure": {
       "word": "secure",
-      "word_key": "v2-115-secure",
       "ipa": "[sɪˈkjʊr]",
       "class_type": [
         {
@@ -330,9 +315,8 @@
         }
       ]
     },
-    {
+    "obtain": {
       "word": "obtain",
-      "word_key": "v2-116-obtain",
       "ipa": "[əbˈten]",
       "class_type": [
         {
@@ -349,9 +333,8 @@
         }
       ]
     },
-    {
+    "illustrate": {
       "word": "illustrate",
-      "word_key": "v2-117-illustrate",
       "ipa": "[ˈɪləˌstret]",
       "class_type": [
         {
@@ -368,9 +351,8 @@
         }
       ]
     },
-    {
+    "clarify": {
       "word": "clarify",
-      "word_key": "v2-118-clarify",
       "ipa": "[ˈklɛrəˌfaɪ]",
       "class_type": [
         {
@@ -387,9 +369,8 @@
         }
       ]
     },
-    {
+    "modify": {
       "word": "modify",
-      "word_key": "v2-119-modify",
       "ipa": "[ˈmɑdəˌfaɪ]",
       "class_type": [
         {
@@ -406,9 +387,8 @@
         }
       ]
     },
-    {
+    "allot": {
       "word": "allot",
-      "word_key": "v2-120-allot",
       "ipa": "[əˈlɑt]",
       "class_type": [
         {
@@ -430,9 +410,8 @@
         }
       ]
     },
-    {
+    "assume": {
       "word": "assume",
-      "word_key": "v2-121-assume",
       "ipa": "[əˈsjum]",
       "class_type": [
         {
@@ -454,9 +433,8 @@
         }
       ]
     },
-    {
+    "owe": {
       "word": "owe",
-      "word_key": "v2-122-owe",
       "ipa": "[o]",
       "class_type": [
         {
@@ -482,9 +460,8 @@
         }
       ]
     },
-    {
+    "investigate": {
       "word": "investigate",
-      "word_key": "v2-123-investigate",
       "ipa": "[ɪnˈvɛstəˌget]",
       "class_type": [
         {
@@ -501,9 +478,8 @@
         }
       ]
     },
-    {
+    "anticipate": {
       "word": "anticipate",
-      "word_key": "v2-124-anticipate",
       "ipa": "[ænˈtɪsəˌpet]",
       "class_type": [
         {
@@ -520,9 +496,8 @@
         }
       ]
     },
-    {
+    "assure": {
       "word": "assure",
-      "word_key": "v2-125-assure",
       "ipa": "[əˈʃʊr]",
       "class_type": [
         {
@@ -539,9 +514,8 @@
         }
       ]
     },
-    {
+    "comprise": {
       "word": "comprise",
-      "word_key": "v2-126-comprise",
       "ipa": "[kəmˈpraɪz]",
       "class_type": [
         {
@@ -558,9 +532,8 @@
         }
       ]
     },
-    {
+    "constitute": {
       "word": "constitute",
-      "word_key": "v2-127-constitute",
       "ipa": "[ˈkɑnstəˌtjut]",
       "class_type": [
         {
@@ -577,9 +550,8 @@
         }
       ]
     },
-    {
+    "institute": {
       "word": "institute",
-      "word_key": "v2-128-institute",
       "ipa": "[ˈɪnstəˌtjut]",
       "class_type": [
         {
@@ -596,9 +568,8 @@
         }
       ]
     },
-    {
+    "occur": {
       "word": "occur",
-      "word_key": "v2-129-occur",
       "ipa": "[əˈkɝ]",
       "class_type": [
         {
@@ -615,9 +586,8 @@
         }
       ]
     },
-    {
+    "suspend": {
       "word": "suspend",
-      "word_key": "v2-130-suspend",
       "ipa": "[səˈspɛnd]",
       "class_type": [
         {
@@ -634,9 +604,8 @@
         }
       ]
     },
-    {
+    "retain": {
       "word": "retain",
-      "word_key": "v2-131-retain",
       "ipa": "[rɪˈten]",
       "class_type": [
         {
@@ -662,9 +631,8 @@
         }
       ]
     },
-    {
+    "pursue": {
       "word": "pursue",
-      "word_key": "v2-132-pursue",
       "ipa": "[pɚˈsu]",
       "class_type": [
         {
@@ -690,9 +658,8 @@
         }
       ]
     },
-    {
+    "absorb": {
       "word": "absorb",
-      "word_key": "v2-133-absorb",
       "ipa": "[əbˈsɔrb]",
       "class_type": [
         {
@@ -718,9 +685,8 @@
         }
       ]
     },
-    {
+    "inherit": {
       "word": "inherit",
-      "word_key": "v2-134-inherit",
       "ipa": "[ɪnˈhɛrɪt]",
       "class_type": [
         {
@@ -742,9 +708,8 @@
         }
       ]
     },
-    {
+    "thrive": {
       "word": "thrive",
-      "word_key": "v2-135-thrive",
       "ipa": "[θraɪv]",
       "class_type": [
         {
@@ -761,9 +726,8 @@
         }
       ]
     },
-    {
+    "emerge": {
       "word": "emerge",
-      "word_key": "v2-136-emerge",
       "ipa": "[ɪˈmɝdʒ]",
       "class_type": [
         {
@@ -780,9 +744,8 @@
         }
       ]
     },
-    {
+    "generate": {
       "word": "generate",
-      "word_key": "v2-137-generate",
       "ipa": "[ˈdʒɛnəˌret]",
       "class_type": [
         {
@@ -799,9 +762,8 @@
         }
       ]
     },
-    {
+    "prescribe": {
       "word": "prescribe",
-      "word_key": "v2-138-prescribe",
       "ipa": "[prɪˈskraɪb]",
       "class_type": [
         {
@@ -818,9 +780,8 @@
         }
       ]
     },
-    {
+    "devise": {
       "word": "devise",
-      "word_key": "v2-139-devise",
       "ipa": "[dɪˈvaɪz]",
       "class_type": [
         {
@@ -837,9 +798,8 @@
         }
       ]
     },
-    {
+    "tailor": {
       "word": "tailor",
-      "word_key": "v2-140-tailor",
       "ipa": "[ˈtelɚ]",
       "class_type": [
         {
@@ -856,9 +816,8 @@
         }
       ]
     },
-    {
+    "surround": {
       "word": "surround",
-      "word_key": "v2-141-surround",
       "ipa": "[səˈraʊnd]",
       "class_type": [
         {
@@ -880,9 +839,8 @@
         }
       ]
     },
-    {
+    "reflect": {
       "word": "reflect",
-      "word_key": "v2-142-reflect",
       "ipa": "[rɪˈflɛkt]",
       "class_type": [
         {
@@ -899,9 +857,8 @@
         }
       ]
     },
-    {
+    "persist": {
       "word": "persist",
-      "word_key": "v2-143-persist",
       "ipa": "[pɚˈsɪst]",
       "class_type": [
         {
@@ -918,9 +875,8 @@
         }
       ]
     },
-    {
+    "explore": {
       "word": "explore",
-      "word_key": "v2-144-explore",
       "ipa": "[ɪkˈsplor]",
       "class_type": [
         {
@@ -937,9 +893,8 @@
         }
       ]
     },
-    {
+    "strive": {
       "word": "strive",
-      "word_key": "v2-145-strive",
       "ipa": "[straɪv]",
       "class_type": [
         {
@@ -961,9 +916,8 @@
         }
       ]
     },
-    {
+    "interact": {
       "word": "interact",
-      "word_key": "v2-146-interact",
       "ipa": "[ˌɪntɚˈækt]",
       "class_type": [
         {
@@ -980,9 +934,8 @@
         }
       ]
     },
-    {
+    "accompany": {
       "word": "accompany",
-      "word_key": "v2-147-accompany",
       "ipa": "[əˈkʌmpənɪ]",
       "class_type": [
         {
@@ -1004,9 +957,8 @@
         }
       ]
     },
-    {
+    "stroll": {
       "word": "stroll",
-      "word_key": "v2-148-stroll",
       "ipa": "[strol]",
       "class_type": [
         {
@@ -1023,9 +975,8 @@
         }
       ]
     },
-    {
+    "preside": {
       "word": "preside",
-      "word_key": "v2-149-preside",
       "ipa": "[prɪˈzaɪd]",
       "class_type": [
         {
@@ -1047,9 +998,8 @@
         }
       ]
     },
-    {
+    "solicit": {
       "word": "solicit",
-      "word_key": "v2-150-solicit",
       "ipa": "[səˈlɪsɪt]",
       "class_type": [
         {
@@ -1066,9 +1016,8 @@
         }
       ]
     },
-    {
+    "authorize": {
       "word": "authorize",
-      "word_key": "v2-151-authorize",
       "ipa": "[ˈɔθəˌraɪz]",
       "class_type": [
         {
@@ -1085,9 +1034,8 @@
         }
       ]
     },
-    {
+    "endorse": {
       "word": "endorse",
-      "word_key": "v2-152-endorse",
       "ipa": "[ɪnˈdɔrs]",
       "class_type": [
         {
@@ -1104,9 +1052,8 @@
         }
       ]
     },
-    {
+    "implement": {
       "word": "implement",
-      "word_key": "v2-153-implement",
       "ipa": "[ˈɪmpləˌmɛnt]",
       "class_type": [
         {
@@ -1132,9 +1079,8 @@
         }
       ]
     },
-    {
+    "merge": {
       "word": "merge",
-      "word_key": "v2-154-merge",
       "ipa": "[mɝdʒ]",
       "class_type": [
         {
@@ -1151,9 +1097,8 @@
         }
       ]
     },
-    {
+    "seal": {
       "word": "seal",
-      "word_key": "v2-155-seal",
       "ipa": "[sil]",
       "class_type": [
         {
@@ -1179,9 +1124,8 @@
         }
       ]
     },
-    {
+    "unveil": {
       "word": "unveil",
-      "word_key": "v2-156-unveil",
       "ipa": "[ʌnˈvel]",
       "class_type": [
         {
@@ -1198,9 +1142,8 @@
         }
       ]
     },
-    {
+    "expedite": {
       "word": "expedite",
-      "word_key": "v2-157-expedite",
       "ipa": "[ˈɛkspəˌdaɪt]",
       "class_type": [
         {
@@ -1217,9 +1160,8 @@
         }
       ]
     },
-    {
+    "defer": {
       "word": "defer",
-      "word_key": "v2-158-defer",
       "ipa": "[dɪˈfɝ]",
       "class_type": [
         {
@@ -1236,9 +1178,8 @@
         }
       ]
     },
-    {
+    "incur": {
       "word": "incur",
-      "word_key": "v2-159-incur",
       "ipa": "[ɪnˈkɝ]",
       "class_type": [
         {
@@ -1264,9 +1205,8 @@
         }
       ]
     },
-    {
+    "expose": {
       "word": "expose",
-      "word_key": "v2-160-expose",
       "ipa": "[ɪkˈspoz]",
       "class_type": [
         {
@@ -1288,9 +1228,8 @@
         }
       ]
     },
-    {
+    "impose": {
       "word": "impose",
-      "word_key": "v2-161-impose",
       "ipa": "[ɪmˈpoz]",
       "class_type": [
         {
@@ -1312,9 +1251,8 @@
         }
       ]
     },
-    {
+    "classify": {
       "word": "classify",
-      "word_key": "v2-162-classify",
       "ipa": "[ˈklæsəˌfaɪ]",
       "class_type": [
         {
@@ -1331,9 +1269,8 @@
         }
       ]
     },
-    {
+    "resume": {
       "word": "resume",
-      "word_key": "v2-163-resume",
       "ipa": "[rɪˈzjum]",
       "class_type": [
         {
@@ -1350,9 +1287,8 @@
         }
       ]
     },
-    {
+    "retrieve": {
       "word": "retrieve",
-      "word_key": "v2-164-retrieve",
       "ipa": "[rɪˈtriv]",
       "class_type": [
         {
@@ -1369,9 +1305,8 @@
         }
       ]
     },
-    {
+    "conform": {
       "word": "conform",
-      "word_key": "v2-165-conform",
       "ipa": "[kənˈfɔrm]",
       "class_type": [
         {
@@ -1393,9 +1328,8 @@
         }
       ]
     },
-    {
+    "waive": {
       "word": "waive",
-      "word_key": "v2-166-waive",
       "ipa": "[wev]",
       "class_type": [
         {
@@ -1412,9 +1346,8 @@
         }
       ]
     },
-    {
+    "forbid": {
       "word": "forbid",
-      "word_key": "v2-167-forbid",
       "ipa": "[fɚˈbɪd]",
       "class_type": [
         {
@@ -1436,9 +1369,8 @@
         }
       ]
     },
-    {
+    "revoke": {
       "word": "revoke",
-      "word_key": "v2-168-revoke",
       "ipa": "[rɪˈvok]",
       "class_type": [
         {
@@ -1455,9 +1387,8 @@
         }
       ]
     },
-    {
+    "squeeze": {
       "word": "squeeze",
-      "word_key": "v2-169-squeeze",
       "ipa": "[skwiz]",
       "class_type": [
         {
@@ -1479,9 +1410,8 @@
         }
       ]
     },
-    {
+    "compel": {
       "word": "compel",
-      "word_key": "v2-170-compel",
       "ipa": "[kəmˈpɛl]",
       "class_type": [
         {
@@ -1503,9 +1433,8 @@
         }
       ]
     },
-    {
+    "dismiss": {
       "word": "dismiss",
-      "word_key": "v2-171-dismiss",
       "ipa": "[dɪsˈmɪs]",
       "class_type": [
         {
@@ -1527,9 +1456,8 @@
         }
       ]
     },
-    {
+    "discard": {
       "word": "discard",
-      "word_key": "v2-172-discard",
       "ipa": "[dɪsˈkɑrd]",
       "class_type": [
         {
@@ -1546,9 +1474,8 @@
         }
       ]
     },
-    {
+    "incorporate": {
       "word": "incorporate",
-      "word_key": "v2-173-incorporate",
       "ipa": "[ɪnˈkɔrpəˌret]",
       "class_type": [
         {
@@ -1570,9 +1497,8 @@
         }
       ]
     },
-    {
+    "integrate": {
       "word": "integrate",
-      "word_key": "v2-174-integrate",
       "ipa": "[ˈɪntəˌgret]",
       "class_type": [
         {
@@ -1589,9 +1515,8 @@
         }
       ]
     },
-    {
+    "embrace": {
       "word": "embrace",
-      "word_key": "v2-175-embrace",
       "ipa": "[ɪmˈbres]",
       "class_type": [
         {
@@ -1608,9 +1533,8 @@
         }
       ]
     },
-    {
+    "enhance": {
       "word": "enhance",
-      "word_key": "v2-176-enhance",
       "ipa": "[ɪnˈhæns]",
       "class_type": [
         {
@@ -1627,9 +1551,8 @@
         }
       ]
     },
-    {
+    "consolidate": {
       "word": "consolidate",
-      "word_key": "v2-177-consolidate",
       "ipa": "[kənˈsɑləˌdet]",
       "class_type": [
         {
@@ -1646,9 +1569,8 @@
         }
       ]
     },
-    {
+    "penetrate": {
       "word": "penetrate",
-      "word_key": "v2-178-penetrate",
       "ipa": "[ˈpɛnəˌtret]",
       "class_type": [
         {
@@ -1665,9 +1587,8 @@
         }
       ]
     },
-    {
+    "accumulate": {
       "word": "accumulate",
-      "word_key": "v2-179-accumulate",
       "ipa": "[əˈkjumjəˌlet]",
       "class_type": [
         {
@@ -1684,9 +1605,8 @@
         }
       ]
     },
-    {
+    "stimulate": {
       "word": "stimulate",
-      "word_key": "v2-180-stimulate",
       "ipa": "[ˈstɪmjəˌlet]",
       "class_type": [
         {
@@ -1703,9 +1623,8 @@
         }
       ]
     },
-    {
+    "deduct": {
       "word": "deduct",
-      "word_key": "v2-181-deduct",
       "ipa": "[dɪˈdʌkt]",
       "class_type": [
         {
@@ -1722,9 +1641,8 @@
         }
       ]
     },
-    {
+    "detect": {
       "word": "detect",
-      "word_key": "v2-182-detect",
       "ipa": "[dɪˈtɛkt]",
       "class_type": [
         {
@@ -1741,9 +1659,8 @@
         }
       ]
     },
-    {
+    "foster": {
       "word": "foster",
-      "word_key": "v2-183-foster",
       "ipa": "[ˈfɑstɚ]",
       "class_type": [
         {
@@ -1760,9 +1677,8 @@
         }
       ]
     },
-    {
+    "assert": {
       "word": "assert",
-      "word_key": "v2-184-assert",
       "ipa": "[əˈsɝt]",
       "class_type": [
         {
@@ -1779,9 +1695,8 @@
         }
       ]
     },
-    {
+    "demolish": {
       "word": "demolish",
-      "word_key": "v2-185-demolish",
       "ipa": "[dɪˈmɑlɪʃ]",
       "class_type": [
         {
@@ -1798,9 +1713,8 @@
         }
       ]
     },
-    {
+    "exhaust": {
       "word": "exhaust",
-      "word_key": "v2-186-exhaust",
       "ipa": "[ɪgˈzɔst]",
       "class_type": [
         {
@@ -1817,9 +1731,8 @@
         }
       ]
     },
-    {
+    "deteriorate": {
       "word": "deteriorate",
-      "word_key": "v2-187-deteriorate",
       "ipa": "[dɪˈtɪrɪəˌret]",
       "class_type": [
         {
@@ -1836,9 +1749,8 @@
         }
       ]
     },
-    {
+    "distract": {
       "word": "distract",
-      "word_key": "v2-188-distract",
       "ipa": "[dɪˈstrækt]",
       "class_type": [
         {
@@ -1855,9 +1767,8 @@
         }
       ]
     },
-    {
+    "attribute": {
       "word": "attribute",
-      "word_key": "v2-189-attribute",
       "ipa": "[əˈtrɪbjut]",
       "class_type": [
         {
@@ -1879,9 +1790,8 @@
         }
       ]
     },
-    {
+    "eliminate": {
       "word": "eliminate",
-      "word_key": "v2-190-eliminate",
       "ipa": "[ɪˈlɪməˌnet]",
       "class_type": [
         {
@@ -1898,9 +1808,8 @@
         }
       ]
     },
-    {
+    "alleviate": {
       "word": "alleviate",
-      "word_key": "v2-191-alleviate",
       "ipa": "[əˈliviˌet]",
       "class_type": [
         {
@@ -1917,9 +1826,8 @@
         }
       ]
     },
-    {
+    "evacuate": {
       "word": "evacuate",
-      "word_key": "v2-192-evacuate",
       "ipa": "[ɪˈvækjʊˌet]",
       "class_type": [
         {
@@ -1936,9 +1844,8 @@
         }
       ]
     },
-    {
+    "scatter": {
       "word": "scatter",
-      "word_key": "v2-193-scatter",
       "ipa": "[ˈskætɚ]",
       "class_type": [
         {
@@ -1955,9 +1862,8 @@
         }
       ]
     },
-    {
+    "reprimand": {
       "word": "reprimand",
-      "word_key": "v2-194-reprimand",
       "ipa": "[ˈrɛprəˌmænd]",
       "class_type": [
         {
@@ -1974,9 +1880,8 @@
         }
       ]
     },
-    {
+    "misplace": {
       "word": "misplace",
-      "word_key": "v2-195-misplace",
       "ipa": "[mɪsˈples]",
       "class_type": [
         {
@@ -1993,9 +1898,8 @@
         }
       ]
     },
-    {
+    "fluctuate": {
       "word": "fluctuate",
-      "word_key": "v2-196-fluctuate",
       "ipa": "[ˈflʌktʃʊˌet]",
       "class_type": [
         {
@@ -2012,9 +1916,8 @@
         }
       ]
     },
-    {
+    "culminate": {
       "word": "culminate",
-      "word_key": "v2-197-culminate",
       "ipa": "[ˈkʌlməˌnet]",
       "class_type": [
         {
@@ -2031,9 +1934,8 @@
         }
       ]
     },
-    {
+    "jeopardize": {
       "word": "jeopardize",
-      "word_key": "v2-198-jeopardize",
       "ipa": "[ˈdʒɛpɚˌdaɪz]",
       "class_type": [
         {
@@ -2050,9 +1952,8 @@
         }
       ]
     },
-    {
+    "aggravate": {
       "word": "aggravate",
-      "word_key": "v2-199-aggravate",
       "ipa": "[ˈægrəˌvet]",
       "class_type": [
         {
@@ -2069,9 +1970,8 @@
         }
       ]
     },
-    {
+    "digress": {
       "word": "digress",
-      "word_key": "v2-200-digress",
       "ipa": "[daɪˈgrɛs]",
       "class_type": [
         {
@@ -2088,5 +1988,5 @@
         }
       ]
     }
-  ]
+  }
 }
