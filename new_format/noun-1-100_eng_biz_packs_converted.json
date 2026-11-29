@@ -1,0 +1,3327 @@
+{
+  "title": "名詞 Level 1 第 1 組（頁碼 90-91）",
+  "active_pack_id": "noun_level1_sec_01_90_91",
+  "description": "",
+  "words": [
+    {
+      "word": "duty",
+      "word_key": "n1-1-duty",
+      "ipa": "[ˈdjutɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "工作，職責；責任"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "on-call duty",
+          "meaning_zh": "值班職責（維運／SRE）"
+        },
+        {
+          "phrase": "core duty",
+          "meaning_zh": "核心職責"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The boss gave me an overseas duty.",
+          "zh": "老闆交給我一項海外的工作。"
+        },
+        {
+          "en": "Rotating on-call duty is shared across the backend engineering team.",
+          "zh": "後端工程團隊輪流分擔值班職責。"
+        }
+      ]
+    },
+    {
+      "word": "policy",
+      "word_key": "n1-2-policy",
+      "ipa": "[ˈpɑləsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "政策，方針"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "an insurance policy",
+          "meaning_zh": "保險契約，保單"
+        },
+        {
+          "phrase": "retry policy",
+          "meaning_zh": "重試策略"
+        },
+        {
+          "phrase": "access control policy",
+          "meaning_zh": "存取控制政策"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Keep in mind that some company policies will change next week.",
+          "zh": "請記得公司的部分政策將在下週更動。"
+        },
+        {
+          "en": "We updated the API retry policy to prevent cascading failures during traffic spikes.",
+          "zh": "我們更新了 API 重試策略，以避免流量尖峰時發生連鎖故障。"
+        }
+      ]
+    },
+    {
+      "word": "room",
+      "word_key": "n1-3-room",
+      "ipa": "[rum]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "空間；房間"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "room for growth",
+          "meaning_zh": "成長空間"
+        },
+        {
+          "phrase": "headroom",
+          "meaning_zh": "容量餘裕／效能空間"
+        },
+        {
+          "phrase": "room for optimization",
+          "meaning_zh": "最佳化空間"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We'll make room for new seasonal items.",
+          "zh": "我們會為新的季節性商品騰出空間。"
+        },
+        {
+          "en": "There is still room for optimization in our database query execution plans.",
+          "zh": "我們的資料庫查詢執行計畫仍有最佳化空間。"
+        }
+      ]
+    },
+    {
+      "word": "factor",
+      "word_key": "n1-4-factor",
+      "ipa": "[ˈfæktɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "因素；要素"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "an important / key factor in A",
+          "meaning_zh": "A 的重要元素"
+        },
+        {
+          "phrase": "factor in A",
+          "meaning_zh": "將 A 算進去"
+        },
+        {
+          "phrase": "bottleneck factor",
+          "meaning_zh": "瓶頸因素"
+        },
+        {
+          "phrase": "factor in latency",
+          "meaning_zh": "將延遲算進去"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Price isn't the most important factor in selling furniture.",
+          "zh": "販售家具時，價格並非最重要的考量因素。"
+        },
+        {
+          "en": "We must factor in network latency when setting service timeouts.",
+          "zh": "設定服務逾時時間時，必須將網路延遲算進去。"
+        }
+      ]
+    },
+    {
+      "word": "fun",
+      "word_key": "n1-5-fun",
+      "ipa": "[fʌn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "樂趣；玩笑"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "have fun",
+          "meaning_zh": "玩得高興"
+        },
+        {
+          "phrase": "for fun",
+          "meaning_zh": "為了好玩"
+        },
+        {
+          "phrase": "proof of concept for fun",
+          "meaning_zh": "純粹實驗性質的概念驗證"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I always have fun learning new things.",
+          "zh": "我總是樂於學習新事物。"
+        },
+        {
+          "en": "I built a small CLI tool for fun over the weekend to automate log parsing.",
+          "zh": "我週末為了好玩寫了一個小型 CLI 工具，用來自動化解析日誌。"
+        }
+      ]
+    },
+    {
+      "word": "rest",
+      "word_key": "n1-6-rest",
+      "ipa": "[rɛst]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 休息 / 動 休息"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "take a rest",
+          "meaning_zh": "休息"
+        },
+        {
+          "phrase": "take a brief rest",
+          "meaning_zh": "稍作休息"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You should go home and take a good rest.",
+          "zh": "你應該回家好好休息。"
+        },
+        {
+          "en": "Let's take a ten-minute rest before diving into the architecture review.",
+          "zh": "在深入架構審查之前，我们先休息十分鐘。"
+        }
+      ]
+    },
+    {
+      "word": "fee",
+      "word_key": "n1-7-fee",
+      "ipa": "[fi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "費用"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "transaction fee",
+          "meaning_zh": "交易手續費"
+        },
+        {
+          "phrase": "API usage fee",
+          "meaning_zh": "API 使用費"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The admission fee is €6 for adults.",
+          "zh": "成人的入場費用是六歐元。"
+        },
+        {
+          "en": "The payment gateway charges a small processing fee per transaction.",
+          "zh": "金流閘道會針對每筆交易收取一筆小額處理費。"
+        }
+      ]
+    },
+    {
+      "word": "role",
+      "word_key": "n1-8-role",
+      "ipa": "[rol]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "角色"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "play a role in A",
+          "meaning_zh": "在 A 中扮演角色"
+        },
+        {
+          "phrase": "key role in architecture",
+          "meaning_zh": "在架構中扮演關鍵角色"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Mr. Taylor wasn't certain what his role in the project was.",
+          "zh": "泰勒先生不太確定自己在這項企劃中扮演什麼樣的角色。"
+        },
+        {
+          "en": "Message queues play a critical role in decoupling asynchronous services.",
+          "zh": "訊息佇列在解耦非同步服務中扮演關鍵角色。"
+        }
+      ]
+    },
+    {
+      "word": "decade",
+      "word_key": "n1-9-decade",
+      "ipa": "[ˈdɛked]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "十年"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "over the past decade",
+          "meaning_zh": "過去十年來"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I've worked as a broadcaster for three decades.",
+          "zh": "我已經當廣播員 30 年了。"
+        },
+        {
+          "en": "Enterprise software has shifted from monoliths to cloud-native systems over the past decade.",
+          "zh": "過去十年來，企業軟體已從單體式架構轉向雲原生系統。"
+        }
+      ]
+    },
+    {
+      "word": "delay",
+      "word_key": "n1-10-delay",
+      "ipa": "[dɪˈle]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 延誤，耽擱 / 動 延誤"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "deployment delay",
+          "meaning_zh": "部署延誤"
+        },
+        {
+          "phrase": "without delay",
+          "meaning_zh": "立即、毫不延遲"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "After a delay of three hours, the plane finally took off.",
+          "zh": "飛機誤點三小時後終於起飛了。"
+        },
+        {
+          "en": "A failed migration script caused a two-hour release delay.",
+          "zh": "失敗的遷移腳本導致發布延誤了兩小時。"
+        }
+      ]
+    },
+    {
+      "word": "field",
+      "word_key": "n1-11-field",
+      "ipa": "[fild]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "領域，範疇"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "in the field of A",
+          "meaning_zh": "在 A 的領域"
+        },
+        {
+          "phrase": "in the field of distributed systems",
+          "meaning_zh": "在分散式系統領域"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He hopes to find work in the field of advertising.",
+          "zh": "他想在廣告業找工作。"
+        },
+        {
+          "en": "She specializes in the field of high-concurrency backend engineering.",
+          "zh": "她專精於高併發後端工程領域。"
+        }
+      ]
+    },
+    {
+      "word": "public",
+      "word_key": "n1-12-public",
+      "ipa": "[ˈpʌblɪk]",
+      "class_type": [
+        {
+          "pos": "noun / adjective",
+          "meaning_zh": "名 民眾，大眾 / 形 公眾的，公共的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "the public",
+          "meaning_zh": "一般民眾、大眾"
+        },
+        {
+          "phrase": "in public",
+          "meaning_zh": "當眾；公開地"
+        },
+        {
+          "phrase": "public API",
+          "meaning_zh": "公開 API"
+        },
+        {
+          "phrase": "public release",
+          "meaning_zh": "公開發布"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The garden is closed to the public during the winter season.",
+          "zh": "這座花園在冬天不開放民眾參觀。"
+        },
+        {
+          "en": "We documented all breaking changes before opening the public beta.",
+          "zh": "在開放公開測試版之前，我們記錄了所有不相容變更。"
+        }
+      ]
+    },
+    {
+      "word": "quality",
+      "word_key": "n1-13-quality",
+      "ipa": "[ˈkwɑlətɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "品質"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "quality control",
+          "meaning_zh": "品質控管"
+        },
+        {
+          "phrase": "quality of life",
+          "meaning_zh": "生活品質"
+        },
+        {
+          "phrase": "code quality",
+          "meaning_zh": "程式碼品質"
+        },
+        {
+          "phrase": "data quality",
+          "meaning_zh": "資料品質"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "\"Quality first\" is our company's motto.",
+          "zh": "「品質第一」是我們公司的座右銘。"
+        },
+        {
+          "en": "Automated tests and code reviews keep our production code quality high.",
+          "zh": "自動化測試與程式碼審查讓我們的正式環境程式碼品質維持在高水準。"
+        }
+      ]
+    },
+    {
+      "word": "addition",
+      "word_key": "n1-14-addition",
+      "ipa": "[əˈdɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "新增的人或物；附加"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a welcome addition to the team",
+          "meaning_zh": "團隊中受歡迎的新成員／新功能"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You are a valuable addition to our department.",
+          "zh": "你是我們部門的重要新血。"
+        },
+        {
+          "en": "Real-time alerting is a valuable addition to our observability stack.",
+          "zh": "即時告警是我們可觀測性技術堆疊中很有價值的補充。"
+        }
+      ]
+    },
+    {
+      "word": "move",
+      "word_key": "n1-15-move",
+      "ipa": "[muv]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "對策；移動"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a next move",
+          "meaning_zh": "下一步"
+        },
+        {
+          "phrase": "strategic move",
+          "meaning_zh": "策略性舉措"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I think buying that startup is a smart move.",
+          "zh": "我認為收購那間新創公司是明智之舉。"
+        },
+        {
+          "en": "Migrating to containerized deployments was a smart move for scalability.",
+          "zh": "為了擴充性而遷移至容器化部署是明智之舉。"
+        }
+      ]
+    },
+    {
+      "word": "matter",
+      "word_key": "n1-16-matter",
+      "ipa": "[ˈmætɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "問題；事情"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a different matter",
+          "meaning_zh": "另一回事"
+        },
+        {
+          "phrase": "What's the matter?",
+          "meaning_zh": "怎麼回事？出了什麼問題？"
+        },
+        {
+          "phrase": "a critical matter",
+          "meaning_zh": "關鍵問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Lack of funds is another matter we must discuss.",
+          "zh": "缺乏資金是我們得討論的另一個問題。"
+        },
+        {
+          "en": "Data consistency across microservices is a matter we need to resolve early.",
+          "zh": "微服務之間的資料一致性是我們需要及早解決的問題。"
+        }
+      ]
+    },
+    {
+      "word": "stuff",
+      "word_key": "n1-17-stuff",
+      "ipa": "[stʌf]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "東西；材料"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "sweet stuff",
+          "meaning_zh": "甜食"
+        },
+        {
+          "phrase": "fishing stuff",
+          "meaning_zh": "釣魚用具"
+        },
+        {
+          "phrase": "legacy stuff",
+          "meaning_zh": "遺留的舊系統／舊程式"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I have a weakness for sweet stuff.",
+          "zh": "我非常喜歡甜食。"
+        },
+        {
+          "en": "We still maintain some legacy stuff from the first product version.",
+          "zh": "我們仍在維護第一版產品留下的部分舊系統。"
+        }
+      ]
+    },
+    {
+      "word": "line",
+      "word_key": "n1-18-line",
+      "ipa": "[laɪn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "商品類別；線條"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "product line",
+          "meaning_zh": "產品線"
+        },
+        {
+          "phrase": "command line",
+          "meaning_zh": "命令列"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our new line of sport shoes is selling well.",
+          "zh": "我們的新款運動鞋賣得很好。"
+        },
+        {
+          "en": "The new SaaS product line targets mid-sized enterprise clients.",
+          "zh": "這條新的 SaaS 產品線鎖定中型企業客戶。"
+        }
+      ]
+    },
+    {
+      "word": "unit",
+      "word_key": "n1-19-unit",
+      "ipa": "[ˈjunɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "一個；單位"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "price per unit / unit price",
+          "meaning_zh": "單價"
+        },
+        {
+          "phrase": "a sink unit",
+          "meaning_zh": "整套洗手台設備"
+        },
+        {
+          "phrase": "unit test",
+          "meaning_zh": "單元測試"
+        },
+        {
+          "phrase": "business unit",
+          "meaning_zh": "事業單位"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We are still negotiating with the vendor on price per unit.",
+          "zh": "我們還在跟供應商商量商品的單價。"
+        },
+        {
+          "en": "Every core service module must have deterministic unit tests.",
+          "zh": "每個核心服務模組都必須具備可預測的單元測試。"
+        }
+      ]
+    },
+    {
+      "word": "amount",
+      "word_key": "n1-20-amount",
+      "ipa": "[əˈmaʊnt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "總額；數量"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a large amount of data",
+          "meaning_zh": "大量資料"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Maggie couldn't pay the full amount of the bill.",
+          "zh": "梅姬沒辦法全額支付這筆帳單。"
+        },
+        {
+          "en": "The ingestion pipeline processes a huge amount of event logs every minute.",
+          "zh": "資料攝取管線每分鐘處理大量事件日誌。"
+        }
+      ]
+    },
+    {
+      "word": "deal",
+      "word_key": "n1-21-deal",
+      "ipa": "[dil]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "交易；大量"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "seal/close/land/strike a deal",
+          "meaning_zh": "達成交易；完成交易"
+        },
+        {
+          "phrase": "enterprise deal",
+          "meaning_zh": "企業級交易／合約"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I'm going to Seattle to close a deal with the client.",
+          "zh": "我要去西雅圖跟客戶完成一筆交易。"
+        },
+        {
+          "en": "The sales team closed three annual enterprise deals this quarter.",
+          "zh": "業務團隊本季完成了三筆年度企業合約。"
+        }
+      ]
+    },
+    {
+      "word": "rate",
+      "word_key": "n1-22-rate",
+      "ipa": "[ret]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 價格；比例 / 動 給予評價"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "interest rates",
+          "meaning_zh": "利率"
+        },
+        {
+          "phrase": "heart rate",
+          "meaning_zh": "心跳速率"
+        },
+        {
+          "phrase": "error rate",
+          "meaning_zh": "錯誤率"
+        },
+        {
+          "phrase": "conversion rate",
+          "meaning_zh": "轉換率"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You can reserve a room in the conference hotel at a special rate.",
+          "zh": "您可用優惠價在會議酒店預訂一間房間。"
+        },
+        {
+          "en": "The 5xx error rate spiked right after the rollout started.",
+          "zh": "發布開始後，5xx 錯誤率隨即飆升。"
+        }
+      ]
+    },
+    {
+      "word": "item",
+      "word_key": "n1-23-item",
+      "ipa": "[ˈaɪtəm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "品目；項目"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "line item",
+          "meaning_zh": "明細項目"
+        },
+        {
+          "phrase": "action item",
+          "meaning_zh": "待辦行動項目"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We have a broad selection of gift items, such as T-shirts and keychains.",
+          "zh": "我們有T恤和鑰匙圈等多種禮品可供挑選。"
+        },
+        {
+          "en": "Let's list every action item from the post-mortem meeting.",
+          "zh": "我們把檢討會議的每一項行動項目都列出來。"
+        }
+      ]
+    },
+    {
+      "word": "demand",
+      "word_key": "n1-24-demand",
+      "ipa": "[dɪˈmænd]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 需求，要求 / 動 要求"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "high demand",
+          "meaning_zh": "高需求"
+        },
+        {
+          "phrase": "on demand",
+          "meaning_zh": "隨需、按需"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The demand for high-rise apartments is increasing as the economy grows.",
+          "zh": "隨著經濟成長，高層公寓的需求逐日俱增。"
+        },
+        {
+          "en": "Compute resources scale automatically when traffic demand increases.",
+          "zh": "當流量需求增加時，運算資源會自動擴展。"
+        }
+      ]
+    },
+    {
+      "word": "manner",
+      "word_key": "n1-25-manner",
+      "ipa": "[ˈmænɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "方法；態度"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "in a timely manner",
+          "meaning_zh": "及時地"
+        },
+        {
+          "phrase": "in an efficient manner",
+          "meaning_zh": "有效率地"
+        },
+        {
+          "phrase": "in a scalable manner",
+          "meaning_zh": "以可擴展的方式"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "In future, we have to hire staff in a more timely manner.",
+          "zh": "未來我們必須採取更及時的做法招聘員工。"
+        },
+        {
+          "en": "Alerts must be triaged in a timely manner to protect our SLA.",
+          "zh": "告警必須及時處理，以保障我們的 SLA。"
+        }
+      ]
+    },
+    {
+      "word": "content",
+      "word_key": "n1-26-content",
+      "ipa": "[ˈkɑntɛnt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "內容，要旨"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a table of contents",
+          "meaning_zh": "目次，目錄"
+        },
+        {
+          "phrase": "payload content",
+          "meaning_zh": "酬載內容"
+        },
+        {
+          "phrase": "content delivery",
+          "meaning_zh": "內容遞送"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The customs officer opened my suitcase to inspect its contents.",
+          "zh": "海關人員打開我的手提行李箱，檢查裡面的物品。"
+        },
+        {
+          "en": "Validate the request payload content before writing to the database.",
+          "zh": "寫入資料庫之前，先驗證請求酬載內容。"
+        }
+      ]
+    },
+    {
+      "word": "element",
+      "word_key": "n1-27-element",
+      "ipa": "[ˈɛləmənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "要素，成分"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a key/vital element",
+          "meaning_zh": "關鍵要素"
+        },
+        {
+          "phrase": "chemical elements",
+          "meaning_zh": "化學元素"
+        },
+        {
+          "phrase": "core element",
+          "meaning_zh": "核心要素"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Perseverance is a key element to success.",
+          "zh": "毅力是成功的要素。"
+        },
+        {
+          "en": "Idempotency is a key element in reliable payment processing.",
+          "zh": "冪等性是可靠金流處理的關鍵要素。"
+        }
+      ]
+    },
+    {
+      "word": "view",
+      "word_key": "n1-28-view",
+      "ipa": "[vju]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 看法，觀點；景色 / 動 看待；觀看"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a panoramic view",
+          "meaning_zh": "全景"
+        },
+        {
+          "phrase": "from a technical point of view",
+          "meaning_zh": "從技術角度來看"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "His view of the new project is too optimistic.",
+          "zh": "他對新企劃的看法過於樂觀。"
+        },
+        {
+          "en": "From a system design view, caching reduces read pressure on the primary DB.",
+          "zh": "從系統設計角度來看，快取能減輕主資料庫的讀取壓力。"
+        }
+      ]
+    },
+    {
+      "word": "review",
+      "word_key": "n1-29-review",
+      "ipa": "[rɪˈvju]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "檢查；評論；複習"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "book reviews",
+          "meaning_zh": "書評"
+        },
+        {
+          "phrase": "end-of-year review",
+          "meaning_zh": "年終回顧"
+        },
+        {
+          "phrase": "code review",
+          "meaning_zh": "程式碼審查"
+        },
+        {
+          "phrase": "design review",
+          "meaning_zh": "設計審查"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "City officials came for a review of safety measures.",
+          "zh": "市府官員前來檢查安全措施。"
+        },
+        {
+          "en": "Every pull request requires at least one thorough code review before merging.",
+          "zh": "每個拉取請求在合併前都至少需要一次完整的程式碼審查。"
+        }
+      ]
+    },
+    {
+      "word": "aim",
+      "word_key": "n1-30-aim",
+      "ipa": "[em]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 目標，目的；瞄準方向 / 動 瞄準"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "achieve an aim",
+          "meaning_zh": "達成目標"
+        },
+        {
+          "phrase": "performance aim",
+          "meaning_zh": "效能目標"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our ultimate aim is to provide opportunities for jobless young people.",
+          "zh": "我們的終極目標是為失業的年輕人提供機會。"
+        },
+        {
+          "en": "Our primary aim for this sprint is to cut p99 latency in half.",
+          "zh": "我們這個衝刺的首要目標是將 p99 延遲減半。"
+        }
+      ]
+    },
+    {
+      "word": "generation",
+      "word_key": "n1-31-generation",
+      "ipa": "[ˌdʒɛnəˈreʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "一代，世代"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "next-generation architecture",
+          "meaning_zh": "新一代架構"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "This kind of skill has been passed on from generation to generation.",
+          "zh": "這項技藝代代相傳已久。"
+        },
+        {
+          "en": "The team is designing the next-generation payment platform.",
+          "zh": "團隊正在設計新一代金流平台。"
+        }
+      ]
+    },
+    {
+      "word": "fair",
+      "word_key": "n1-32-fair",
+      "ipa": "[fɛr]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "博覽會，展覽"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a job fair",
+          "meaning_zh": "就業博覽會"
+        },
+        {
+          "phrase": "a book fair",
+          "meaning_zh": "書展"
+        },
+        {
+          "phrase": "tech job fair",
+          "meaning_zh": "科技徵才博覽會"
+        },
+        {
+          "phrase": "trade fair",
+          "meaning_zh": "貿易展"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "This job fair is targeted at international job seekers.",
+          "zh": "這場就業博覽會鎖定海外求職者。"
+        },
+        {
+          "en": "Our engineering leads met several candidates at the annual tech job fair.",
+          "zh": "我們的技術主管在年度科技徵才博覽會上認識了幾位候選人。"
+        }
+      ]
+    },
+    {
+      "word": "condition",
+      "word_key": "n1-33-condition",
+      "ipa": "[kənˈdɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "條件；狀況"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "terms and conditions",
+          "meaning_zh": "合約條款"
+        },
+        {
+          "phrase": "race condition",
+          "meaning_zh": "競爭條件"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We finally agreed on the conditions of the supply agreement.",
+          "zh": "我們總算談妥了供應協議的條款。"
+        },
+        {
+          "en": "Concurrent inventory updates caused a race condition under heavy load.",
+          "zh": "高負載下的並行庫存更新引發了競爭條件。"
+        }
+      ]
+    },
+    {
+      "word": "state",
+      "word_key": "n1-34-state",
+      "ipa": "[stet]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "狀況；（美國的）州；國家"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "system state",
+          "meaning_zh": "系統狀態"
+        },
+        {
+          "phrase": "stateless service",
+          "meaning_zh": "無狀態服務"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I'm worried about the state of the company's finances.",
+          "zh": "我很擔心公司的財務狀況。"
+        },
+        {
+          "en": "Keeping application pods stateless makes horizontal scaling much cleaner.",
+          "zh": "讓應用程式 Pod 保持無狀態，能讓水平擴展更俐落。"
+        }
+      ]
+    },
+    {
+      "word": "mind",
+      "word_key": "n1-35-mind",
+      "ipa": "[maɪnd]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 內心，想法 / 動 在意，介意"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "keep A in mind",
+          "meaning_zh": "將 A 放在心上；記住 A"
+        },
+        {
+          "phrase": "slip one's mind",
+          "meaning_zh": "忘記"
+        },
+        {
+          "phrase": "keep edge cases in mind",
+          "meaning_zh": "將邊界案例放在心上"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Do you have any particular meeting place in mind?",
+          "zh": "你有想到什麼特定的會面地點嗎？"
+        },
+        {
+          "en": "Keep backward compatibility in mind when evolving the public schema.",
+          "zh": "演進公開結構描述時，請把向後相容性放在心上。"
+        }
+      ]
+    },
+    {
+      "word": "tip",
+      "word_key": "n1-36-tip",
+      "ipa": "[tɪp]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "秘訣，訣竅；小費"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a generous tip",
+          "meaning_zh": "豐厚的小費"
+        },
+        {
+          "phrase": "the tip of the iceberg",
+          "meaning_zh": "冰山一角"
+        },
+        {
+          "phrase": "debugging tip",
+          "meaning_zh": "除錯技巧"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Check our website for many useful tips on travelling in Spain.",
+          "zh": "請造訪我們的網站，獲得更多西班牙旅遊的實用秘訣。"
+        },
+        {
+          "en": "That slow query is likely just the tip of the iceberg in our indexing setup.",
+          "zh": "那條慢查詢很可能只是我們索引設定問題的冰山一角。"
+        }
+      ]
+    },
+    {
+      "word": "benefit",
+      "word_key": "n1-37-benefit",
+      "ipa": "[ˈbɛnəfɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "利益，好處"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "for the benefit of A",
+          "meaning_zh": "為了 A 的利益"
+        },
+        {
+          "phrase": "cost benefit",
+          "meaning_zh": "成本效益"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The reduction in the price of the product was a great benefit for the client.",
+          "zh": "產品降價對於顧客來說是一大益處。"
+        },
+        {
+          "en": "We evaluated the cost benefit of running dedicated nodes versus serverless.",
+          "zh": "我們評估了執行專屬節點相較於無伺服器架構的成本效益。"
+        }
+      ]
+    },
+    {
+      "word": "operation",
+      "word_key": "n1-38-operation",
+      "ipa": "[ˌɑpəˈreʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "營業，運作"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "back-office operations",
+          "meaning_zh": "後場作業，後台作業"
+        },
+        {
+          "phrase": "batch operation",
+          "meaning_zh": "批次作業"
+        },
+        {
+          "phrase": "read/write operation",
+          "meaning_zh": "讀寫操作"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The factory was closed for months, but is back in operation now.",
+          "zh": "這家工廠關閉數月後，如今又恢復營業了。"
+        },
+        {
+          "en": "Scheduled batch operations run off-peak to avoid impacting live traffic.",
+          "zh": "排程批次作業會在離峰時段執行，以避免影響線上流量。"
+        }
+      ]
+    },
+    {
+      "word": "cooperation",
+      "word_key": "n1-39-cooperation",
+      "ipa": "[koˌɑpəˈreʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "合作，協力"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "cross-team cooperation",
+          "meaning_zh": "跨團隊協作"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Thank you for your cooperation in organizing the fundraiser.",
+          "zh": "謝謝您協力籌辦這場募捐活動。"
+        },
+        {
+          "en": "Smooth cooperation between product, QA, and backend teams sped up the launch.",
+          "zh": "產品、品保與後端團隊之間的順暢協作加快了上線速度。"
+        }
+      ]
+    },
+    {
+      "word": "company",
+      "word_key": "n1-40-company",
+      "ipa": "[ˈkʌmpənɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "客人；陪伴；公司"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "B2B company",
+          "meaning_zh": "B2B 企業"
+        },
+        {
+          "phrase": "parent company",
+          "meaning_zh": "母公司"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I'm expecting company late this afternoon.",
+          "zh": "今天下午晚一點會有客人來訪。"
+        },
+        {
+          "en": "Our company provides B2B workflow automation tools for logistics firms.",
+          "zh": "我們公司為物流業者提供 B2B 工作流自動化工具。"
+        }
+      ]
+    },
+    {
+      "word": "code",
+      "word_key": "n1-41-code",
+      "ipa": "[kod]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "規則；密碼"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a code of ethics",
+          "meaning_zh": "倫理規範，倫理守則"
+        },
+        {
+          "phrase": "a dress code",
+          "meaning_zh": "服裝規定"
+        },
+        {
+          "phrase": "a zip code",
+          "meaning_zh": "郵遞區號"
+        },
+        {
+          "phrase": "status code",
+          "meaning_zh": "狀態碼"
+        },
+        {
+          "phrase": "source code",
+          "meaning_zh": "原始碼"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Everyone in the company must follow its code of ethics.",
+          "zh": "公司裡所有人都必須遵守公司的倫理規範。"
+        },
+        {
+          "en": "The endpoint returned a 429 status code when the client exceeded the rate limit.",
+          "zh": "當客戶端超過速率限制時，端點回傳了 429 狀態碼。"
+        }
+      ]
+    },
+    {
+      "word": "fine",
+      "word_key": "n1-42-fine",
+      "ipa": "[faɪn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "罰金；罰款"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "impose a fine",
+          "meaning_zh": "罰款"
+        },
+        {
+          "phrase": "fine-grained control",
+          "meaning_zh": "細粒度控制（形容詞用法補充）"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A $500 fine is imposed for riding without a valid ticket.",
+          "zh": "持無效車票乘車則處 500 元罰金。"
+        },
+        {
+          "en": "Non-compliance with data privacy rules can result in heavy regulatory fines.",
+          "zh": "不遵守資料隱私規範可能導致高額法規罰款。"
+        }
+      ]
+    },
+    {
+      "word": "site",
+      "word_key": "n1-43-site",
+      "ipa": "[saɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "地點，場所"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a construction site",
+          "meaning_zh": "工地"
+        },
+        {
+          "phrase": "production site",
+          "meaning_zh": "正式環境站點"
+        },
+        {
+          "phrase": "staging site",
+          "meaning_zh": "預備環境站點"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The architect will come to the construction site today.",
+          "zh": "建築師今天會來工地一趟。"
+        },
+        {
+          "en": "We verified the fix on the staging site before pushing it to production.",
+          "zh": "我們在推送到正式環境前，先在預備環境站點驗證了修復。"
+        }
+      ]
+    },
+    {
+      "word": "domain",
+      "word_key": "n1-44-domain",
+      "ipa": "[doˈmen]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "領域，區域"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "business domain",
+          "meaning_zh": "業務領域"
+        },
+        {
+          "phrase": "domain model",
+          "meaning_zh": "領域模型"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Housekeeping is no longer a female domain.",
+          "zh": "家務不再是女性的責任。"
+        },
+        {
+          "en": "Clear domain boundaries help prevent tight coupling across bounded contexts.",
+          "zh": "清楚的業務領域邊界有助於防止限界上下文之間的緊密耦合。"
+        }
+      ]
+    },
+    {
+      "word": "suggestion",
+      "word_key": "n1-45-suggestion",
+      "ipa": "[səˈdʒɛstʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "建議，提議"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "actionable suggestion",
+          "meaning_zh": "可執行的建議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Do you have any suggestions on the plan?",
+          "zh": "你對這項計畫有沒有什麼建議？"
+        },
+        {
+          "en": "Her suggestion to partition the large table solved our write contention.",
+          "zh": "她提出將大型資料表分割的建議，解決了我們的寫入競爭問題。"
+        }
+      ]
+    },
+    {
+      "word": "round",
+      "word_key": "n1-46-round",
+      "ipa": "[raʊnd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "一連串；回合；巡迴"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a round of testing",
+          "meaning_zh": "一輪測試"
+        },
+        {
+          "phrase": "funding round",
+          "meaning_zh": "募資輪"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She has passed the multiple rounds of job interviews.",
+          "zh": "她通過了一連串的工作面試。"
+        },
+        {
+          "en": "The startup closed its Series A round to expand its engineering team.",
+          "zh": "這家新創公司完成了 A 輪募資，以擴編工程團隊。"
+        }
+      ]
+    },
+    {
+      "word": "session",
+      "word_key": "n1-47-session",
+      "ipa": "[ˈsɛʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "集會，會議"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a training session",
+          "meaning_zh": "訓練，培訓課程"
+        },
+        {
+          "phrase": "in session",
+          "meaning_zh": "開會中"
+        },
+        {
+          "phrase": "planning session",
+          "meaning_zh": "規劃會議"
+        },
+        {
+          "phrase": "user session",
+          "meaning_zh": "使用者工作階段"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The rescue team will undergo a series of practice sessions.",
+          "zh": "搜救隊將進行一連串的實地演練。"
+        },
+        {
+          "en": "We held a sprint planning session to align on scope and deliverables.",
+          "zh": "我們召開了衝刺規劃會議，以對齊範疇與交付成果。"
+        }
+      ]
+    },
+    {
+      "word": "priority",
+      "word_key": "n1-48-priority",
+      "ipa": "[praɪˈɔrətɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "優先；重點"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a top priority",
+          "meaning_zh": "第一優先"
+        },
+        {
+          "phrase": "set priorities",
+          "meaning_zh": "決定優先順序"
+        },
+        {
+          "phrase": "high priority",
+          "meaning_zh": "高優先級"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Increasing sales is a top priority for the new CEO.",
+          "zh": "提升銷售額是新任執行長的首要任務。"
+        },
+        {
+          "en": "Fixing the memory leak in the worker service is our top priority today.",
+          "zh": "修復背景工作服務中的記憶體洩漏是我們今天的第一優先。"
+        }
+      ]
+    },
+    {
+      "word": "representative",
+      "word_key": "n1-49-representative",
+      "ipa": "[ˌrɛprɪˈzɛntətɪv]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "代表，代理人"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "sales representative",
+          "meaning_zh": "銷售員"
+        },
+        {
+          "phrase": "technical representative",
+          "meaning_zh": "技術代表"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The CEO started his career as sales representative.",
+          "zh": "這位執行長的職涯是先從銷售員開始做起。"
+        },
+        {
+          "en": "A technical representative joined the call to review integration requirements.",
+          "zh": "一位技術代表加入了會議，以檢視整合需求。"
+        }
+      ]
+    },
+    {
+      "word": "feature",
+      "word_key": "n1-50-feature",
+      "ipa": "[ˈfitʃɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "特徵，特色"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "feature flag",
+          "meaning_zh": "功能開關"
+        },
+        {
+          "phrase": "core feature",
+          "meaning_zh": "核心功能"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "There are many new features in the new software program.",
+          "zh": "這款軟體程式有許多新功能。"
+        },
+        {
+          "en": "We gated the new checkout feature behind a feature flag for safe rollout.",
+          "zh": "我們將新的結帳功能放在功能開關後方，以便安全逐步發布。"
+        }
+      ]
+    },
+    {
+      "word": "account",
+      "word_key": "n1-51-account",
+      "ipa": "[əˈkaʊnt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "客戶；帳戶"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "secure/land an account",
+          "meaning_zh": "得到客戶"
+        },
+        {
+          "phrase": "service account",
+          "meaning_zh": "服務帳號"
+        },
+        {
+          "phrase": "enterprise account",
+          "meaning_zh": "企業客戶帳號"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Mr. Goh secured three international accounts in his first month on the job.",
+          "zh": "吳先生上班的第一個月就得到三個國際客戶。"
+        },
+        {
+          "en": "Rotate the service account credentials on a regular schedule.",
+          "zh": "定期輪替服務帳號憑證。"
+        }
+      ]
+    },
+    {
+      "word": "loyalty",
+      "word_key": "n1-52-loyalty",
+      "ipa": "[ˈlɔɪəltɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "忠誠，忠心"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "customer loyalty",
+          "meaning_zh": "客戶忠誠度"
+        },
+        {
+          "phrase": "loyalty program",
+          "meaning_zh": "忠誠度計畫"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Dan has a certain amount of loyalty to his boss.",
+          "zh": "丹對上司有一定的忠誠度。"
+        },
+        {
+          "en": "Reliable delivery and responsive support build long-term customer loyalty.",
+          "zh": "可靠的交付與即時的支援能建立長期的客戶忠誠度。"
+        }
+      ]
+    },
+    {
+      "word": "opportunity",
+      "word_key": "n1-53-opportunity",
+      "ipa": "[ˌɑpɚˈtjunətɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "機會，良機"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "an opportunity to + V",
+          "meaning_zh": "有機會做某事"
+        },
+        {
+          "phrase": "growth opportunity",
+          "meaning_zh": "成長機會"
+        },
+        {
+          "phrase": "an opportunity to optimize",
+          "meaning_zh": "最佳化的機會"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "That was my first opportunity to visit the head office.",
+          "zh": "那是我第一次有機會參觀總公司。"
+        },
+        {
+          "en": "Refactoring the auth module gave us an opportunity to simplify token handling.",
+          "zh": "重構驗證模組讓我們有機會簡化權杖處理。"
+        }
+      ]
+    },
+    {
+      "word": "issue",
+      "word_key": "n1-54-issue",
+      "ipa": "[ˈɪʃu]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 問題；爭議 / 動 發行，發布"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "the issue at hand",
+          "meaning_zh": "眼前的問題"
+        },
+        {
+          "phrase": "security issue",
+          "meaning_zh": "資安問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The board members were eager to discuss the issue at hand.",
+          "zh": "董事會成員急著討論目前的問題。"
+        },
+        {
+          "en": "Let's focus on resolving the replication lag issue at hand first.",
+          "zh": "我們先專注解決眼前複寫延遲的問題。"
+        }
+      ]
+    },
+    {
+      "word": "effect",
+      "word_key": "n1-55-effect",
+      "ipa": "[ɪˈfɛkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "影響；效果"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "take effect",
+          "meaning_zh": "生效"
+        },
+        {
+          "phrase": "in effect",
+          "meaning_zh": "實際上"
+        },
+        {
+          "phrase": "side effect",
+          "meaning_zh": "副作用"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The new promotion had a substantial effect on sales.",
+          "zh": "新促銷活動明顯刺激了銷售量。"
+        },
+        {
+          "en": "The new rate-limiting configuration takes effect immediately after reload.",
+          "zh": "新的速率限制設定在重新載入後立即生效。"
+        }
+      ]
+    },
+    {
+      "word": "option",
+      "word_key": "n1-56-option",
+      "ipa": "[ˈɑpʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "選擇，選項"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "configuration option",
+          "meaning_zh": "設定選項"
+        },
+        {
+          "phrase": "fallback option",
+          "meaning_zh": "備援選項"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Both parties have the option to cancel the contract at the end of the term.",
+          "zh": "合約到期時，雙方皆有權取消合約。"
+        },
+        {
+          "en": "Expose a timeout option so callers can override the default value.",
+          "zh": "開放逾時設定選項，讓呼叫端可覆寫預設值。"
+        }
+      ]
+    },
+    {
+      "word": "pleasure",
+      "word_key": "n1-57-pleasure",
+      "ipa": "[ˈplɛʒɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "愉快；樂趣"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a pleasure working with you",
+          "meaning_zh": "很高興與你共事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It was a pleasure to meet the employees of our affiliate company.",
+          "zh": "很高興能見到子公司的員工。"
+        },
+        {
+          "en": "It was a pleasure collaborating with the platform team on this release.",
+          "zh": "這次能與平台團隊合作發布版本，非常愉快。"
+        }
+      ]
+    },
+    {
+      "word": "gratitude",
+      "word_key": "n1-58-gratitude",
+      "ipa": "[ˈgrætəˌtjud]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "感謝，感激之情"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "express gratitude",
+          "meaning_zh": "表達謝意"
+        },
+        {
+          "phrase": "out of gratitude",
+          "meaning_zh": "出於感激"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Let me express my sincere gratitude for all your support.",
+          "zh": "請容我對各位的支持表達由衷的謝意。"
+        },
+        {
+          "en": "We want to express our gratitude to everyone who helped during the incident.",
+          "zh": "我們想向事件期間協助的每一位同仁表達感謝。"
+        }
+      ]
+    },
+    {
+      "word": "relief",
+      "word_key": "n1-59-relief",
+      "ipa": "[rɪˈlif]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "放心；慰藉"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a sense of relief",
+          "meaning_zh": "鬆了一口氣的感覺"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I felt such a sense of relief when I received an acceptance letter.",
+          "zh": "收到錄取通知信時，我感到如釋重負。"
+        },
+        {
+          "en": "It was a relief to see CPU utilization drop back to normal levels.",
+          "zh": "看到 CPU 使用率回落到正常水準，讓人鬆了一口氣。"
+        }
+      ]
+    },
+    {
+      "word": "measure",
+      "word_key": "n1-60-measure",
+      "ipa": "[ˈmɛʒɚ]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 措施；度量單位 / 動 測量"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "security measures",
+          "meaning_zh": "安全措施"
+        },
+        {
+          "phrase": "metric measure",
+          "meaning_zh": "公制量具"
+        },
+        {
+          "phrase": "preventive measure",
+          "meaning_zh": "預防措施"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Some television producers take extreme measures to increase the ratings of their shows.",
+          "zh": "有些電視製作人會採取極端作法提高節目收視率。"
+        },
+        {
+          "en": "We added circuit breakers as a protective measure against downstream outages.",
+          "zh": "我們加入了斷路器，作為防範下游中斷的保護措施。"
+        }
+      ]
+    },
+    {
+      "word": "method",
+      "word_key": "n1-61-method",
+      "ipa": "[ˈmɛθəd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "方法，辦法"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a method for/of + V-ing",
+          "meaning_zh": "做某事的方法"
+        },
+        {
+          "phrase": "a method for + V-ing",
+          "meaning_zh": "做某事的方法"
+        },
+        {
+          "phrase": "deployment method",
+          "meaning_zh": "部署方法"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The team developed a new method for shipping fresh fish.",
+          "zh": "那個團隊開發出運送新鮮漁獲的新方法。"
+        },
+        {
+          "en": "Blue-green deployment is a reliable method for minimizing release downtime.",
+          "zh": "藍綠部署是降低發布停機時間的可靠方法。"
+        }
+      ]
+    },
+    {
+      "word": "procedure",
+      "word_key": "n1-62-procedure",
+      "ipa": "[prəˈsidʒɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "手續，程序"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "follow a procedure",
+          "meaning_zh": "按著程序"
+        },
+        {
+          "phrase": "rollback procedure",
+          "meaning_zh": "回滾程序"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It is standard procedure to fill out the form before entering the building.",
+          "zh": "進入大樓前先填寫表單為標準程序。"
+        },
+        {
+          "en": "Always test the database rollback procedure in staging before production changes.",
+          "zh": "在進行正式環境變更前，務必先在預備環境測試資料庫回滾程序。"
+        }
+      ]
+    },
+    {
+      "word": "prospect",
+      "word_key": "n1-63-prospect",
+      "ipa": "[ˈprɑspɛkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "前景，前途"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "market prospect",
+          "meaning_zh": "市場前景"
+        },
+        {
+          "phrase": "career prospect",
+          "meaning_zh": "職涯前景"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Gatner Zoo faces the prospect of more visitors as the weather becomes warmer.",
+          "zh": "隨著天氣漸暖，蓋特納動物園將迎來更多遊客。"
+        },
+        {
+          "en": "The product shows strong growth prospects in enterprise automation.",
+          "zh": "這項產品在企業自動化領域展現強勁的成長前景。"
+        }
+      ]
+    },
+    {
+      "word": "fortune",
+      "word_key": "n1-64-fortune",
+      "ipa": "[ˈfɔrtʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "好運；財富"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "commercial fortune",
+          "meaning_zh": "商業運勢／成敗"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "After the chairman resigned, the company's fortune turned for the worse.",
+          "zh": "董事長辭職之後，公司的運勢每況愈下。"
+        },
+        {
+          "en": "The company's fortunes improved once onboarding friction was reduced.",
+          "zh": "降低新戶引導門檻後，公司的營運狀況隨之好轉。"
+        }
+      ]
+    },
+    {
+      "word": "organization",
+      "word_key": "n1-65-organization",
+      "ipa": "[ˌɔrgənəˈzeʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "機構，組織"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "engineering organization",
+          "meaning_zh": "工程組織"
+        },
+        {
+          "phrase": "open-source organization",
+          "meaning_zh": "開源組織"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Steve works for an organization that plans various events for charity.",
+          "zh": "史帝夫工作的機構專門策畫各式各樣的慈善活動。"
+        },
+        {
+          "en": "As our engineering organization grew, we split ownership by service team.",
+          "zh": "隨著工程組織擴大，我們依服務團隊拆分了權責歸屬。"
+        }
+      ]
+    },
+    {
+      "word": "anniversary",
+      "word_key": "n1-66-anniversary",
+      "ipa": "[ˌænəˈvɝsərɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "週年紀念日"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "launch anniversary",
+          "meaning_zh": "上線週年紀念"
+        },
+        {
+          "phrase": "company anniversary",
+          "meaning_zh": "公司週年紀念"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Tomorrow is the anniversary of the founding of the company.",
+          "zh": "明天是公司成立的週年紀念日。"
+        },
+        {
+          "en": "We ran a promotional campaign for our platform's fifth anniversary.",
+          "zh": "我們為平台五週年推出了促銷活動。"
+        }
+      ]
+    },
+    {
+      "word": "profession",
+      "word_key": "n1-67-profession",
+      "ipa": "[prəˈfɛʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "職業；同業"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "software profession",
+          "meaning_zh": "軟體工程專業／行業"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The conference attendees included members of the medical profession.",
+          "zh": "這場會議的與會者包含醫界專家在內。"
+        },
+        {
+          "en": "Continuous learning is essential in the fast-moving software profession.",
+          "zh": "在快速演進的軟體專業領域，持續學習至關重要。"
+        }
+      ]
+    },
+    {
+      "word": "status",
+      "word_key": "n1-68-status",
+      "ipa": "[ˈstetəs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "狀態；地位"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "order status",
+          "meaning_zh": "訂單狀態"
+        },
+        {
+          "phrase": "social status",
+          "meaning_zh": "社會地位"
+        },
+        {
+          "phrase": "job status",
+          "meaning_zh": "工作／任務狀態"
+        },
+        {
+          "phrase": "health status",
+          "meaning_zh": "健康狀態"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "To find out your order status, please enter your 10-digit order number.",
+          "zh": "請輸入 10 碼訂單編號，以查詢您的訂單狀態。"
+        },
+        {
+          "en": "Check the async job status endpoint to see if the export finished.",
+          "zh": "查詢非同步任務狀態端點，確認匯出是否已完成。"
+        }
+      ]
+    },
+    {
+      "word": "circumstance",
+      "word_key": "n1-69-circumstance",
+      "ipa": "[ˈsɝkəmˌstæns]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "情況，形勢"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "under current circumstances",
+          "meaning_zh": "以目前的情況來說"
+        },
+        {
+          "phrase": "under no circumstances",
+          "meaning_zh": "無論如何都不…"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The work on the building will start next week if circumstances permit.",
+          "zh": "倘若情況允許的話，建築工程將從下週開始動工。"
+        },
+        {
+          "en": "Under no circumstances should production secrets be committed to Git.",
+          "zh": "在任何情況下都不應將正式環境密鑰提交至 Git。"
+        }
+      ]
+    },
+    {
+      "word": "solution",
+      "word_key": "n1-70-solution",
+      "ipa": "[səˈluʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "解決辦法，對策"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "scalable solution",
+          "meaning_zh": "可擴展的解決方案"
+        },
+        {
+          "phrase": "workaround solution",
+          "meaning_zh": "權宜解法"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The team developed several solutions to architectural problems in the bridge design.",
+          "zh": "該團隊針對橋樑設計的建築問題想出了幾個解決方案。"
+        },
+        {
+          "en": "Partitioning the queue gave us a clean solution to consumer lag.",
+          "zh": "將佇列分區為我們提供了一個解決消費者延遲的俐落解法。"
+        }
+      ]
+    },
+    {
+      "word": "influence",
+      "word_key": "n1-71-influence",
+      "ipa": "[ˈɪnfluəns]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 影響；作用 / 動 影響"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "an influence on A",
+          "meaning_zh": "對 A 的影響"
+        },
+        {
+          "phrase": "have an influence on A",
+          "meaning_zh": "對 A 產生影響"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Who has had an influence on you?",
+          "zh": "誰是對你影響深遠的人？"
+        },
+        {
+          "en": "Index design has a major influence on write throughput and query speed.",
+          "zh": "索引設計對寫入吞吐量與查詢速度有重大影響。"
+        }
+      ]
+    },
+    {
+      "word": "tendency",
+      "word_key": "n1-72-tendency",
+      "ipa": "[ˈtɛndənsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "傾向，趨勢"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a tendency to + V",
+          "meaning_zh": "有……的傾向"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The engineers fixed a problem with a car model that had a tendency to overheat.",
+          "zh": "工程師解決了某種車型容易過熱的問題。"
+        },
+        {
+          "en": "Unbounded caches have a tendency to cause out-of-memory errors.",
+          "zh": "無上限的快取容易引發記憶體不足（OOM）錯誤。"
+        }
+      ]
+    },
+    {
+      "word": "custom",
+      "word_key": "n1-73-custom",
+      "ipa": "[ˈkʌstəm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "習俗；海關"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a local custom",
+          "meaning_zh": "地方習俗"
+        },
+        {
+          "phrase": "customs clearance",
+          "meaning_zh": "通關；報關"
+        },
+        {
+          "phrase": "custom logic",
+          "meaning_zh": "自訂邏輯（衍生詞／搭配）"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It's a custom to eat turkey on Thanksgiving Day.",
+          "zh": "感恩節吃火雞是一種習俗。"
+        },
+        {
+          "en": "Cross-border e-commerce orders require accurate customs clearance data.",
+          "zh": "跨境電商訂單需要準確的報關資料。"
+        }
+      ]
+    },
+    {
+      "word": "reward",
+      "word_key": "n1-74-reward",
+      "ipa": "[rɪˈwɔrd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "獎勵，報酬"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "rewards program",
+          "meaning_zh": "獎勵方案"
+        },
+        {
+          "phrase": "referral reward",
+          "meaning_zh": "推薦獎勵"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "When you join our rewards program, you instantly get benefits, like free WiFi.",
+          "zh": "只要您一加入我們的獎勵方案，即可立即享有免費無線網路等福利。"
+        },
+        {
+          "en": "Users earn reward points when they complete verified purchases.",
+          "zh": "使用者完成已驗證的購買後可獲得獎勵點數。"
+        }
+      ]
+    },
+    {
+      "word": "attempt",
+      "word_key": "n1-75-attempt",
+      "ipa": "[əˈtɛmpt]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 試圖，嘗試 / 動 試圖做…"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "make an attempt to + V",
+          "meaning_zh": "嘗試做某事"
+        },
+        {
+          "phrase": "retry attempt",
+          "meaning_zh": "重試嘗試"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Roger made an attempt to finish the project early.",
+          "zh": "羅傑試著提前完成企劃。"
+        },
+        {
+          "en": "Each webhook delivery allows up to five retry attempts with backoff.",
+          "zh": "每次 Webhook 投遞最多允許五次搭配退避策略的重試嘗試。"
+        }
+      ]
+    },
+    {
+      "word": "majority",
+      "word_key": "n1-76-majority",
+      "ipa": "[məˈdʒɔrətɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "多數，多數派"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a majority decision",
+          "meaning_zh": "多數決"
+        },
+        {
+          "phrase": "a great majority",
+          "meaning_zh": "絕大多數"
+        },
+        {
+          "phrase": "the vast majority of A",
+          "meaning_zh": "絕大多數的 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The majority of the board of directors voted to accept the supplier contract.",
+          "zh": "董事會多數成員投票同意接受供應商的合約。"
+        },
+        {
+          "en": "The majority of our API traffic comes from mobile clients.",
+          "zh": "我們大部分的 API 流量來自行動端客戶端。"
+        }
+      ]
+    },
+    {
+      "word": "resident",
+      "word_key": "n1-77-resident",
+      "ipa": "[ˈrɛzədənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "居民，定居者"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "active resident",
+          "meaning_zh": "活躍住戶／居民"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The residents of the small village tend to live long lives.",
+          "zh": "這個小村莊的居民通常都很長壽。"
+        },
+        {
+          "en": "The smart building app helps residents submit maintenance requests online.",
+          "zh": "智慧建築 App 協助住戶線上提交維修申請。"
+        }
+      ]
+    },
+    {
+      "word": "honor",
+      "word_key": "n1-78-honor",
+      "ipa": "[ˈɑnɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "榮譽，名譽；信譽"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "in honor of...",
+          "meaning_zh": "紀念…；向…致敬"
+        },
+        {
+          "phrase": "in honor of A",
+          "meaning_zh": "為紀念／致敬 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Patti Weld considered it a great honor to be chosen Author of the Year.",
+          "zh": "派蒂．維德認為獲選為年度作家是極大的榮譽。"
+        },
+        {
+          "en": "We named the internal testing cluster in honor of a founding engineer.",
+          "zh": "我們以一位創始工程師的名字命名了內部測試叢集。"
+        }
+      ]
+    },
+    {
+      "word": "packet",
+      "word_key": "n1-79-packet",
+      "ipa": "[ˈpækɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "盒；包；捆"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a packet of cigarettes",
+          "meaning_zh": "一盒香菸"
+        },
+        {
+          "phrase": "data packet",
+          "meaning_zh": "資料封包"
+        },
+        {
+          "phrase": "information packet",
+          "meaning_zh": "資訊包"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please refer to the information packet attached for further details.",
+          "zh": "請參考附件的資料封包了解詳情。"
+        },
+        {
+          "en": "Packet loss between availability zones caused intermittent timeouts.",
+          "zh": "可用區之間的封包遺失導致間歇性逾時。"
+        }
+      ]
+    },
+    {
+      "word": "development",
+      "word_key": "n1-80-development",
+      "ipa": "[dɪˈvɛləpmənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "最新情況；成長；發展"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "product development",
+          "meaning_zh": "產品開發"
+        },
+        {
+          "phrase": "latest development",
+          "meaning_zh": "最新進展"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The newscaster waited for a development in the breaking news story.",
+          "zh": "新聞播報員等待著突發新聞的最新進展。"
+        },
+        {
+          "en": "Share any new developments on the vendor integration in the daily standup.",
+          "zh": "在每日站會中分享供應商整合的最新進展。"
+        }
+      ]
+    },
+    {
+      "word": "controversy",
+      "word_key": "n1-81-controversy",
+      "ipa": "[ˈkɑntrəˌvɝsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "爭論；爭議"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "spark controversy",
+          "meaning_zh": "引發爭議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "There is controversy over the plans to outsource some business functions.",
+          "zh": "將部分企業功能外包出去的計畫引發爭議。"
+        },
+        {
+          "en": "The proposed pricing tier change sparked debate among enterprise customers.",
+          "zh": "擬議的定價方案調整在企業客戶間引發了討論。"
+        }
+      ]
+    },
+    {
+      "word": "caution",
+      "word_key": "n1-82-caution",
+      "ipa": "[ˈkɔʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "警告；小心"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "proceed with caution",
+          "meaning_zh": "謹慎行事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He received a caution from his doctor about too much fat in his diet.",
+          "zh": "醫生警告他的飲食攝取過多脂肪。"
+        },
+        {
+          "en": "Proceed with caution when running schema migrations on large tables.",
+          "zh": "在大型資料表上執行結構描述遷移時請謹慎行事。"
+        }
+      ]
+    },
+    {
+      "word": "concern",
+      "word_key": "n1-83-concern",
+      "ipa": "[kənˈsɝn]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 關心的事，關切 / 動 擔心"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a major concern",
+          "meaning_zh": "主要疑慮／關切點"
+        },
+        {
+          "phrase": "security concern",
+          "meaning_zh": "資安疑慮"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The rising unemployment rate has become a concern to the state government.",
+          "zh": "節節攀升的失業率已成為州政府關切的問題。"
+        },
+        {
+          "en": "Cold-start latency is a primary concern for real-time inference APIs.",
+          "zh": "冷啟動延遲是即時推論 API 的主要疑慮。"
+        }
+      ]
+    },
+    {
+      "word": "attitude",
+      "word_key": "n1-84-attitude",
+      "ipa": "[ˈætəˌtjud]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "態度；意見"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "proactive attitude",
+          "meaning_zh": "積極主動的態度"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Eve is a friendly person and has a good attitude toward work.",
+          "zh": "伊芙是個很友善的人，也具備良好的工作態度。"
+        },
+        {
+          "en": "A blameless attitude during post-mortems encourages honest root-cause analysis.",
+          "zh": "事後檢討時抱持不究責的態度，能鼓勵坦誠的根因分析。"
+        }
+      ]
+    },
+    {
+      "word": "rumor",
+      "word_key": "n1-85-rumor",
+      "ipa": "[ˈrumɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "謠言；傳聞"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "Rumor has it that...",
+          "meaning_zh": "謠傳……"
+        },
+        {
+          "phrase": "unconfirmed rumor",
+          "meaning_zh": "未經證實的傳聞"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The rumor about Ms. Davidson's retirement quickly spread around the office.",
+          "zh": "戴維森小姐要退休的謠言一下子就傳遍了整個辦公室。"
+        },
+        {
+          "en": "Leadership clarified the reorganization plans to stop office rumors.",
+          "zh": "管理層說明了組織調整計畫，以平息辦公室傳聞。"
+        }
+      ]
+    },
+    {
+      "word": "outcome",
+      "word_key": "n1-86-outcome",
+      "ipa": "[ˈaʊtˌkʌm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "結果，結局"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "expected outcome",
+          "meaning_zh": "預期結果"
+        },
+        {
+          "phrase": "test outcome",
+          "meaning_zh": "測試結果"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Higher market share was the outcome of the two companies' merger.",
+          "zh": "兩家公司合併的結果迎來更高的市占率。"
+        },
+        {
+          "en": "The desired outcome of the refactor is cleaner boundaries and faster builds.",
+          "zh": "這次重構的期望結果是更清晰的邊界與更快的建置速度。"
+        }
+      ]
+    },
+    {
+      "word": "objective",
+      "word_key": "n1-87-objective",
+      "ipa": "[əbˈdʒɛktɪv]",
+      "class_type": [
+        {
+          "pos": "noun / adjective",
+          "meaning_zh": "名 目標，目的 / 形 客觀的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "key objective",
+          "meaning_zh": "關鍵目標"
+        },
+        {
+          "phrase": "business objective",
+          "meaning_zh": "商業目標"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our main objective is to deliver packages as quickly as possible.",
+          "zh": "我們的主要目標是盡快送達包裹。"
+        },
+        {
+          "en": "Our main objective is to maintain 99.95% availability across all regions.",
+          "zh": "我們的主要目標是在所有區域維持 99.95% 的可用性。"
+        }
+      ]
+    },
+    {
+      "word": "purpose",
+      "word_key": "n1-88-purpose",
+      "ipa": "[ˈpɝpəs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "目的；用途"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "for the purpose of...",
+          "meaning_zh": "為了…的目的"
+        },
+        {
+          "phrase": "for the purpose of + V-ing",
+          "meaning_zh": "為了……的目的"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The purpose of the event is to raise money for children's charities.",
+          "zh": "這場活動的目的在於幫兒童慈善機構募款。"
+        },
+        {
+          "en": "We collect anonymized telemetry for the purpose of performance tuning.",
+          "zh": "我們收集匿名遙測資料是為了進行效能調校。"
+        }
+      ]
+    },
+    {
+      "word": "finding",
+      "word_key": "n1-89-finding",
+      "ipa": "[ˈfaɪndɪŋ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "調查結果；發現"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "key finding",
+          "meaning_zh": "關鍵發現"
+        },
+        {
+          "phrase": "audit finding",
+          "meaning_zh": "稽核發現"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Findings on the latest consumer survey are posted on our website.",
+          "zh": "最新的消費者調查結果已公布在我們的網站上。"
+        },
+        {
+          "en": "The profiling findings pointed to lock contention on a hot database row.",
+          "zh": "效能分析的發現指向某個熱點資料庫列的鎖定競爭。"
+        }
+      ]
+    },
+    {
+      "word": "waste",
+      "word_key": "n1-90-waste",
+      "ipa": "[west]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 浪費，濫用 / 動 浪費"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a waste of time",
+          "meaning_zh": "浪費時間"
+        },
+        {
+          "phrase": "a waste of money",
+          "meaning_zh": "浪費錢"
+        },
+        {
+          "phrase": "resource waste",
+          "meaning_zh": "資源浪費"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "That new movie was just a waste of time.",
+          "zh": "看那部新電影簡直是浪費時間。"
+        },
+        {
+          "en": "Over-provisioning idle instances leads to unnecessary cloud resource waste.",
+          "zh": "過度配置閒置實例會造成不必要的雲端資源浪費。"
+        }
+      ]
+    },
+    {
+      "word": "complex",
+      "word_key": "n1-91-complex",
+      "ipa": "[ˈkɑmplɛks]",
+      "class_type": [
+        {
+          "pos": "noun / adjective",
+          "meaning_zh": "名 綜合大樓；情結 / 形 複雜的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "office complex",
+          "meaning_zh": "辦公大樓群／綜合園區"
+        },
+        {
+          "phrase": "complex system",
+          "meaning_zh": "複雜系統"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The firm plans to develop another office complex downtown.",
+          "zh": "這間公司計劃在市中心蓋另一座綜合辦公大樓。"
+        },
+        {
+          "en": "The payment settlement flow is one of the most complex parts of the system.",
+          "zh": "金流清算流程是系統中最複雜的部分之一。"
+        }
+      ]
+    },
+    {
+      "word": "basis",
+      "word_key": "n1-92-basis",
+      "ipa": "[ˈbesɪs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "基礎；根據"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "on A basis",
+          "meaning_zh": "以 A 為原則"
+        },
+        {
+          "phrase": "on the basis of A",
+          "meaning_zh": "根據 A"
+        },
+        {
+          "phrase": "on a regular basis",
+          "meaning_zh": "定期地"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I work for the company on a contract basis.",
+          "zh": "我依約聘制為這家公司工作。"
+        },
+        {
+          "en": "We rotate API keys and review access logs on a monthly basis.",
+          "zh": "我們每月定期輪替 API 金鑰並審查存取紀錄。"
+        }
+      ]
+    },
+    {
+      "word": "patron",
+      "word_key": "n1-93-patron",
+      "ipa": "[ˈpetrən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "贊助者；老主顧"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a patron of the restaurant",
+          "meaning_zh": "餐廳常客"
+        },
+        {
+          "phrase": "loyal patron",
+          "meaning_zh": "忠實主顧／贊助者"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The firm is known for being a patron of the arts.",
+          "zh": "這間公司以贊助藝術產業聞名。"
+        },
+        {
+          "en": "Repeat patrons account for most of the neighborhood cafe's weekday orders.",
+          "zh": "回頭客占了這家社區咖啡廳平日訂單的大多數。"
+        }
+      ]
+    },
+    {
+      "word": "coverage",
+      "word_key": "n1-94-coverage",
+      "ipa": "[ˈkʌvərɪdʒ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "保險項目；新聞報導；覆蓋範圍"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "test coverage",
+          "meaning_zh": "測試涵蓋率"
+        },
+        {
+          "phrase": "full coverage",
+          "meaning_zh": "完整覆蓋／承保"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The insurance policy offers full coverage on fire and theft.",
+          "zh": "保單完全承保火災及竊盜險。"
+        },
+        {
+          "en": "Increasing test coverage on critical billing logic reduced regression bugs.",
+          "zh": "提高關鍵帳務邏輯的測試涵蓋率，減少了回歸錯誤。"
+        }
+      ]
+    },
+    {
+      "word": "frequency",
+      "word_key": "n1-95-frequency",
+      "ipa": "[ˈfrikwənsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "頻率；次數"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "polling frequency",
+          "meaning_zh": "輪詢頻率"
+        },
+        {
+          "phrase": "high frequency",
+          "meaning_zh": "高頻率"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "What is the frequency of your overseas business trips?",
+          "zh": "你多常去國外差差？"
+        },
+        {
+          "en": "Lowering the health-check frequency reduced background load on the nodes.",
+          "zh": "降低健康檢查頻率，減輕了節點上的背景負載。"
+        }
+      ]
+    },
+    {
+      "word": "surface",
+      "word_key": "n1-96-surface",
+      "ipa": "[ˈsɝfɪs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "表面；水面"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "on the surface",
+          "meaning_zh": "表面上"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "This vacuum cleaner works well on any kind of surface.",
+          "zh": "這款吸塵器在任何表面皆適用。"
+        },
+        {
+          "en": "The API looked fast on the surface, but tail latency spiked under load.",
+          "zh": "這個 API 表面上看來很快，但在負載下尾端延遲卻飆升了。"
+        }
+      ]
+    },
+    {
+      "word": "agency",
+      "word_key": "n1-97-agency",
+      "ipa": "[ˈedʒənsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "代辦處，仲介"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a travel agency",
+          "meaning_zh": "旅行社"
+        },
+        {
+          "phrase": "an advertising agency",
+          "meaning_zh": "廣告代理商"
+        },
+        {
+          "phrase": "advertising agency",
+          "meaning_zh": "廣告代理商"
+        },
+        {
+          "phrase": "staffing agency",
+          "meaning_zh": "人力仲介機構"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We are a travel agency focused on Tuscany, Italy.",
+          "zh": "我們是專營義大利卡尼尼行程的旅行社。"
+        },
+        {
+          "en": "We partnered with a digital agency to launch the new product campaign.",
+          "zh": "我們與一家數位代理商合作推出新產品行銷活動。"
+        }
+      ]
+    },
+    {
+      "word": "panel",
+      "word_key": "n1-98-panel",
+      "ipa": "[ˈpænl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "專家小組"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "review panel",
+          "meaning_zh": "審查小組"
+        },
+        {
+          "phrase": "interview panel",
+          "meaning_zh": "面試官小組"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A panel of doctors reviewed several medical malpractice claims.",
+          "zh": "醫生組成的專家小組審查數件醫療疏失的索賠案。"
+        },
+        {
+          "en": "An architecture panel reviewed the RFC before we approved the migration.",
+          "zh": "在核准遷移之前，架構審查小組檢視了這份 RFC。"
+        }
+      ]
+    },
+    {
+      "word": "reform",
+      "word_key": "n1-99-reform",
+      "ipa": "[rɪˈfɔrm]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 改革，改良 / 動 改革"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "process reform",
+          "meaning_zh": "流程改革"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Overall reform is necessary for the current pension system.",
+          "zh": "現行的退休金制度需要進行全面改革。"
+        },
+        {
+          "en": "Streamlining the release approval workflow was a much-needed reform.",
+          "zh": "簡化發布審核工作流是一項非常需要的改革。"
+        }
+      ]
+    },
+    {
+      "word": "principle",
+      "word_key": "n1-100-principle",
+      "ipa": "[ˈprɪnsəpəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "原則；原理"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "on the principle of A",
+          "meaning_zh": "秉持 A 為原則"
+        },
+        {
+          "phrase": "in principle",
+          "meaning_zh": "原則上"
+        },
+        {
+          "phrase": "design principle",
+          "meaning_zh": "設計原則"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We operate on the principle of putting the customer first.",
+          "zh": "我們的經營模式秉持顧客至上的原則。"
+        },
+        {
+          "en": "Least privilege is a core security principle for cloud IAM roles.",
+          "zh": "最小權限原則是雲端 IAM 角色的核心資安原則。"
+        }
+      ]
+    }
+  ]
+}

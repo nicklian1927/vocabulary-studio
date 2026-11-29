@@ -1,0 +1,2067 @@
+{
+  "title": "形容詞 Level 1 第 1 組（頁碼 46-47）",
+  "active_pack_id": "adj_level1_sec_01_46_47",
+  "description": "",
+  "words": [
+    {
+      "word": "ideal",
+      "word_key": "a1-1-ideal",
+      "ipa": "[aɪˈdiəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "理想的，完美的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The ideal candidate will have a passion for customer service.",
+          "zh": "理想的人選必須對客戶服務滿懷熱忱。"
+        }
+      ]
+    },
+    {
+      "word": "annual",
+      "word_key": "a1-2-annual",
+      "ipa": "[ˈænjuəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "每年的，一年一度的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "annual leaves",
+          "meaning_zh": "年假"
+        },
+        {
+          "phrase": "an annual conference",
+          "meaning_zh": "年度會議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company charges an annual membership fee of €55.",
+          "zh": "那間公司每年收取 55 歐元的會費。"
+        }
+      ]
+    },
+    {
+      "word": "familiar",
+      "word_key": "a1-3-familiar",
+      "ipa": "[fəˈmɪljɚ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "熟悉的，熟稔的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be familiar to A",
+          "meaning_zh": "為 A 所熟知"
+        },
+        {
+          "phrase": "be familiar with A",
+          "meaning_zh": "熟知 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "This brand of shoes will be familiar to almost all female shoppers.",
+          "zh": "幾乎所有的女性消費者都很熟悉這個品牌的鞋子。"
+        }
+      ]
+    },
+    {
+      "word": "convenient",
+      "word_key": "a1-4-convenient",
+      "ipa": "[kənˈvinjənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "方便的，便利的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Let me know which day is convenient for you.",
+          "zh": "請讓我知道你哪一天比較方便。"
+        }
+      ]
+    },
+    {
+      "word": "whole",
+      "word_key": "a1-5-whole",
+      "ipa": "[hol]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 整個的，全部的 / 名 全部"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "the whole A",
+          "meaning_zh": "整個 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We spent the whole week inspecting the new software.",
+          "zh": "我們花了整整一週的時間檢測新軟體。"
+        }
+      ]
+    },
+    {
+      "word": "previous",
+      "word_key": "a1-6-previous",
+      "ipa": "[ˈprivɪəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "先前的，以前的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The house looks new, as the previous owner remodeled it entirely.",
+          "zh": "這間房子看起來很新，因為前屋主把整棟房子重新改造過了。"
+        }
+      ]
+    },
+    {
+      "word": "further",
+      "word_key": "a1-7-further",
+      "ipa": "[ˈfɝðɚ]",
+      "class_type": [
+        {
+          "pos": "adjective / adverb",
+          "meaning_zh": "形 進一步的；更遠的 / 副 而且；再者"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "further notice",
+          "meaning_zh": "進一步的通知"
+        },
+        {
+          "phrase": "further details",
+          "meaning_zh": "進一步的詳細情況；更多細節"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The park is closed to the public until further notice.",
+          "zh": "在進一步的通知以前，本公園暫不對外開放。"
+        }
+      ]
+    },
+    {
+      "word": "informative",
+      "word_key": "a1-8-informative",
+      "ipa": "[ɪnˈfɔrmətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "提供資訊的，增廣見聞的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The sales seminar was both informative and motivational.",
+          "zh": "這場銷售研討會資訊豐富且激勵人心。"
+        }
+      ]
+    },
+    {
+      "word": "brief",
+      "word_key": "a1-9-brief",
+      "ipa": "[brif]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "簡短的；短暫的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "brief and to the point",
+          "meaning_zh": "簡明扼要"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We have little time left, so please be brief.",
+          "zh": "我們剩下的時間不多了，請長話短說。"
+        }
+      ]
+    },
+    {
+      "word": "obvious",
+      "word_key": "a1-10-obvious",
+      "ipa": "[ˈɑbvɪəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "明顯的，清楚的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "It is obvious that...",
+          "meaning_zh": "顯然……"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It was obvious that the expansion plan wouldn't work out.",
+          "zh": "這個擴展計畫顯然行不通。"
+        }
+      ]
+    },
+    {
+      "word": "individual",
+      "word_key": "a1-11-individual",
+      "ipa": "[ˌɪndəˈvɪdʒuəl]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 個人的，單獨的 / 名 個人"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Always keep your individual workspace clean and tidy.",
+          "zh": "請隨時保持個人工作空間的乾淨整齊。"
+        }
+      ]
+    },
+    {
+      "word": "overall",
+      "word_key": "a1-12-overall",
+      "ipa": "[ˈovɚˌɔl]",
+      "class_type": [
+        {
+          "pos": "adjective / adverb",
+          "meaning_zh": "形 總體的，全面的 / 副 全面地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The doctor assured me that my overall health is quite sound.",
+          "zh": "醫生向我保證我的整體健康情況十分良好。"
+        }
+      ]
+    },
+    {
+      "word": "particular",
+      "word_key": "a1-13-particular",
+      "ipa": "[pəˈtɪkjələr]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "特定的；特別的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a particular region",
+          "meaning_zh": "特定區域"
+        },
+        {
+          "phrase": "be particular about A",
+          "meaning_zh": "對 A 很講究"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Pay particular attention to which letters and symbols you select for your password.",
+          "zh": "請特別注意您選擇哪些字母和符號當密碼。"
+        }
+      ]
+    },
+    {
+      "word": "ongoing",
+      "word_key": "a1-14-ongoing",
+      "ipa": "[ˈɑnˌgoɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "持續進行的，不斷發展的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The attached file contains the list of ongoing projects.",
+          "zh": "附件檔案涵蓋持續進行的企劃清單。"
+        }
+      ]
+    },
+    {
+      "word": "punctual",
+      "word_key": "a1-15-punctual",
+      "ipa": "[ˈpʌŋktʃuəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "準時的；精確的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be punctual for A",
+          "meaning_zh": "某人按時出席 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She is very punctual and never late for work.",
+          "zh": "她非常守時，上班從不遲到。"
+        }
+      ]
+    },
+    {
+      "word": "challenging",
+      "word_key": "a1-16-challenging",
+      "ipa": "[ˈtʃælɪndʒɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有難度的，充滿挑戰的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This job may be a bit challenging for a new hire.",
+          "zh": "這份工作對於新進職員來說可能會有點難度。"
+        }
+      ]
+    },
+    {
+      "word": "accurate",
+      "word_key": "a1-17-accurate",
+      "ipa": "[ˈækjərət]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "精確的，準確的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The accountant gave an accurate estimate of the year-end figures.",
+          "zh": "會計師提供年終數據的準確估計。"
+        }
+      ]
+    },
+    {
+      "word": "complete",
+      "word_key": "a1-18-complete",
+      "ipa": "[kəmˈplit]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "完整的，徹底的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We should eat three complete meals a day to maintain health and energy.",
+          "zh": "我們一天應進食三餐來維持健康和活力。"
+        }
+      ]
+    },
+    {
+      "word": "favorite",
+      "word_key": "a1-19-favorite",
+      "ipa": "[ˈfevərɪt]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 特別喜愛的 / 名 最喜歡的東西"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The Italian restaurant up the road is Jackie's favorite place to eat.",
+          "zh": "路邊那家義大利餐廳是傑姬最喜歡用餐的地方。"
+        }
+      ]
+    },
+    {
+      "word": "appropriate",
+      "word_key": "a1-20-appropriate",
+      "ipa": "[əˈproprɪɪt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "合適的，適當的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The office is small, and doesn't have an appropriate place to hold a meeting.",
+          "zh": "這間辦公室很小，也沒有合適的地方開會。"
+        }
+      ]
+    },
+    {
+      "word": "domestic",
+      "word_key": "a1-21-domestic",
+      "ipa": "[dəˈmɛstɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "家庭的；國內的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Many women are becoming more and more frustrated with domestic chores.",
+          "zh": "許多女性對於做家事感到愈來愈不滿。"
+        }
+      ]
+    },
+    {
+      "word": "opposite",
+      "word_key": "a1-22-opposite",
+      "ipa": "[ˈɑpəzɪt]",
+      "class_type": [
+        {
+          "pos": "adjective / adverb",
+          "meaning_zh": "形 完全相反的，迥異的 / 副 與…相對"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "opposite to A",
+          "meaning_zh": "跟 A 相反；在 A 對面"
+        },
+        {
+          "phrase": "opposite sides",
+          "meaning_zh": "兩側；對面"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Bus Route 381 serves opposite sides of the city.",
+          "zh": "381 路公車在城市兩側往返服務。"
+        }
+      ]
+    },
+    {
+      "word": "reasonable",
+      "word_key": "a1-23-reasonable",
+      "ipa": "[ˈriznəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "合理的；公平的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a reasonable solution",
+          "meaning_zh": "合理的解決方案"
+        },
+        {
+          "phrase": "a reasonable price",
+          "meaning_zh": "實惠的價格"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The staff had a meeting to find a reasonable solution to the problem.",
+          "zh": "員工開了一場會議，欲尋找解決問題的合理方案。"
+        }
+      ]
+    },
+    {
+      "word": "available",
+      "word_key": "a1-24-available",
+      "ipa": "[əˈveləbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有空的；可獲得的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please stay on the line and the next available agent will help you.",
+          "zh": "請不要掛斷電話，下一位有空的接線人員將為您服務。"
+        }
+      ]
+    },
+    {
+      "word": "essential",
+      "word_key": "a1-25-essential",
+      "ipa": "[ɪˈsɛnʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "必要的，不可或缺的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The contract was changed except for its essential terms.",
+          "zh": "合約內容除必要條款以外皆有所更動。"
+        }
+      ]
+    },
+    {
+      "word": "due",
+      "word_key": "a1-26-due",
+      "ipa": "[dju]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "預期的；到期的；應支付的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a due date",
+          "meaning_zh": "到期日；預產期"
+        },
+        {
+          "phrase": "with due care",
+          "meaning_zh": "謹慎；小心翼翼"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The accountant neglected to pay the amount due on the bill.",
+          "zh": "會計師一時疏忽，未付清帳單上的應付金額。"
+        }
+      ]
+    },
+    {
+      "word": "apparent",
+      "word_key": "a1-27-apparent",
+      "ipa": "[əˈpærənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "顯而易見的；表面上的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "There is an apparent advantage to hiring a headhunter when making a career change.",
+          "zh": "轉換職場跑道時，聘請獵頭的優勢顯而易見。"
+        }
+      ]
+    },
+    {
+      "word": "urgent",
+      "word_key": "a1-28-urgent",
+      "ipa": "[ˈɝdʒənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "緊急的，急迫的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We received an urgent message from the boss calling for an emergency meeting.",
+          "zh": "我們收到老闆傳來的緊急訊息，要召開一場緊急會議。"
+        }
+      ]
+    },
+    {
+      "word": "stable",
+      "word_key": "a1-29-stable",
+      "ipa": "[ˈstebəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "穩定的，穩固的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The exchange rate remained stable throughout the week.",
+          "zh": "整週下來匯率相當穩定。"
+        }
+      ]
+    },
+    {
+      "word": "competitive",
+      "word_key": "a1-30-competitive",
+      "ipa": "[kəmˈpɛtətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "競爭的；好勝的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The retail sector is highly competitive and many shops close after one year in business.",
+          "zh": "零售業的競爭相當激烈，許多店家經營一年後就關門大吉了。"
+        }
+      ]
+    },
+    {
+      "word": "remarkable",
+      "word_key": "a1-31-remarkable",
+      "ipa": "[rɪˈmɑrkəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "非凡的，了不起的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Those who make remarkable achievements win the Nobel Prize.",
+          "zh": "擁有非凡成就的人才能獲得諾貝爾獎。"
+        }
+      ]
+    },
+    {
+      "word": "potential",
+      "word_key": "a1-32-potential",
+      "ipa": "[pəˈtɛnʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 潛在的；可能的 / 名 潛力，潛能"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Several potential sites were considered for the new call center.",
+          "zh": "新客服中心的位置考量了數個潛在地點。"
+        }
+      ]
+    },
+    {
+      "word": "critical",
+      "word_key": "a1-33-critical",
+      "ipa": "[ˈkrɪtɪkəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "重要的；批評的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "As the election drew near, the candidate reached a critical point in the campaign.",
+          "zh": "隨著大選將至，那名候選人在競選活動中迎來最重要的一刻。"
+        }
+      ]
+    },
+    {
+      "word": "deliberate",
+      "word_key": "a1-34-deliberate",
+      "ipa": "[dɪˈlɪbərɪt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "深思熟慮的；故意的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The section chief is deliberate in her decision-making process.",
+          "zh": "課長做決策時相當深思熟慮。"
+        }
+      ]
+    },
+    {
+      "word": "mutual",
+      "word_key": "a1-35-mutual",
+      "ipa": "[ˈmjutʃuəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "互相的，共同的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The two powerful leaders had mutual respect for each other.",
+          "zh": "兩位強大的領導人互相敬重彼此。"
+        }
+      ]
+    },
+    {
+      "word": "liable",
+      "word_key": "a1-36-liable",
+      "ipa": "[ˈlaɪəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "負法律責任的；可能發生的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be liable for A",
+          "meaning_zh": "對 A 負有法律責任"
+        },
+        {
+          "phrase": "be liable to + V",
+          "meaning_zh": "很可能費…"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We are not liable for accidents caused by misuse by the user.",
+          "zh": "對於用戶因使用不當而引起的意外事故，我們不負法律責任。"
+        }
+      ]
+    },
+    {
+      "word": "generous",
+      "word_key": "a1-37-generous",
+      "ipa": "[ˈdʒɛnərəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "慷慨的，大方的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The CEO is a generous man and pays his employees well.",
+          "zh": "執行長是個很慷慨的人，給員工的薪資也很優渥。"
+        }
+      ]
+    },
+    {
+      "word": "decent",
+      "word_key": "a1-38-decent",
+      "ipa": "[ˈdisnt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "正派的；體面的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The president stressed the need to follow decent business practices at all times.",
+          "zh": "董事長強調無論何時都需要遵循正派合宜的商業行為。"
+        }
+      ]
+    },
+    {
+      "word": "sufficient",
+      "word_key": "a1-39-sufficient",
+      "ipa": "[səˈfɪʃənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "足夠的，充足的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ann has sufficient savings and can retire early.",
+          "zh": "安擁有充足的存款，可以提早退休。"
+        }
+      ]
+    },
+    {
+      "word": "dedicated",
+      "word_key": "a1-40-dedicated",
+      "ipa": "[ˈdɛdəˌketɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "盡心盡力的；專門的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be dedicated to A",
+          "meaning_zh": "為 A 盡心盡力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The firm is a dedicated protector of natural resources in the region.",
+          "zh": "這間公司盡心盡力保護當地區域的自然資源。"
+        }
+      ]
+    },
+    {
+      "word": "upcoming",
+      "word_key": "a1-41-upcoming",
+      "ipa": "[ˈʌpˌkʌmɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "即將到來的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The coach promised to lead his team to a championship in the upcoming season.",
+          "zh": "教練承諾要帶領全隊在下一個賽季中贏得冠軍。"
+        }
+      ]
+    },
+    {
+      "word": "alternative",
+      "word_key": "a1-42-alternative",
+      "ipa": "[ɔlˈtɝnətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 替代的，另類的 / 名 替代品；可供選擇的事物"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The first sales campaign failed so we must come up with an alternative plan for the next one.",
+          "zh": "由於第一次的促銷活動失敗了，所以我們得為下一場活動想出替代方案。"
+        }
+      ]
+    },
+    {
+      "word": "competent",
+      "word_key": "a1-43-competent",
+      "ipa": "[ˈkɑmpətənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "能幹的；稱職的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Jan is a competent employee and deserves a raise.",
+          "zh": "珍是位能幹的員工，理應得到加薪。"
+        }
+      ]
+    },
+    {
+      "word": "conventional",
+      "word_key": "a1-44-conventional",
+      "ipa": "[kənˈvɛnʃənəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "傳統的，平凡的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The boss likes to wear a conventional navy suit.",
+          "zh": "老闆喜歡穿傳統的藍色西裝。"
+        }
+      ]
+    },
+    {
+      "word": "typical",
+      "word_key": "a1-45-typical",
+      "ipa": "[ˈtɪpɪkəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "典型的；特有的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be typical of A",
+          "meaning_zh": "是 A 的特點"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Harold is a typical businessperson with a 9 to 5 job.",
+          "zh": "哈羅德是個典型的上班族，做著朝九晚五的工作。"
+        }
+      ]
+    },
+    {
+      "word": "diligent",
+      "word_key": "a1-46-diligent",
+      "ipa": "[ˈdɪlədʒənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "勤奮的，勤勞的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The diligent manager revived the failing business.",
+          "zh": "那位勤奮的經理讓衰敗的企業重新振作起來。"
+        }
+      ]
+    },
+    {
+      "word": "temporary",
+      "word_key": "a1-47-temporary",
+      "ipa": "[ˈtɛmpəˌrɛrɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "臨時的，暫時的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ms. Mansfield will be the temporary editor while Mr. Chang is on leave.",
+          "zh": "張先生休假期間，曼斯菲爾德小姐將擔任臨時編輯。"
+        }
+      ]
+    },
+    {
+      "word": "reliable",
+      "word_key": "a1-48-reliable",
+      "ipa": "[rɪˈlaɪəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "可靠的，可信的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Alex is proving to be a hardworking and reliable assistant.",
+          "zh": "事實證明艾力克斯是一位認真工作又可靠的助理。"
+        }
+      ]
+    },
+    {
+      "word": "respective",
+      "word_key": "a1-49-respective",
+      "ipa": "[rɪˈspɛktɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "各自的，分別的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The sisters are skilled in their own respective areas of science.",
+          "zh": "這對姊妹精通各自的科學領域。"
+        }
+      ]
+    },
+    {
+      "word": "considerable",
+      "word_key": "a1-50-considerable",
+      "ipa": "[kənˈsɪdərəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "相當多的；重要的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We spent a considerable amount of money on refurbishing the office.",
+          "zh": "我們花了一大筆錢整修辦公室。"
+        }
+      ]
+    },
+    {
+      "word": "promising",
+      "word_key": "a1-51-promising",
+      "ipa": "[ˈprɑmɪsɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "前景看好的，大有可為的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Analysts forecast promising stock market gains for next quarter.",
+          "zh": "分析師預測下一季的股市將有不錯的成長。"
+        }
+      ]
+    },
+    {
+      "word": "luxury",
+      "word_key": "a1-52-luxury",
+      "ipa": "[ˈlʌkʃərɪ]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 豪華的，奢侈的 / 名 奢華；奢侈品"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "When Liz got a raise, she was able to afford a luxury car.",
+          "zh": "莉茲加薪之後就買得起豪華轎車了。"
+        }
+      ]
+    },
+    {
+      "word": "lucrative",
+      "word_key": "a1-53-lucrative",
+      "ipa": "[ˈlukrətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "賺大錢的，有利可圖的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The sales manager was praised for coming up with a lucrative marketing strategy.",
+          "zh": "銷售經理因為想出一個獲利豐厚的行銷策略而受到讚揚。"
+        }
+      ]
+    },
+    {
+      "word": "affluent",
+      "word_key": "a1-54-affluent",
+      "ipa": "[ˈæfluənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "富有的，有錢的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ms. Han is an affluent investor who is active in the stock market.",
+          "zh": "韓小姐是位富有的投資人，在股市中相當活躍。"
+        }
+      ]
+    },
+    {
+      "word": "primary",
+      "word_key": "a1-55-primary",
+      "ipa": "[ˈpraɪˌmɛrɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "首要的，主要的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Joshua has primary responsibility for guest services at the hotel.",
+          "zh": "約書亞主要負責旅館的顧客服務。"
+        }
+      ]
+    },
+    {
+      "word": "inexpensive",
+      "word_key": "a1-56-inexpensive",
+      "ipa": "[ˌɪnɪkˈspɛnsɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "價格不貴的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Paul searched for the most inexpensive flight over the internet.",
+          "zh": "保羅在網路上尋找最便宜的機票。"
+        }
+      ]
+    },
+    {
+      "word": "affordable",
+      "word_key": "a1-57-affordable",
+      "ipa": "[əˈfɔrdəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "買得起的；付得起的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I have been searching for affordable housing for a year now.",
+          "zh": "我尋找買得起的房子已經找了一年了。"
+        }
+      ]
+    },
+    {
+      "word": "incredible",
+      "word_key": "a1-58-incredible",
+      "ipa": "[ɪnˈkrɛdəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "難以置信的；極好的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Aaron gave an incredible excuse for why he was late this morning.",
+          "zh": "亞倫為他今天早上遲到找了一個難以置信的理由。"
+        }
+      ]
+    },
+    {
+      "word": "flexible",
+      "word_key": "a1-59-flexible",
+      "ipa": "[ˈflɛksəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "彈性的，靈活的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The firm grants staff flexible work hours, with some of them telecommuting.",
+          "zh": "公司給員工彈性的上下班時間，某些員工甚至可以遠距工作。"
+        }
+      ]
+    },
+    {
+      "word": "exclusive",
+      "word_key": "a1-60-exclusive",
+      "ipa": "[ɪkˈsklusɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "高級的；獨家的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Mary was finally made a member of the exclusive club.",
+          "zh": "瑪麗終於成為這間高級俱樂部的一員。"
+        }
+      ]
+    },
+    {
+      "word": "equivalent",
+      "word_key": "a1-61-equivalent",
+      "ipa": "[ɪˈkwɪvələnt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "相等的，等值的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "equivalent to A",
+          "meaning_zh": "與 A 相等"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "After the prototype was destroyed, the engineers couldn't make an equivalent model.",
+          "zh": "原型被破壞之後，工程師無法再做出相同的模型了。"
+        }
+      ]
+    },
+    {
+      "word": "valid",
+      "word_key": "a1-62-valid",
+      "ipa": "[ˈvælɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有效的，有法律效力的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Passengers boarding ES Flight 623 to Bucharest must hold valid passports.",
+          "zh": "乘坐 ES623 航班前往布加勒斯特的旅客必須攜帶有效護照。"
+        }
+      ]
+    },
+    {
+      "word": "ambitious",
+      "word_key": "a1-63-ambitious",
+      "ipa": "[æmˈbɪʃəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "雄心壯志的，有野心的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be ambitious to + V",
+          "meaning_zh": "滿懷雄心壯志做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Ken is an ambitious man who wants to climb up the corporate ladder.",
+          "zh": "肯懷有雄心壯志，想在公司裡一路往上爬。"
+        }
+      ]
+    },
+    {
+      "word": "reluctant",
+      "word_key": "a1-64-reluctant",
+      "ipa": "[rɪˈlʌktənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "不願意的，不情願的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be reluctant to + V",
+          "meaning_zh": "不願意做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Ms. Zales is reluctant to help with such a risky endeavor.",
+          "zh": "札萊絲小姐不願意協助進行這麼危險的嘗試。"
+        }
+      ]
+    },
+    {
+      "word": "indifferent",
+      "word_key": "a1-65-indifferent",
+      "ipa": "[ɪnˈdɪfərənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "無動於衷的；冷淡的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be indifferent to A",
+          "meaning_zh": "對 A 無動於衷"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "No matter how hard we tried to convince him, the client was indifferent to our proposal.",
+          "zh": "無論我們多麼努力地試著說服客戶，他還是對我們的提案無動於衷。"
+        }
+      ]
+    },
+    {
+      "word": "current",
+      "word_key": "a1-66-current",
+      "ipa": "[ˈkɝənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "目前的，現在的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "one's current job",
+          "meaning_zh": "某人的現職"
+        },
+        {
+          "phrase": "one's current address",
+          "meaning_zh": "某人的現址"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It's difficult to penetrate the market with our current product line.",
+          "zh": "我們目前的產品很難打入市場。"
+        }
+      ]
+    },
+    {
+      "word": "unanimous",
+      "word_key": "a1-67-unanimous",
+      "ipa": "[juˈnænəməs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "一致通過的，全體一致的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a unanimous decision",
+          "meaning_zh": "意見一致的決定"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The staff made a unanimous decision to set up a break room.",
+          "zh": "員工們一致決定布置一間休息室。"
+        }
+      ]
+    },
+    {
+      "word": "terrific",
+      "word_key": "a1-68-terrific",
+      "ipa": "[təˈrɪfɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "非常傑出的；可怕的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The singer gave a terrific performance and raised a lot of money for charity.",
+          "zh": "那位歌手的表演非常精彩，也為慈善機構募集到許多捐款。"
+        }
+      ]
+    },
+    {
+      "word": "vacant",
+      "word_key": "a1-69-vacant",
+      "ipa": "[ˈvekənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "空缺的；心不在焉的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The firm put a help-wanted ad in the paper to fill the vacant manager position.",
+          "zh": "那間公司在報紙上登了一則招聘廣告，想找人填補經理職缺。"
+        }
+      ]
+    },
+    {
+      "word": "embarrassed",
+      "word_key": "a1-70-embarrassed",
+      "ipa": "[ɪmˈbærəst]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "尷尬的，窘迫的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I'm a bit embarrassed by all your praise.",
+          "zh": "您的讚美讓我覺得有點不好意思。"
+        }
+      ]
+    },
+    {
+      "word": "delighted",
+      "word_key": "a1-71-delighted",
+      "ipa": "[dɪˈlaɪtɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "讓人愉快的；滿意的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Customers will be delighted by our virtual try-on services.",
+          "zh": "顧客會很喜歡我們的虛擬試穿服務。"
+        }
+      ]
+    },
+    {
+      "word": "nervous",
+      "word_key": "a1-72-nervous",
+      "ipa": "[ˈnɝvəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "緊張的，擔心的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be nervous about A",
+          "meaning_zh": "很擔心 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Some people get very nervous when they board an aircraft.",
+          "zh": "有些人上飛機的時候會變得非常緊張。"
+        }
+      ]
+    },
+    {
+      "word": "complicated",
+      "word_key": "a1-73-complicated",
+      "ipa": "[ˈkɑmpləˌketɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "複雜的；麻煩的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The dispute between the two companies is a complicated one.",
+          "zh": "那兩家公司之間的糾紛很複雜。"
+        }
+      ]
+    },
+    {
+      "word": "sensitive",
+      "word_key": "a1-74-sensitive",
+      "ipa": "[ˈsɛnsətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "機密的；敏感的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Only approved employees have access to sensitive internal information.",
+          "zh": "只有經核准的員工才能接觸內部機密消息。"
+        }
+      ]
+    },
+    {
+      "word": "patient",
+      "word_key": "a1-75-patient",
+      "ipa": "[ˈpeʃənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有耐心的，忍耐的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please be patient when waiting for a response to your inquiry.",
+          "zh": "請耐心等候我們回覆您的提問。"
+        }
+      ]
+    },
+    {
+      "word": "permanent",
+      "word_key": "a1-76-permanent",
+      "ipa": "[ˈpɝmənənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "固定的，永久的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I'm seeking a permanent position, not a temporary one.",
+          "zh": "我想找的是固定的工作，而不是臨時的職務。"
+        }
+      ]
+    },
+    {
+      "word": "inferior",
+      "word_key": "a1-77-inferior",
+      "ipa": "[ɪnˈfɪrɪɚ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "低等的；較差的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "inferior/superior to A",
+          "meaning_zh": "比不上 A／比 A 優秀"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Mr. Danforth's low rank made him feel inferior.",
+          "zh": "丹佛先生因為地位低微而感到自不如人。"
+        }
+      ]
+    },
+    {
+      "word": "overnight",
+      "word_key": "a1-78-overnight",
+      "ipa": "[ˌovɚˈnaɪt]",
+      "class_type": [
+        {
+          "pos": "adjective / adverb",
+          "meaning_zh": "形 一夜的，過夜的 / 副 一夜"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "My wife left this morning for an overnight business trip.",
+          "zh": "我太太今天早上出門出差兩天一夜。"
+        }
+      ]
+    },
+    {
+      "word": "clerical",
+      "word_key": "a1-79-clerical",
+      "ipa": "[ˈklɛrɪkəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "文書的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ms. Kramer got a clerical job at a law firm downtown.",
+          "zh": "克萊默小姐在市中心的一間律師事務所找到一份文書工作。"
+        }
+      ]
+    },
+    {
+      "word": "jammed",
+      "word_key": "a1-80-jammed",
+      "ipa": "[dʒæmd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "卡住的，堵塞的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The paper got jammed in the office copier again this morning.",
+          "zh": "今天早上辦公室的影印機又卡紙了。"
+        }
+      ]
+    },
+    {
+      "word": "significant",
+      "word_key": "a1-81-significant",
+      "ipa": "[sɪgˈnɪfəkənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "顯著的；重要的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "significant increase",
+          "meaning_zh": "大幅上升"
+        },
+        {
+          "phrase": "significant difference",
+          "meaning_zh": "顯著差異"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The report predicts a significant increase in oil prices.",
+          "zh": "這份報告預測油價將大幅上漲。"
+        }
+      ]
+    },
+    {
+      "word": "specific",
+      "word_key": "a1-82-specific",
+      "ipa": "[spɪˈsɪfɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "明確的；特定的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a specific topic",
+          "meaning_zh": "特定的話題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Can you be more specific?",
+          "zh": "你能不能講得再明確一點？"
+        }
+      ]
+    },
+    {
+      "word": "elementary",
+      "word_key": "a1-83-elementary",
+      "ipa": "[ˌɛləˈmɛntərɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "初級的，基本的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "These classes take students from elementary to advanced level.",
+          "zh": "這些課程幫助學生從初級學到高級。"
+        }
+      ]
+    },
+    {
+      "word": "fairly",
+      "word_key": "a1-84-fairly",
+      "ipa": "[ˈfɛrlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "相當地；一定程度地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This isn't a top brand but is fairly popular among young people.",
+          "zh": "雖然這不是頂級品牌，但是在年輕族群中相當受歡迎。"
+        }
+      ]
+    },
+    {
+      "word": "initially",
+      "word_key": "a1-85-initially",
+      "ipa": "[ɪˈnɪʃəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "一開始；最初"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The boss was initially opposed to my proposal.",
+          "zh": "一開始，老闆反對我的提案。"
+        }
+      ]
+    },
+    {
+      "word": "immediately",
+      "word_key": "a1-86-immediately",
+      "ipa": "[ɪˈmidɪətlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "立即，馬上"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please contact the manufacturer immediately if there are any defects found in the product.",
+          "zh": "如果發現產品有任何瑕疵，請立即聯絡製造商。"
+        }
+      ]
+    },
+    {
+      "word": "certainly",
+      "word_key": "a1-87-certainly",
+      "ipa": "[ˈsɝtnlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "一定，當然"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Jan and Susan are certainly welcome to join us for dinner tonight.",
+          "zh": "非常歡迎珍和蘇珊今晚和我們一起共進晚餐。"
+        }
+      ]
+    },
+    {
+      "word": "relatively",
+      "word_key": "a1-88-relatively",
+      "ipa": "[ˈrɛlətɪvlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "比較上；相對來說"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Relatively affluent people tend to buy this product line.",
+          "zh": "往往是比較有錢的人會購買這個產品。"
+        }
+      ]
+    },
+    {
+      "word": "hardly",
+      "word_key": "a1-89-hardly",
+      "ipa": "[ˈhɑrdlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "幾乎不；絕不"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We sat in the back row and could hardly hear the speaker.",
+          "zh": "我們坐在後排，幾乎聽不到講者說什麼。"
+        }
+      ]
+    },
+    {
+      "word": "actually",
+      "word_key": "a1-90-actually",
+      "ipa": "[ˈæktʃuəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "實際上"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Actually, I am the manager of the Miami branch, not the Houston one.",
+          "zh": "事實上，我是邁阿密分公司的經理，而非休士頓分公司。"
+        }
+      ]
+    },
+    {
+      "word": "eventually",
+      "word_key": "a1-91-eventually",
+      "ipa": "[ɪˈvɛntʃuəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "終於，最終"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "After long negotiations, we eventually reached an agreement.",
+          "zh": "經過漫長的協商後，我們終於達成協議了。"
+        }
+      ]
+    },
+    {
+      "word": "otherwise",
+      "word_key": "a1-92-otherwise",
+      "ipa": "[ˈʌðɚˌwaɪz]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "否則，不然"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Don't forget to send your deposit in advance; otherwise, your reservation will not be processed.",
+          "zh": "請記得預先支付訂金，否則將不受理您的預訂。"
+        }
+      ]
+    },
+    {
+      "word": "moreover",
+      "word_key": "a1-93-moreover",
+      "ipa": "[mɔrˈovɚ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "而且，此外"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The CEO is hard-working; moreover, he is quite decisive.",
+          "zh": "執行長非常認真，而且行事也很果斷。"
+        }
+      ]
+    },
+    {
+      "word": "nevertheless",
+      "word_key": "a1-94-nevertheless",
+      "ipa": "[ˌnɛvɚðəˈlɛs]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "不過，儘管如此"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The climbing was difficult, but fun nevertheless.",
+          "zh": "登山雖然很困難，不過也很有趣。"
+        }
+      ]
+    },
+    {
+      "word": "approximately",
+      "word_key": "a1-95-approximately",
+      "ipa": "[əˈprɑksəmətlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "大約，大概"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The flight is scheduled to arrive in approximately ten hours.",
+          "zh": "班機預計約在十個鐘頭後抵達。"
+        }
+      ]
+    },
+    {
+      "word": "rarely",
+      "word_key": "a1-96-rarely",
+      "ipa": "[ˈrɛrlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "很少，難得"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We rarely have heavy snow like this in our area.",
+          "zh": "我們這一帶很少會下這麼大的雪。"
+        }
+      ]
+    },
+    {
+      "word": "gradually",
+      "word_key": "a1-97-gradually",
+      "ipa": "[ˈgrædʒuəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "逐漸地；平緩地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Why have our sales been decreasing gradually?",
+          "zh": "為什麼我們的銷售額逐漸往下掉了呢？"
+        }
+      ]
+    },
+    {
+      "word": "preferably",
+      "word_key": "a1-98-preferably",
+      "ipa": "[ˈprɛfərəblɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "更好地；最好"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I want to meet you tomorrow morning, preferably at ten.",
+          "zh": "我明天早上想見你，最好是約十點碰面。"
+        }
+      ]
+    },
+    {
+      "word": "extremely",
+      "word_key": "a1-99-extremely",
+      "ipa": "[ɪkˈstrimlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "非常，極其"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Carl is extremely good at chess and plays it every day.",
+          "zh": "卡爾非常擅長西洋棋，而且他天天天下。"
+        }
+      ]
+    },
+    {
+      "word": "understandably",
+      "word_key": "a1-100-understandably",
+      "ipa": "[ˌʌndɚˈstændəblɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "易懂地；可理解地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The colleagues were understandably shocked by her sudden resignation.",
+          "zh": "同事們因她突然辭職而感到震驚是可以理解的。"
+        }
+      ]
+    }
+  ]
+}
