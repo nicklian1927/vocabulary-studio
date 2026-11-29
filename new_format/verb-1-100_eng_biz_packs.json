@@ -12,7 +12,20 @@
           "meaning_zh": "申請；應徵；應用"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "application",
+          "ipa": "[ˌæpləˈkeʃən]",
+          "meaning_zh": "申請（書）；應用",
+          "pos": "noun"
+        },
+        {
+          "word": "applicant",
+          "ipa": "[ˈæpləkənt]",
+          "meaning_zh": "申請者；應徵者",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "apply rate limits",
@@ -47,7 +60,26 @@
           "meaning_zh": "提交；提案"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "submission",
+          "ipa": "[səbˈmɪʃən]",
+          "meaning_zh": "提交",
+          "pos": "noun"
+        },
+        {
+          "word": "hand in...",
+          "ipa": "",
+          "meaning_zh": "提交…",
+          "pos": "verb"
+        },
+        {
+          "word": "propose",
+          "ipa": "[prəˈpoz]",
+          "meaning_zh": "提案，建議",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "submit a PR",
@@ -82,7 +114,20 @@
           "meaning_zh": "討論；闡述"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "talk over...",
+          "ipa": "",
+          "meaning_zh": "討論…，商量…",
+          "pos": "verb"
+        },
+        {
+          "word": "debate",
+          "ipa": "[dɪˈbet]",
+          "meaning_zh": "議論；辯論",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "discuss trade-offs",
@@ -117,7 +162,26 @@
           "meaning_zh": "寄出；運送"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "shipment",
+          "ipa": "[ˈʃɪpmənt]",
+          "meaning_zh": "運輸；裝載的貨物",
+          "pos": "noun"
+        },
+        {
+          "word": "deliver",
+          "ipa": "[dɪˈlɪvɚ]",
+          "meaning_zh": "運送；投遞",
+          "pos": "verb"
+        },
+        {
+          "word": "transport",
+          "ipa": "[trænsˈpɔrt]",
+          "meaning_zh": "運輸；輸送",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "ship to production",
@@ -152,7 +216,20 @@
           "meaning_zh": "發行，發布"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "announce",
+          "ipa": "[əˈnaʊns]",
+          "meaning_zh": "公開宣布，發布",
+          "pos": "verb"
+        },
+        {
+          "word": "launch",
+          "ipa": "[lɔntʃ]",
+          "meaning_zh": "推出；發起",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "release a hotfix",
@@ -187,7 +264,14 @@
           "meaning_zh": "宣傳；升遷"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "promotion",
+          "ipa": "[prəˈmoʃən]",
+          "meaning_zh": "推銷；晉升",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "promote to production",
@@ -222,7 +306,14 @@
           "meaning_zh": "提供"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "provision",
+          "ipa": "[prəˈvɪʒən]",
+          "meaning_zh": "供給；條款",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "provide context",
@@ -292,7 +383,26 @@
           "meaning_zh": "感激；賞識；升值"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "praise",
+          "ipa": "[prez]",
+          "meaning_zh": "讚美；歌頌",
+          "pos": "verb"
+        },
+        {
+          "word": "laud",
+          "ipa": "[lɔd]",
+          "meaning_zh": "讚美",
+          "pos": "verb"
+        },
+        {
+          "word": "depreciate",
+          "ipa": "[dɪˈpriʃɪˌet]",
+          "meaning_zh": "貶值",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "appreciate the heads-up",
@@ -327,7 +437,20 @@
           "meaning_zh": "接受，同意"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "acceptable",
+          "ipa": "[əkˈsɛptəbəl]",
+          "meaning_zh": "可接受的",
+          "pos": "adjective"
+        },
+        {
+          "word": "acceptance",
+          "ipa": "[əkˈsɛptəns]",
+          "meaning_zh": "認同，接納",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "accept traffic",
@@ -362,7 +485,20 @@
           "meaning_zh": "贊成；批准"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "approval",
+          "ipa": "[əˈpruvəl]",
+          "meaning_zh": "贊成；批准",
+          "pos": "noun"
+        },
+        {
+          "word": "disapprove",
+          "ipa": "[ˌdɪsəˈpruv]",
+          "meaning_zh": "不贊成",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "approve the PR",
@@ -397,7 +533,14 @@
           "meaning_zh": "採取，採納"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "adoption",
+          "ipa": "[əˈdɑpʃən]",
+          "meaning_zh": "採取，採納",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "adopt best practices",
@@ -432,7 +575,26 @@
           "meaning_zh": "動 增加；增強 / 名 增加"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "boost",
+          "ipa": "[bust]",
+          "meaning_zh": "提高，增強",
+          "pos": "verb"
+        },
+        {
+          "word": "soar",
+          "ipa": "[sɔr]",
+          "meaning_zh": "驟升，暴增",
+          "pos": "verb"
+        },
+        {
+          "word": "decrease",
+          "ipa": "[dɪˈkris]",
+          "meaning_zh": "減少，下降",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "increase throughput",
@@ -467,7 +629,26 @@
           "meaning_zh": "擴大；擴張"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "expansion",
+          "ipa": "[ɪkˈspænʃən]",
+          "meaning_zh": "擴大；擴展",
+          "pos": "noun"
+        },
+        {
+          "word": "enlarge",
+          "ipa": "[ɪnˈlɑrdʒ]",
+          "meaning_zh": "擴大，放大",
+          "pos": "verb"
+        },
+        {
+          "word": "augment",
+          "ipa": "[ɔgˈmɛnt]",
+          "meaning_zh": "增加；提高",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "expand capacity",
@@ -502,7 +683,20 @@
           "meaning_zh": "需要；要求"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "requirement",
+          "ipa": "[rɪˈkwaɪrmənt]",
+          "meaning_zh": "必要條件；必需品",
+          "pos": "noun"
+        },
+        {
+          "word": "necessitate",
+          "ipa": "[nəˈsɛsəˌtet]",
+          "meaning_zh": "使成為必要",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "require authentication",
@@ -537,7 +731,14 @@
           "meaning_zh": "詢問，打聽"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "inquiry",
+          "ipa": "[ˈɪnkwərɪ]",
+          "meaning_zh": "詢問，打聽",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "inquire about pricing",
@@ -572,7 +773,20 @@
           "meaning_zh": "指派；分配"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "allocate",
+          "ipa": "[ˈæləˌket]",
+          "meaning_zh": "分派；分配",
+          "pos": "verb"
+        },
+        {
+          "word": "appoint",
+          "ipa": "[əˈpɔɪnt]",
+          "meaning_zh": "任命；指定",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "assign an owner",
@@ -607,7 +821,14 @@
           "meaning_zh": "指派，指定"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "designation",
+          "ipa": "[ˌdɛzɪgˈneʃən]",
+          "meaning_zh": "指定",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "designate an on-call",
@@ -642,7 +863,14 @@
           "meaning_zh": "表明；標示"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "indicator",
+          "ipa": "[ˈɪndəˌketɚ]",
+          "meaning_zh": "指標",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "metrics indicate latency",
@@ -677,7 +905,26 @@
           "meaning_zh": "暗示，暗指"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "implicit",
+          "ipa": "[ɪmˈplɪsɪt]",
+          "meaning_zh": "委婉的",
+          "pos": "adjective"
+        },
+        {
+          "word": "suggest",
+          "ipa": "[səˈdʒɛst]",
+          "meaning_zh": "暗示；提議",
+          "pos": "verb"
+        },
+        {
+          "word": "allude",
+          "ipa": "[əˈlud]",
+          "meaning_zh": "影射，暗指",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "imply a breaking change",
@@ -747,7 +994,20 @@
           "meaning_zh": "諮詢，商量"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "consultant",
+          "ipa": "[kənˈsʌltənt]",
+          "meaning_zh": "顧問",
+          "pos": "noun"
+        },
+        {
+          "word": "consultation",
+          "ipa": "[ˌkɑnsəlˈteʃən]",
+          "meaning_zh": "諮詢，商議",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "consult the DBA",
@@ -782,7 +1042,20 @@
           "meaning_zh": "推薦；建議"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "recommendation",
+          "ipa": "[ˌrɛkəmɛnˈdeʃən]",
+          "meaning_zh": "推薦；建議",
+          "pos": "noun"
+        },
+        {
+          "word": "advise",
+          "ipa": "[ədˈvaɪz]",
+          "meaning_zh": "建議，勸告",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "recommend a refactor",
@@ -817,7 +1090,26 @@
           "meaning_zh": "鼓勵；促進"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "urge",
+          "ipa": "[ɝdʒ]",
+          "meaning_zh": "敦促；力勸",
+          "pos": "verb"
+        },
+        {
+          "word": "prompt",
+          "ipa": "[prɑmpt]",
+          "meaning_zh": "引起；導致",
+          "pos": "verb"
+        },
+        {
+          "word": "discourage",
+          "ipa": "[dɪsˈkɝɪdʒ]",
+          "meaning_zh": "潑冷水；阻撓",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "encourage code reviews",
@@ -852,7 +1144,14 @@
           "meaning_zh": "註冊；登記"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "registration",
+          "ipa": "[ˌrɛdʒɪˈstreʃən]",
+          "meaning_zh": "註冊；登記",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "register a webhook",
@@ -887,7 +1186,14 @@
           "meaning_zh": "註冊；入學"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "enrollment",
+          "ipa": "[ɪnˈrolmənt]",
+          "meaning_zh": "註冊；入學",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "enroll in MFA",
@@ -922,7 +1228,14 @@
           "meaning_zh": "尋找，搜索"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "seek",
+          "ipa": "[sik]",
+          "meaning_zh": "尋找；請求",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "search error logs",
@@ -957,7 +1270,20 @@
           "meaning_zh": "訂閱；訂購"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "subscription",
+          "ipa": "[səbˈskrɪpʃən]",
+          "meaning_zh": "訂閱費用",
+          "pos": "noun"
+        },
+        {
+          "word": "subscriber",
+          "ipa": "[səbˈskraɪbɚ]",
+          "meaning_zh": "訂閱者，用戶",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "subscribe to a topic",
@@ -992,7 +1318,26 @@
           "meaning_zh": "到期"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "expiration",
+          "ipa": "[ˌɛkspəˈreʃən]",
+          "meaning_zh": "到期，期滿",
+          "pos": "noun"
+        },
+        {
+          "word": "terminate",
+          "ipa": "[ˈtɝməˌnet]",
+          "meaning_zh": "結束，終止",
+          "pos": "verb"
+        },
+        {
+          "word": "lapse",
+          "ipa": "[læps]",
+          "meaning_zh": "期滿終止",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "token expired",
@@ -1027,7 +1372,14 @@
           "meaning_zh": "通知，告知"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "inform",
+          "ipa": "[ɪnˈfɔrm]",
+          "meaning_zh": "通知，告知",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "notify on-call",
@@ -1062,7 +1414,14 @@
           "meaning_zh": "計算；推測"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "compute",
+          "ipa": "[kəmˈpjut]",
+          "meaning_zh": "計算；推算",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "calculate P99 latency",
@@ -1097,7 +1456,14 @@
           "meaning_zh": "動 估計；估價 / 名 估計；估價"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "reckon",
+          "ipa": "[ˈrɛkən]",
+          "meaning_zh": "計算；猜想",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "estimate effort",
@@ -1132,7 +1498,14 @@
           "meaning_zh": "賺取金錢；獲得"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "earnings",
+          "ipa": "[ˈɝnɪŋz]",
+          "meaning_zh": "薪水；利潤",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "earn customer trust",
@@ -1167,7 +1540,14 @@
           "meaning_zh": "負擔，買得起"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "affordable",
+          "ipa": "[əˈfɔrdəbəl]",
+          "meaning_zh": "買得起的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "afford downtime",
@@ -1202,7 +1582,20 @@
           "meaning_zh": "捐贈，捐獻"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "donation",
+          "ipa": "[doˈneʃən]",
+          "meaning_zh": "捐款，捐贈",
+          "pos": "noun"
+        },
+        {
+          "word": "contribute",
+          "ipa": "[kənˈtrɪbjut]",
+          "meaning_zh": "貢獻，捐獻",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "donate to open source",
@@ -1237,7 +1630,14 @@
           "meaning_zh": "動 雇用；租用 / 名 新進員工"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "employ",
+          "ipa": "[ɪmˈplɔɪ]",
+          "meaning_zh": "雇用",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "hire backend engineers",
@@ -1272,7 +1672,20 @@
           "meaning_zh": "動 推出；發起 / 名 推出；發行"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "commence",
+          "ipa": "[kəˈmɛns]",
+          "meaning_zh": "開始；著手進行",
+          "pos": "verb"
+        },
+        {
+          "word": "embark on...",
+          "ipa": "",
+          "meaning_zh": "開始，著手進行…",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "launch a MVP",
@@ -1307,7 +1720,26 @@
           "meaning_zh": "證明，證實"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "proof",
+          "ipa": "[pruf]",
+          "meaning_zh": "證據，證物",
+          "pos": "noun"
+        },
+        {
+          "word": "validate",
+          "ipa": "[ˈvæləˌdet]",
+          "meaning_zh": "證實；認可",
+          "pos": "verb"
+        },
+        {
+          "word": "verify",
+          "ipa": "[ˈvɛrəˌfaɪ]",
+          "meaning_zh": "證明，證實",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "prove with benchmarks",
@@ -1342,7 +1774,14 @@
           "meaning_zh": "陳列，展出"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "exhibit",
+          "ipa": "[ɪgˈzɪbɪt]",
+          "meaning_zh": "展出，展覽",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "display error states",
@@ -1377,7 +1816,26 @@
           "meaning_zh": "慶祝，祝賀"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "celebrated",
+          "ipa": "[ˈsɛləˌbretɪd]",
+          "meaning_zh": "著名的",
+          "pos": "adjective"
+        },
+        {
+          "word": "commemorate",
+          "ipa": "[kəˈmɛməˌret]",
+          "meaning_zh": "紀念，緬懷",
+          "pos": "verb"
+        },
+        {
+          "word": "toast",
+          "ipa": "[tost]",
+          "meaning_zh": "舉杯祝賀",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "celebrate a milestone",
@@ -1412,7 +1870,26 @@
           "meaning_zh": "取代；更換"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "replacement",
+          "ipa": "[rɪˈplesmənt]",
+          "meaning_zh": "更換；代理",
+          "pos": "noun"
+        },
+        {
+          "word": "substitute",
+          "ipa": "[ˈsʌbstəˌtjut]",
+          "meaning_zh": "替代",
+          "pos": "verb"
+        },
+        {
+          "word": "exchange",
+          "ipa": "[ɪksˈtʃendʒ]",
+          "meaning_zh": "交換；交流",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "replace legacy code",
@@ -1447,7 +1924,14 @@
           "meaning_zh": "適應；調整"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "adjustable",
+          "ipa": "[əˈdʒʌstəbəl]",
+          "meaning_zh": "可調整的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "adjust thread pool",
@@ -1482,7 +1966,26 @@
           "meaning_zh": "修理；固定"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "repair",
+          "ipa": "[rɪˈpɛr]",
+          "meaning_zh": "修理，修補",
+          "pos": "verb"
+        },
+        {
+          "word": "mend",
+          "ipa": "[mɛnd]",
+          "meaning_zh": "修理；縫補",
+          "pos": "verb"
+        },
+        {
+          "word": "restore",
+          "ipa": "[rɪˈstor]",
+          "meaning_zh": "修復，復原",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "fix a race condition",
@@ -1517,7 +2020,14 @@
           "meaning_zh": "動 造成；導致 / 名 原因；理由"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "bring about...",
+          "ipa": "",
+          "meaning_zh": "引起…；導致…",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "cause lock contention",
@@ -1552,7 +2062,20 @@
           "meaning_zh": "動 保證，擔保 / 名 保證；抵押品"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "warrant",
+          "ipa": "[ˈwɔrənt]",
+          "meaning_zh": "保證，擔保",
+          "pos": "verb"
+        },
+        {
+          "word": "pledge",
+          "ipa": "[plɛdʒ]",
+          "meaning_zh": "保證；發誓",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "guarantee at-least-once",
@@ -1587,7 +2110,14 @@
           "meaning_zh": "動 更新，升級 / 名 最新消息"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "upgrade",
+          "ipa": "[ˈʌpgred]",
+          "meaning_zh": "升級",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "update dependencies",
@@ -1622,7 +2152,20 @@
           "meaning_zh": "描述，描寫"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "description",
+          "ipa": "[dɪˈskrɪpʃən]",
+          "meaning_zh": "描述，描寫",
+          "pos": "noun"
+        },
+        {
+          "word": "depict",
+          "ipa": "[dɪˈpɪkt]",
+          "meaning_zh": "描述，描畫",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "describe reproduction steps",
@@ -1657,7 +2200,20 @@
           "meaning_zh": "指示；指導"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "instruction",
+          "ipa": "[ɪnˈstrʌkʃən]",
+          "meaning_zh": "指示；指導",
+          "pos": "noun"
+        },
+        {
+          "word": "instructor",
+          "ipa": "[ɪnˈstrʌktɚ]",
+          "meaning_zh": "教練；教師",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "instruct the client",
@@ -1692,7 +2248,20 @@
           "meaning_zh": "處理；致詞"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "tackle",
+          "ipa": "[ˈtækəl]",
+          "meaning_zh": "處理；交涉",
+          "pos": "verb"
+        },
+        {
+          "word": "deal with...",
+          "ipa": "",
+          "meaning_zh": "處理…；應付…",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "address tech debt",
@@ -1727,7 +2296,14 @@
           "meaning_zh": "解決；決心"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "resolution",
+          "ipa": "[ˌrɛzəˈluʃən]",
+          "meaning_zh": "決心；決議",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "resolve a conflict",
@@ -1762,7 +2338,14 @@
           "meaning_zh": "作出結論；結束"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "conclusion",
+          "ipa": "[kənˈkluʒən]",
+          "meaning_zh": "結論；結果",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "conclude the RCA",
@@ -1797,7 +2380,20 @@
           "meaning_zh": "說服，使人信服"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "convincing",
+          "ipa": "[kənˈvɪnsɪŋ]",
+          "meaning_zh": "有說服力的，讓人信服的",
+          "pos": "adjective"
+        },
+        {
+          "word": "persuade",
+          "ipa": "[pɚˈswed]",
+          "meaning_zh": "說服；勸服",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "convince stakeholders",
@@ -1832,7 +2428,14 @@
           "meaning_zh": "決定；下定決心"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "determination",
+          "ipa": "[dɪˌtɝməˈneʃən]",
+          "meaning_zh": "決心；毅力",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "determine root cause",
@@ -1867,7 +2470,14 @@
           "meaning_zh": "堅持；堅決主張"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "insistent",
+          "ipa": "[ɪnˈsɪstənt]",
+          "meaning_zh": "堅持的；堅決的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "insist on idempotency",
@@ -1902,7 +2512,14 @@
           "meaning_zh": "確保，保證"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "insure",
+          "ipa": "[ɪnˈʃʊr]",
+          "meaning_zh": "承保；投保",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "ensure data consistency",
@@ -1937,7 +2554,20 @@
           "meaning_zh": "動 引用；報價 / 名 引文；報價"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "quotation",
+          "ipa": "[kwoˈteʃən]",
+          "meaning_zh": "引用；報價單",
+          "pos": "noun"
+        },
+        {
+          "word": "cite",
+          "ipa": "[saɪt]",
+          "meaning_zh": "引用；表揚",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "quote a price",
@@ -1972,7 +2602,14 @@
           "meaning_zh": "實現；明白"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "realization",
+          "ipa": "[ˌrɪələˈzeʃən]",
+          "meaning_zh": "實現；明白",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "realize business value",
@@ -2007,7 +2644,26 @@
           "meaning_zh": "達成；實現"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "achievement",
+          "ipa": "[əˈtʃivmənt]",
+          "meaning_zh": "成就；功績",
+          "pos": "noun"
+        },
+        {
+          "word": "accomplish",
+          "ipa": "[əˈkɑmplɪʃ]",
+          "meaning_zh": "完成；實現",
+          "pos": "verb"
+        },
+        {
+          "word": "attain",
+          "ipa": "[əˈten]",
+          "meaning_zh": "實現；獲得",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "achieve target SLA",
@@ -2042,7 +2698,14 @@
           "meaning_zh": "履行；實現"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "fulfillment",
+          "ipa": "[fʊlˈfɪlmənt]",
+          "meaning_zh": "完成；實現",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "fulfill an order",
@@ -2077,7 +2740,14 @@
           "meaning_zh": "進行；指揮"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "conductor",
+          "ipa": "[kənˈdʌktɚ]",
+          "meaning_zh": "管樂團指揮",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "conduct a load test",
@@ -2112,7 +2782,20 @@
           "meaning_zh": "認可；認出；表揚"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "acknowledge",
+          "ipa": "[əkˈnɑlɪdʒ]",
+          "meaning_zh": "承認；認可",
+          "pos": "verb"
+        },
+        {
+          "word": "distinguish",
+          "ipa": "[dɪˈstɪŋgwɪʃ]",
+          "meaning_zh": "區別；分辨",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "recognize edge cases",
@@ -2147,7 +2830,32 @@
           "meaning_zh": "欣賞，欽佩"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "admiration",
+          "ipa": "[ˌædməˈreʃən]",
+          "meaning_zh": "欣賞，欽佩",
+          "pos": "noun"
+        },
+        {
+          "word": "admirer",
+          "ipa": "[ədˈmaɪrɚ]",
+          "meaning_zh": "仰慕者，支持者",
+          "pos": "noun"
+        },
+        {
+          "word": "respect",
+          "ipa": "[rɪˈspɛkt]",
+          "meaning_zh": "尊重，敬重",
+          "pos": "verb"
+        },
+        {
+          "word": "esteem",
+          "ipa": "[ɪsˈtim]",
+          "meaning_zh": "尊重，敬重",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "admire clean design",
@@ -2182,7 +2890,32 @@
           "meaning_zh": "令人著迷；吸引"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "fascination",
+          "ipa": "[ˌfæsnˈeʃən]",
+          "meaning_zh": "著迷",
+          "pos": "noun"
+        },
+        {
+          "word": "enchant",
+          "ipa": "[ɪnˈtʃænt]",
+          "meaning_zh": "使陶醉；使入迷",
+          "pos": "verb"
+        },
+        {
+          "word": "attract",
+          "ipa": "[əˈtrækt]",
+          "meaning_zh": "吸引；引起",
+          "pos": "verb"
+        },
+        {
+          "word": "entice",
+          "ipa": "[ɪnˈtaɪs]",
+          "meaning_zh": "引誘；誘使",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "fascinate users",
@@ -2217,7 +2950,20 @@
           "meaning_zh": "誇耀；自豪擁有"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "be proud of...",
+          "ipa": "",
+          "meaning_zh": "引以為傲；感到光榮",
+          "pos": "verb"
+        },
+        {
+          "word": "brag",
+          "ipa": "[bræg]",
+          "meaning_zh": "吹牛；自誇",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "boast 99.99% uptime",
@@ -2252,7 +2998,20 @@
           "meaning_zh": "延期，延緩"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "put off...",
+          "ipa": "",
+          "meaning_zh": "延遲…；拖延…",
+          "pos": "verb"
+        },
+        {
+          "word": "procrastinate",
+          "ipa": "[proˈkræstəˌnet]",
+          "meaning_zh": "耽擱；拖延",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "postpone migration",
@@ -2287,7 +3046,20 @@
           "meaning_zh": "參與，參加"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "join",
+          "ipa": "[dʒɔɪn]",
+          "meaning_zh": "參加；加入",
+          "pos": "verb"
+        },
+        {
+          "word": "take part in...",
+          "ipa": "",
+          "meaning_zh": "參加…；出席…",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "participate in on-call",
@@ -2322,7 +3094,20 @@
           "meaning_zh": "定位；坐落於…"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "location",
+          "ipa": "[loˈkeʃən]",
+          "meaning_zh": "地點；位置",
+          "pos": "noun"
+        },
+        {
+          "word": "spot",
+          "ipa": "[spɑt]",
+          "meaning_zh": "看見；出現",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "locate the bottleneck",
@@ -2357,7 +3142,14 @@
           "meaning_zh": "隨信附上；包圍"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "enclosure",
+          "ipa": "[ɪnˈkloʒɚ]",
+          "meaning_zh": "信函附件",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "enclose thread dump",
@@ -2392,7 +3184,14 @@
           "meaning_zh": "包含"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "inclusive",
+          "ipa": "[ɪnˈklusɪv]",
+          "meaning_zh": "包括在內的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "include correlation ID",
@@ -2427,7 +3226,20 @@
           "meaning_zh": "動 同意；許可 / 名 同意；承諾"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "agree",
+          "ipa": "[əˈgri]",
+          "meaning_zh": "達成協議；意見一致",
+          "pos": "verb"
+        },
+        {
+          "word": "assent",
+          "ipa": "[əˈsɛnt]",
+          "meaning_zh": "同意；贊成",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "user consent",
@@ -2462,7 +3274,26 @@
           "meaning_zh": "動 允許，准許 / 名 許可證"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "permission",
+          "ipa": "[pɚˈmɪʃən]",
+          "meaning_zh": "准許，許可",
+          "pos": "noun"
+        },
+        {
+          "word": "allow",
+          "ipa": "[əˈlaʊ]",
+          "meaning_zh": "允許，准許",
+          "pos": "verb"
+        },
+        {
+          "word": "grant",
+          "ipa": "[grænt]",
+          "meaning_zh": "官方允許；同意",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "permit write access",
@@ -2497,7 +3328,20 @@
           "meaning_zh": "想知道；納悶"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "ponder",
+          "ipa": "[ˈpɑndɚ]",
+          "meaning_zh": "仔細考慮，衡量",
+          "pos": "verb"
+        },
+        {
+          "word": "speculate",
+          "ipa": "[ˈspɛkjəˌlet]",
+          "meaning_zh": "沉思；推測",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "wonder why GC paused",
@@ -2532,7 +3376,14 @@
           "meaning_zh": "辭職；停止"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "cease",
+          "ipa": "[sis]",
+          "meaning_zh": "停止；中止",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "quit gracefully",
@@ -2567,7 +3418,14 @@
           "meaning_zh": "避免；逃避"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "evade",
+          "ipa": "[ɪˈved]",
+          "meaning_zh": "逃避；逃稅",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "avoid N+1 queries",
@@ -2637,7 +3495,20 @@
           "meaning_zh": "影響；打動"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "affectionate",
+          "ipa": "[əˈfɛkʃənɪt]",
+          "meaning_zh": "深情的；有愛心的",
+          "pos": "adjective"
+        },
+        {
+          "word": "affection",
+          "ipa": "[əˈfɛkʃən]",
+          "meaning_zh": "喜愛；疼愛",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "affect P95 latency",
@@ -2672,7 +3543,26 @@
           "meaning_zh": "妨礙；預防"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "obstruct",
+          "ipa": "[əbˈstrʌkt]",
+          "meaning_zh": "妨礙；阻止",
+          "pos": "verb"
+        },
+        {
+          "word": "deter",
+          "ipa": "[dɪˈtɝ]",
+          "meaning_zh": "制止；威懾",
+          "pos": "verb"
+        },
+        {
+          "word": "hamper",
+          "ipa": "[ˈhæmpɚ]",
+          "meaning_zh": "妨礙",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "prevent deadlocks",
@@ -2707,7 +3597,14 @@
           "meaning_zh": "禁止，阻止"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "prohibition",
+          "ipa": "[ˌproəˈbɪʃən]",
+          "meaning_zh": "禁止，禁令",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "prohibit force push",
@@ -2742,7 +3639,26 @@
           "meaning_zh": "限制；約束"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "confine",
+          "ipa": "[kənˈfaɪn]",
+          "meaning_zh": "限制；侷限",
+          "pos": "verb"
+        },
+        {
+          "word": "limit",
+          "ipa": "[ˈlɪmɪt]",
+          "meaning_zh": "限制；上限",
+          "pos": "verb"
+        },
+        {
+          "word": "curb",
+          "ipa": "[kɝb]",
+          "meaning_zh": "控制；抑制；約束",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "restrict IP allowlist",
@@ -2777,7 +3693,14 @@
           "meaning_zh": "猶豫，躊躇"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "hesitation",
+          "ipa": "[ˌhɛzəˈteʃən]",
+          "meaning_zh": "猶豫，躊躇",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "hesitate to roll back",
@@ -2812,7 +3735,26 @@
           "meaning_zh": "打斷，干擾"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "disturbance",
+          "ipa": "[dɪsˈtɝbəns]",
+          "meaning_zh": "干擾；騷亂",
+          "pos": "noun"
+        },
+        {
+          "word": "interrupt",
+          "ipa": "[ˌɪntəˈrʌpt]",
+          "meaning_zh": "打斷他人說話；暫時停止",
+          "pos": "verb"
+        },
+        {
+          "word": "hinder",
+          "ipa": "[ˈhɪndɚ]",
+          "meaning_zh": "妨礙，阻礙",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "disturb live traffic",
@@ -2847,7 +3789,32 @@
           "meaning_zh": "忘記；忽視"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "negligent",
+          "ipa": "[ˈnɛglɪdʒənt]",
+          "meaning_zh": "失職的；疏忽的",
+          "pos": "adjective"
+        },
+        {
+          "word": "negligence",
+          "ipa": "[ˈnɛglɪdʒəns]",
+          "meaning_zh": "過失；疏忽",
+          "pos": "noun"
+        },
+        {
+          "word": "ignore",
+          "ipa": "[ɪgˈnor]",
+          "meaning_zh": "忽視；不理會",
+          "pos": "verb"
+        },
+        {
+          "word": "disregard",
+          "ipa": "[ˌdɪsrɪˈgɑrd]",
+          "meaning_zh": "忽視；無視",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "neglect index tuning",
@@ -2882,7 +3849,26 @@
           "meaning_zh": "拒絕；減少"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "refuse",
+          "ipa": "[rɪˈfjuz]",
+          "meaning_zh": "拒絕，回絕",
+          "pos": "verb"
+        },
+        {
+          "word": "reject",
+          "ipa": "[rɪˈdʒɛkt]",
+          "meaning_zh": "拒絕，駁回",
+          "pos": "verb"
+        },
+        {
+          "word": "turn down...",
+          "ipa": "",
+          "meaning_zh": "拒絕…，駁回…",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "decline the transaction",
@@ -2917,7 +3903,26 @@
           "meaning_zh": "收回；提款"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "withdrawal",
+          "ipa": "[wɪðˈdrɔəl]",
+          "meaning_zh": "收回；提款",
+          "pos": "noun"
+        },
+        {
+          "word": "remove",
+          "ipa": "[rɪˈmuv]",
+          "meaning_zh": "消除；免職",
+          "pos": "verb"
+        },
+        {
+          "word": "extract",
+          "ipa": "[ɪkˈstrækt]",
+          "meaning_zh": "抽出；提取",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "withdraw funds",
@@ -2952,7 +3957,14 @@
           "meaning_zh": "復原；復甦"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "recovery",
+          "ipa": "[rɪˈkʌvərɪ]",
+          "meaning_zh": "康復；復甦",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "recover from outage",
@@ -2987,7 +3999,20 @@
           "meaning_zh": "仔細審查；視察"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "inspection",
+          "ipa": "[ɪnˈspɛkʃən]",
+          "meaning_zh": "檢查；視察",
+          "pos": "noun"
+        },
+        {
+          "word": "examine",
+          "ipa": "[ɪgˈzæmɪn]",
+          "meaning_zh": "檢查；考核",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "inspect heap dump",
@@ -3022,7 +4047,20 @@
           "meaning_zh": "保護，防護"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "protection",
+          "ipa": "[prəˈtɛkʃən]",
+          "meaning_zh": "保護",
+          "pos": "noun"
+        },
+        {
+          "word": "safeguard",
+          "ipa": "[ˈsefˌgɑrd]",
+          "meaning_zh": "保護，捍衛",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "protect downstream APIs",
@@ -3057,7 +4095,20 @@
           "meaning_zh": "遵守；服從"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "obedient",
+          "ipa": "[əˈbidjənt]",
+          "meaning_zh": "順從的；聽話的",
+          "pos": "adjective"
+        },
+        {
+          "word": "disobey",
+          "ipa": "[ˌdɪsəˈbe]",
+          "meaning_zh": "不服從；違抗",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "obey rate limits",
@@ -3092,7 +4143,20 @@
           "meaning_zh": "說到，提及"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "utter",
+          "ipa": "[ˈʌtɚ]",
+          "meaning_zh": "出聲",
+          "pos": "verb"
+        },
+        {
+          "word": "remark",
+          "ipa": "[rɪˈmɑrk]",
+          "meaning_zh": "談論；提到",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "mention in postmortem",
@@ -3127,7 +4191,20 @@
           "meaning_zh": "預測，預料"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "prediction",
+          "ipa": "[prɪˈdɪkʃən]",
+          "meaning_zh": "預測，預言",
+          "pos": "noun"
+        },
+        {
+          "word": "forecast",
+          "ipa": "[ˈforkæst]",
+          "meaning_zh": "預測；天氣預報",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "predict traffic surge",
@@ -3162,7 +4239,32 @@
           "meaning_zh": "強調；重視"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "emphasis",
+          "ipa": "[ˈɛmfəsɪs]",
+          "meaning_zh": "強調；重視",
+          "pos": "noun"
+        },
+        {
+          "word": "stress",
+          "ipa": "[strɛs]",
+          "meaning_zh": "強調；加重",
+          "pos": "verb"
+        },
+        {
+          "word": "reiterate",
+          "ipa": "[riˈɪtəˌret]",
+          "meaning_zh": "重申",
+          "pos": "verb"
+        },
+        {
+          "word": "underscore",
+          "ipa": "[ˌʌndɚˈskor]",
+          "meaning_zh": "劃線強調",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "emphasize observability",
@@ -3197,7 +4299,20 @@
           "meaning_zh": "譴責；指控"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "blame",
+          "ipa": "[blem]",
+          "meaning_zh": "責怪；歸咎",
+          "pos": "verb"
+        },
+        {
+          "word": "condemn",
+          "ipa": "[kənˈdɛm]",
+          "meaning_zh": "譴責；指責",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "blame the network",
@@ -3232,7 +4347,20 @@
           "meaning_zh": "理解，明白"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "comprehension",
+          "ipa": "[ˌkɑmprɪˈhɛnʃən]",
+          "meaning_zh": "理解力；領悟力",
+          "pos": "noun"
+        },
+        {
+          "word": "grasp",
+          "ipa": "[græsp]",
+          "meaning_zh": "理解",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "comprehend data flow",
@@ -3267,7 +4395,14 @@
           "meaning_zh": "解決；安排"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "settlement",
+          "ipa": "[ˈsɛtəlmənt]",
+          "meaning_zh": "庭外和解；定居地點",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "settle payment",
@@ -3302,7 +4437,26 @@
           "meaning_zh": "超過，超出"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "surpass",
+          "ipa": "[sɚˈpæs]",
+          "meaning_zh": "超過；勝過",
+          "pos": "verb"
+        },
+        {
+          "word": "top",
+          "ipa": "[tɑp]",
+          "meaning_zh": "超過；高過",
+          "pos": "verb"
+        },
+        {
+          "word": "excel",
+          "ipa": "[ɪkˈsɛl]",
+          "meaning_zh": "勝過，優於",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "exceed rate quota",
@@ -3337,7 +4491,20 @@
           "meaning_zh": "延長；擴大"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "extension",
+          "ipa": "[ɪkˈstɛnʃən]",
+          "meaning_zh": "伸展；延伸",
+          "pos": "noun"
+        },
+        {
+          "word": "prolong",
+          "ipa": "[prəˈlɔŋ]",
+          "meaning_zh": "延長；拖延",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "extend lease TTL",
@@ -3372,7 +4539,14 @@
           "meaning_zh": "傳播；蔓延"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "diffuse",
+          "ipa": "[dɪˈfjuz]",
+          "meaning_zh": "傳播；擴散",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "spread across AZs",
@@ -3407,7 +4581,20 @@
           "meaning_zh": "維護；保存"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "preservation",
+          "ipa": "[ˌprɛzɚˈveʃən]",
+          "meaning_zh": "維護；保養",
+          "pos": "noun"
+        },
+        {
+          "word": "conserve",
+          "ipa": "[kənˈsɝv]",
+          "meaning_zh": "保護，保存",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "preserve transaction ACID",
@@ -3442,7 +4629,14 @@
           "meaning_zh": "遵守；監視；觀察"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "observation",
+          "ipa": "[ˌɑbzɚˈveʃən]",
+          "meaning_zh": "觀察力；觀察報告；監視",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "observe queue lag",
@@ -3477,7 +4671,14 @@
           "meaning_zh": "應得；值得"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "be worthy of...",
+          "ipa": "",
+          "meaning_zh": "值得…",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "deserve immediate fix",

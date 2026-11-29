@@ -12,7 +12,20 @@
           "meaning_zh": "理想的，完美的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "perfect",
+          "ipa": "[ˈpɝfɪkt]",
+          "meaning_zh": "完美的；最適合的",
+          "pos": "adjective"
+        },
+        {
+          "word": "exemplary",
+          "ipa": "[ɪgˈzæmplərɪ]",
+          "meaning_zh": "模範的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -30,7 +43,14 @@
           "meaning_zh": "每年的，一年一度的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "yearly",
+          "ipa": "[ˈjɪrlɪ]",
+          "meaning_zh": "每年的，一年一度的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "annual leaves",
@@ -57,7 +77,20 @@
           "meaning_zh": "熟悉的，熟稔的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "well-known",
+          "ipa": "[ˌwɛlˈnon]",
+          "meaning_zh": "有名的，眾所皆知的",
+          "pos": "adjective"
+        },
+        {
+          "word": "acquainted",
+          "ipa": "[əˈkwentɪd]",
+          "meaning_zh": "認識的，通曉的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "be familiar to A",
@@ -84,7 +117,20 @@
           "meaning_zh": "方便的，便利的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "inconvenient",
+          "ipa": "[ˌɪnkənˈvinjənt]",
+          "meaning_zh": "不便的",
+          "pos": "adjective"
+        },
+        {
+          "word": "convenience",
+          "ipa": "[kənˈvinjəns]",
+          "meaning_zh": "方便；合宜",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -102,7 +148,14 @@
           "meaning_zh": "形 整個的，全部的 / 名 全部"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "entire",
+          "ipa": "[ɪnˈtaɪr]",
+          "meaning_zh": "整個的，全部的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "the whole A",
@@ -125,7 +178,20 @@
           "meaning_zh": "先前的，以前的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "former",
+          "ipa": "[ˈfɔrmɚ]",
+          "meaning_zh": "前任的，前者的",
+          "pos": "adjective"
+        },
+        {
+          "word": "foregoing",
+          "ipa": "[fɔrˈgoɪŋ]",
+          "meaning_zh": "上述的，前面的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -143,7 +209,20 @@
           "meaning_zh": "形 進一步的；更遠的 / 副 而且；再者"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "additional",
+          "ipa": "[əˈdɪʃənəl]",
+          "meaning_zh": "額外的，附加的",
+          "pos": "adjective"
+        },
+        {
+          "word": "extra",
+          "ipa": "[ˈɛkstrə]",
+          "meaning_zh": "額外的，附加的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "further notice",
@@ -170,7 +249,14 @@
           "meaning_zh": "提供資訊的，增廣見聞的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "instructive",
+          "ipa": "[ɪnˈstrʌktɪv]",
+          "meaning_zh": "增廣見聞的，有教育意義的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -188,7 +274,20 @@
           "meaning_zh": "簡短的；短暫的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "concise",
+          "ipa": "[kənˈsaɪs]",
+          "meaning_zh": "簡潔的，簡明的",
+          "pos": "adjective"
+        },
+        {
+          "word": "succinct",
+          "ipa": "[səkˈsɪŋkt]",
+          "meaning_zh": "簡潔的，言簡意賅的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "brief and to the point",
@@ -211,7 +310,20 @@
           "meaning_zh": "明顯的，清楚的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "clear",
+          "ipa": "[klɪr]",
+          "meaning_zh": "明顯的；易懂的",
+          "pos": "adjective"
+        },
+        {
+          "word": "plain",
+          "ipa": "[plen]",
+          "meaning_zh": "明顯的；簡單的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "It is obvious that...",
@@ -234,7 +346,20 @@
           "meaning_zh": "形 個人的，單獨的 / 名 個人"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "independent",
+          "ipa": "[ˌɪndɪˈpɛndənt]",
+          "meaning_zh": "獨立的，自立的",
+          "pos": "adjective"
+        },
+        {
+          "word": "sole",
+          "ipa": "[sol]",
+          "meaning_zh": "唯一的，獨自的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -252,7 +377,20 @@
           "meaning_zh": "形 總體的，全面的 / 副 全面地"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "general",
+          "ipa": "[ˈdʒɛnərəl]",
+          "meaning_zh": "總體的，普遍的",
+          "pos": "adjective"
+        },
+        {
+          "word": "universal",
+          "ipa": "[ˌjunəˈvɝsəl]",
+          "meaning_zh": "全體的，共同的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -297,7 +435,14 @@
           "meaning_zh": "持續進行的，不斷發展的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "advancing",
+          "ipa": "[ədˈvænsɪŋ]",
+          "meaning_zh": "前進的；年長的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -315,7 +460,14 @@
           "meaning_zh": "準時的；精確的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "timely",
+          "ipa": "[ˈtaɪmlɪ]",
+          "meaning_zh": "及時的，適時的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "be punctual for A",
@@ -338,7 +490,14 @@
           "meaning_zh": "有難度的，充滿挑戰的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "demanding",
+          "ipa": "[dɪˈmændɪŋ]",
+          "meaning_zh": "苛刻的；費時費力的；要求高的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -356,7 +515,26 @@
           "meaning_zh": "精確的，準確的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "precise",
+          "ipa": "[prɪˈsaɪs]",
+          "meaning_zh": "精確的，準確的",
+          "pos": "adjective"
+        },
+        {
+          "word": "exact",
+          "ipa": "[ɪgˈzækt]",
+          "meaning_zh": "精確的，正確的",
+          "pos": "adjective"
+        },
+        {
+          "word": "accuracy",
+          "ipa": "[ˈækjərəsɪ]",
+          "meaning_zh": "精確，準確",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -374,7 +552,20 @@
           "meaning_zh": "完整的，徹底的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "thorough",
+          "ipa": "[ˈθɝo]",
+          "meaning_zh": "完整的，徹底的",
+          "pos": "adjective"
+        },
+        {
+          "word": "incomplete",
+          "ipa": "[ˌɪnkəmˈplit]",
+          "meaning_zh": "不完整的，未完成的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -392,7 +583,20 @@
           "meaning_zh": "形 特別喜愛的 / 名 最喜歡的東西"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "favorable",
+          "ipa": "[ˈfevərəbəl]",
+          "meaning_zh": "贊同的；適合的",
+          "pos": "adjective"
+        },
+        {
+          "word": "favor",
+          "ipa": "[ˈfevɚ]",
+          "meaning_zh": "擁護；支持",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -410,7 +614,26 @@
           "meaning_zh": "合適的，適當的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "proper",
+          "ipa": "[ˈprɑpɚ]",
+          "meaning_zh": "合適的，適當的",
+          "pos": "adjective"
+        },
+        {
+          "word": "suitable",
+          "ipa": "[ˈsutəbəl]",
+          "meaning_zh": "合適的，適當的",
+          "pos": "adjective"
+        },
+        {
+          "word": "adequate",
+          "ipa": "[ˈædəkwɪt]",
+          "meaning_zh": "適當的；足夠的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -428,7 +651,20 @@
           "meaning_zh": "家庭的；國內的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "internal",
+          "ipa": "[ɪnˈtɝnəl]",
+          "meaning_zh": "內部的；國內的",
+          "pos": "adjective"
+        },
+        {
+          "word": "indigenous",
+          "ipa": "[ɪnˈdɪdʒənəs]",
+          "meaning_zh": "本土的；土生土長的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -446,7 +682,26 @@
           "meaning_zh": "形 完全相反的，迥異的 / 副 與…相對"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "contrary",
+          "ipa": "[ˈkɑntrɛrɪ]",
+          "meaning_zh": "相反的，對立的",
+          "pos": "adjective"
+        },
+        {
+          "word": "reverse",
+          "ipa": "[rɪˈvɝs]",
+          "meaning_zh": "相反的",
+          "pos": "adjective"
+        },
+        {
+          "word": "opposition",
+          "ipa": "[ˌɑpəˈzɪʃən]",
+          "meaning_zh": "反對；反對黨",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "opposite to A",
@@ -473,7 +728,14 @@
           "meaning_zh": "合理的；公平的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "rational",
+          "ipa": "[ˈræʃənəl]",
+          "meaning_zh": "理性的；合理的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "a reasonable solution",
@@ -500,7 +762,20 @@
           "meaning_zh": "有空的；可獲得的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "usable",
+          "ipa": "[ˈjuzəbəl]",
+          "meaning_zh": "可用的，合用的",
+          "pos": "adjective"
+        },
+        {
+          "word": "unavailable",
+          "ipa": "[ˌʌnəˈveləbəl]",
+          "meaning_zh": "無用的；得不到的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -518,7 +793,20 @@
           "meaning_zh": "必要的，不可或缺的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "requisite",
+          "ipa": "[ˈrɛkwəzɪt]",
+          "meaning_zh": "必要的，必需的",
+          "pos": "adjective"
+        },
+        {
+          "word": "essence",
+          "ipa": "[ˈɛsns]",
+          "meaning_zh": "本質，要素",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -563,7 +851,20 @@
           "meaning_zh": "顯而易見的；表面上的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "evident",
+          "ipa": "[ˈɛvədənt]",
+          "meaning_zh": "顯而易見的，明顯的",
+          "pos": "adjective"
+        },
+        {
+          "word": "outward",
+          "ipa": "[ˈaʊtwɚd]",
+          "meaning_zh": "外表的；向外的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -581,7 +882,20 @@
           "meaning_zh": "緊急的，急迫的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "imminent",
+          "ipa": "[ˈɪmənənt]",
+          "meaning_zh": "即將發生的，迫在眉睫的",
+          "pos": "adjective"
+        },
+        {
+          "word": "pressing",
+          "ipa": "[ˈprɛsɪŋ]",
+          "meaning_zh": "緊迫的，迫切的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -599,7 +913,20 @@
           "meaning_zh": "穩定的，穩固的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "steady",
+          "ipa": "[ˈstɛdɪ]",
+          "meaning_zh": "穩定的，固定不動的",
+          "pos": "adjective"
+        },
+        {
+          "word": "firm",
+          "ipa": "[fɝm]",
+          "meaning_zh": "堅固的；堅決的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -617,7 +944,20 @@
           "meaning_zh": "競爭的；好勝的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "cutthroat",
+          "ipa": "[ˈkʌtˌθrot]",
+          "meaning_zh": "競爭激烈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "competitor",
+          "ipa": "[kəmˈpɛtətɚ]",
+          "meaning_zh": "競爭者；參賽者",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -635,7 +975,20 @@
           "meaning_zh": "非凡的，了不起的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "distinguished",
+          "ipa": "[dɪˈstɪŋgwɪʃt]",
+          "meaning_zh": "傑出的，卓越的",
+          "pos": "adjective"
+        },
+        {
+          "word": "conspicuous",
+          "ipa": "[kənˈspɪkjuəs]",
+          "meaning_zh": "顯眼的，醒目的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -653,7 +1006,26 @@
           "meaning_zh": "形 潛在的；可能的 / 名 潛力，潛能"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "possible",
+          "ipa": "[ˈpɑsəbəl]",
+          "meaning_zh": "可能的",
+          "pos": "adjective"
+        },
+        {
+          "word": "likely",
+          "ipa": "[ˈlaɪklɪ]",
+          "meaning_zh": "可能的",
+          "pos": "adjective"
+        },
+        {
+          "word": "latent",
+          "ipa": "[ˈletnt]",
+          "meaning_zh": "潛在的；潛伏的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -671,7 +1043,26 @@
           "meaning_zh": "重要的；批評的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "crucial",
+          "ipa": "[ˈkruʃəl]",
+          "meaning_zh": "非常重要的，關鍵的",
+          "pos": "adjective"
+        },
+        {
+          "word": "vital",
+          "ipa": "[ˈvaɪtəl]",
+          "meaning_zh": "非常重要的",
+          "pos": "adjective"
+        },
+        {
+          "word": "critic",
+          "ipa": "[ˈkrɪtɪk]",
+          "meaning_zh": "批評者，評論家",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -689,7 +1080,26 @@
           "meaning_zh": "深思熟慮的；故意的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "discreet",
+          "ipa": "[dɪˈskrit]",
+          "meaning_zh": "謹慎的；小心的",
+          "pos": "adjective"
+        },
+        {
+          "word": "intentional",
+          "ipa": "[ɪnˈtɛnʃənəl]",
+          "meaning_zh": "有意的，故意的",
+          "pos": "adjective"
+        },
+        {
+          "word": "conscious",
+          "ipa": "[ˈkɑnʃəs]",
+          "meaning_zh": "意識到；察覺到",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -707,7 +1117,14 @@
           "meaning_zh": "互相的，共同的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "reciprocal",
+          "ipa": "[rɪˈsɪprəkəl]",
+          "meaning_zh": "相互的；互惠的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -725,7 +1142,20 @@
           "meaning_zh": "負法律責任的；可能發生的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "responsible",
+          "ipa": "[rɪˈspɑnsəbəl]",
+          "meaning_zh": "有責任的",
+          "pos": "adjective"
+        },
+        {
+          "word": "prone",
+          "ipa": "[pron]",
+          "meaning_zh": "易於…；有一…傾向的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "be liable for A",
@@ -752,7 +1182,20 @@
           "meaning_zh": "慷慨的，大方的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "benevolent",
+          "ipa": "[bəˈnɛvələnt]",
+          "meaning_zh": "仁慈的，慈善的",
+          "pos": "adjective"
+        },
+        {
+          "word": "generosity",
+          "ipa": "[ˌdʒɛnəˈrɑsətɪ]",
+          "meaning_zh": "慷慨，大方",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -770,7 +1213,20 @@
           "meaning_zh": "正派的；體面的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "indecent",
+          "ipa": "[ɪnˈdisnt]",
+          "meaning_zh": "不合適的；下流的",
+          "pos": "adjective"
+        },
+        {
+          "word": "decency",
+          "ipa": "[ˈdisnsɪ]",
+          "meaning_zh": "正派，正經",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -788,7 +1244,20 @@
           "meaning_zh": "足夠的，充足的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "ample",
+          "ipa": "[ˈæmpəl]",
+          "meaning_zh": "足夠的，充足的",
+          "pos": "adjective"
+        },
+        {
+          "word": "suffice",
+          "ipa": "[səˈfaɪs]",
+          "meaning_zh": "足夠",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -806,7 +1275,20 @@
           "meaning_zh": "盡心盡力的；專門的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "committed",
+          "ipa": "[kəˈmɪtɪd]",
+          "meaning_zh": "盡忠職守的，忠誠的",
+          "pos": "adjective"
+        },
+        {
+          "word": "devoted",
+          "ipa": "[dɪˈvotɪd]",
+          "meaning_zh": "忠實的；獻身的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "be dedicated to A",
@@ -829,7 +1311,20 @@
           "meaning_zh": "即將到來的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "forthcoming",
+          "ipa": "[ˌfɔrθˈkʌmɪŋ]",
+          "meaning_zh": "即將發生的",
+          "pos": "adjective"
+        },
+        {
+          "word": "impending",
+          "ipa": "[ɪmˈpɛndɪŋ]",
+          "meaning_zh": "（不幸）即將來臨的；逼近的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -847,7 +1342,20 @@
           "meaning_zh": "形 替代的，另類的 / 名 替代品；可供選擇的事物"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "alternate",
+          "ipa": "[ˈɔltɚnɪt]",
+          "meaning_zh": "輪流的；交替的",
+          "pos": "adjective"
+        },
+        {
+          "word": "alternate",
+          "ipa": "[ˈɔltɚˌnet]",
+          "meaning_zh": "輪流，交替",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -865,7 +1373,32 @@
           "meaning_zh": "能幹的；稱職的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "qualified",
+          "ipa": "[ˈkwɑləˌfaɪd]",
+          "meaning_zh": "合格的，有資格的",
+          "pos": "adjective"
+        },
+        {
+          "word": "proficient",
+          "ipa": "[prəˈfɪʃənt]",
+          "meaning_zh": "熟練的，精通的",
+          "pos": "adjective"
+        },
+        {
+          "word": "adept",
+          "ipa": "[əˈdɛpt]",
+          "meaning_zh": "遊刃有餘的，熟練的",
+          "pos": "adjective"
+        },
+        {
+          "word": "competence",
+          "ipa": "[ˈkɑmpətəns]",
+          "meaning_zh": "能力，水準",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -883,7 +1416,26 @@
           "meaning_zh": "傳統的，平凡的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "traditional",
+          "ipa": "[trəˈdɪʃənəl]",
+          "meaning_zh": "傳統的，保守的",
+          "pos": "adjective"
+        },
+        {
+          "word": "conservative",
+          "ipa": "[kənˈsɝvətɪv]",
+          "meaning_zh": "守舊的；傳統的",
+          "pos": "adjective"
+        },
+        {
+          "word": "radical",
+          "ipa": "[ˈrædɪkəl]",
+          "meaning_zh": "激進的；徹底的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -924,7 +1476,26 @@
           "meaning_zh": "勤奮的，勤勞的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "industrious",
+          "ipa": "[ɪnˈdʌstrɪəs]",
+          "meaning_zh": "勤奮的，勤勞的",
+          "pos": "adjective"
+        },
+        {
+          "word": "hardworking",
+          "ipa": "[ˌhɑrdˈwɝkɪŋ]",
+          "meaning_zh": "勤奮的；用功的",
+          "pos": "adjective"
+        },
+        {
+          "word": "lazy",
+          "ipa": "[ˈlezɪ]",
+          "meaning_zh": "懶惰的；悠閒的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -942,7 +1513,26 @@
           "meaning_zh": "臨時的，暫時的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "tentative",
+          "ipa": "[ˈtɛntətɪv]",
+          "meaning_zh": "暫時的；試驗性的",
+          "pos": "adjective"
+        },
+        {
+          "word": "interim",
+          "ipa": "[ˈɪntərɪm]",
+          "meaning_zh": "暫時的；過渡期的",
+          "pos": "adjective"
+        },
+        {
+          "word": "provisional",
+          "ipa": "[prəˈvɪʒənəl]",
+          "meaning_zh": "暫時的，臨時的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -960,7 +1550,20 @@
           "meaning_zh": "可靠的，可信的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "trustworthy",
+          "ipa": "[ˈtrʌstˌwɝðɪ]",
+          "meaning_zh": "可靠的；值得信賴的",
+          "pos": "adjective"
+        },
+        {
+          "word": "dependable",
+          "ipa": "[dɪˈpɛndəbəl]",
+          "meaning_zh": "可靠的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -996,7 +1599,14 @@
           "meaning_zh": "相當多的；重要的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "consider",
+          "ipa": "[kənˈsɪdɚ]",
+          "meaning_zh": "考慮，細想",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1014,7 +1624,20 @@
           "meaning_zh": "前景看好的，大有可為的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "prospective",
+          "ipa": "[prəˈspɛktɪv]",
+          "meaning_zh": "有希望的；潛在的",
+          "pos": "adjective"
+        },
+        {
+          "word": "up-and-coming",
+          "ipa": "[ˌʌpəndˈkʌmɪŋ]",
+          "meaning_zh": "嶄露頭角的；有前途的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1032,7 +1655,26 @@
           "meaning_zh": "形 豪華的，奢侈的 / 名 奢華；奢侈品"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "luxurious",
+          "ipa": "[lʌgˈʒʊrɪəs]",
+          "meaning_zh": "豪華的，奢侈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "posh",
+          "ipa": "[pɑʃ]",
+          "meaning_zh": "奢侈的；一流的",
+          "pos": "adjective"
+        },
+        {
+          "word": "plush",
+          "ipa": "[plʌʃ]",
+          "meaning_zh": "豪華的，奢侈的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1050,7 +1692,20 @@
           "meaning_zh": "賺大錢的，有利可圖的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "profitable",
+          "ipa": "[ˈprɑfɪtəbəl]",
+          "meaning_zh": "有利可圖的，有收益的",
+          "pos": "adjective"
+        },
+        {
+          "word": "gainful",
+          "ipa": "[ˈgenfəl]",
+          "meaning_zh": "有利可圖的，有報酬的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1068,7 +1723,20 @@
           "meaning_zh": "富有的，有錢的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "wealthy",
+          "ipa": "[ˈwɛlθɪ]",
+          "meaning_zh": "富有的，有錢的",
+          "pos": "adjective"
+        },
+        {
+          "word": "prosperous",
+          "ipa": "[ˈprɑspərəs]",
+          "meaning_zh": "富裕的；繁榮的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1086,7 +1754,20 @@
           "meaning_zh": "首要的，主要的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "secondary",
+          "ipa": "[ˈsɛkənˌdɛrɪ]",
+          "meaning_zh": "次要的；中學的",
+          "pos": "adjective"
+        },
+        {
+          "word": "tertiary",
+          "ipa": "[ˈtɝʃɪˌɛrɪ]",
+          "meaning_zh": "第三級的；高等教育的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1104,7 +1785,26 @@
           "meaning_zh": "價格不貴的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "cheap",
+          "ipa": "[tʃip]",
+          "meaning_zh": "便宜的；廉價的",
+          "pos": "adjective"
+        },
+        {
+          "word": "budget",
+          "ipa": "[ˈbʌdʒɪt]",
+          "meaning_zh": "低廉的",
+          "pos": "adjective"
+        },
+        {
+          "word": "expensive",
+          "ipa": "[ɪkˈspɛnsɪv]",
+          "meaning_zh": "昂貴的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1122,7 +1822,14 @@
           "meaning_zh": "買得起的；付得起的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "economical",
+          "ipa": "[ˌikəˈnɑmɪkəl]",
+          "meaning_zh": "省錢的；節約的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1140,7 +1847,14 @@
           "meaning_zh": "難以置信的；極好的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "unbelievable",
+          "ipa": "[ˌʌnbɪˈlivəbəl]",
+          "meaning_zh": "難以置信的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1158,7 +1872,20 @@
           "meaning_zh": "彈性的，靈活的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "elastic",
+          "ipa": "[ɪˈlæstɪk]",
+          "meaning_zh": "有彈性的，可伸縮的",
+          "pos": "adjective"
+        },
+        {
+          "word": "flexibility",
+          "ipa": "[ˌflɛksəˈbɪlətɪ]",
+          "meaning_zh": "彈性，靈活性",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1176,7 +1903,14 @@
           "meaning_zh": "高級的；獨家的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "exclude",
+          "ipa": "[ɪkˈsklud]",
+          "meaning_zh": "排除在外，不包括",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1194,7 +1928,20 @@
           "meaning_zh": "相等的，等值的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "similar",
+          "ipa": "[ˈsɪməlɚ]",
+          "meaning_zh": "相似的",
+          "pos": "adjective"
+        },
+        {
+          "word": "identical",
+          "ipa": "[aɪˈdɛntɪkəl]",
+          "meaning_zh": "完全相同的；極相似的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "equivalent to A",
@@ -1217,7 +1964,26 @@
           "meaning_zh": "有效的，有法律效力的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "invalid",
+          "ipa": "[ɪnˈvælɪd]",
+          "meaning_zh": "無效的",
+          "pos": "adjective"
+        },
+        {
+          "word": "void",
+          "ipa": "[vɔɪd]",
+          "meaning_zh": "無效的",
+          "pos": "adjective"
+        },
+        {
+          "word": "validity",
+          "ipa": "[vəˈlɪdətɪ]",
+          "meaning_zh": "正當；合法性",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1235,7 +2001,20 @@
           "meaning_zh": "雄心壯志的，有野心的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "aspiring",
+          "ipa": "[əˈspaɪrɪŋ]",
+          "meaning_zh": "有志氣的，有抱負的",
+          "pos": "adjective"
+        },
+        {
+          "word": "ambition",
+          "ipa": "[æmˈbɪʃən]",
+          "meaning_zh": "雄心，野心",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "be ambitious to + V",
@@ -1258,7 +2037,14 @@
           "meaning_zh": "不願意的，不情願的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "hesitant",
+          "ipa": "[ˈhɛzətənt]",
+          "meaning_zh": "猶豫的，躊躇的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "be reluctant to + V",
@@ -1281,7 +2067,14 @@
           "meaning_zh": "無動於衷的；冷淡的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "lukewarm",
+          "ipa": "[ˈlukˌwɔrm]",
+          "meaning_zh": "冷淡的；微熱的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "be indifferent to A",
@@ -1304,7 +2097,14 @@
           "meaning_zh": "目前的，現在的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "present",
+          "ipa": "[ˈprɛznt]",
+          "meaning_zh": "目前的；在場的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "one's current job",
@@ -1354,7 +2154,20 @@
           "meaning_zh": "非常傑出的；可怕的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "marvelous",
+          "ipa": "[ˈmɑrvələs]",
+          "meaning_zh": "了不起的，非凡的",
+          "pos": "adjective"
+        },
+        {
+          "word": "fabulous",
+          "ipa": "[ˈfæbjələs]",
+          "meaning_zh": "極好的，驚人的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1372,7 +2185,20 @@
           "meaning_zh": "空缺的；心不在焉的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "occupied",
+          "ipa": "[ˈɑkjəˌpaɪd]",
+          "meaning_zh": "已占用的；沒有空間的",
+          "pos": "adjective"
+        },
+        {
+          "word": "vacancy",
+          "ipa": "[ˈvekənsɪ]",
+          "meaning_zh": "空缺；心不在焉",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1390,7 +2216,20 @@
           "meaning_zh": "尷尬的，窘迫的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "shy",
+          "ipa": "[ʃaɪ]",
+          "meaning_zh": "害羞的",
+          "pos": "adjective"
+        },
+        {
+          "word": "ashamed",
+          "ipa": "[əˈʃemd]",
+          "meaning_zh": "羞愧的，難為情的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1408,7 +2247,14 @@
           "meaning_zh": "讓人愉快的；滿意的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "pleased",
+          "ipa": "[plizd]",
+          "meaning_zh": "開心的；滿意的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1426,7 +2272,14 @@
           "meaning_zh": "緊張的，擔心的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "nerve",
+          "ipa": "[nɝv]",
+          "meaning_zh": "神經；勇氣",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "be nervous about A",
@@ -1449,7 +2302,14 @@
           "meaning_zh": "複雜的；麻煩的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "complex",
+          "ipa": "[ˈkɑmplɛks]",
+          "meaning_zh": "複雜的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1467,7 +2327,20 @@
           "meaning_zh": "機密的；敏感的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "sensible",
+          "ipa": "[ˈsɛnsəbəl]",
+          "meaning_zh": "明智的",
+          "pos": "adjective"
+        },
+        {
+          "word": "sense",
+          "ipa": "[sɛns]",
+          "meaning_zh": "感官，感覺",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1485,7 +2358,26 @@
           "meaning_zh": "有耐心的，忍耐的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "persevering",
+          "ipa": "[ˌpɝsəˈvɪrɪŋ]",
+          "meaning_zh": "堅持不懈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "impatient",
+          "ipa": "[ɪmˈpeʃənt]",
+          "meaning_zh": "不耐煩的，沒有耐心的",
+          "pos": "adjective"
+        },
+        {
+          "word": "patience",
+          "ipa": "[ˈpeʃəns]",
+          "meaning_zh": "忍耐，耐心",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1503,7 +2395,20 @@
           "meaning_zh": "固定的，永久的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "long-term",
+          "ipa": "[ˈlɔŋˌtɝm]",
+          "meaning_zh": "長期的",
+          "pos": "adjective"
+        },
+        {
+          "word": "perpetual",
+          "ipa": "[pɚˈpɛtʃuəl]",
+          "meaning_zh": "永久的，終身的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1521,7 +2426,14 @@
           "meaning_zh": "低等的；較差的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "superior",
+          "ipa": "[səˈpɪrɪɚ]",
+          "meaning_zh": "高人一等的；優越的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "inferior/superior to A",
@@ -1544,7 +2456,14 @@
           "meaning_zh": "形 一夜的，過夜的 / 副 一夜"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "overnighter",
+          "ipa": "[ˌovɚˈnaɪtɚ]",
+          "meaning_zh": "兩天一夜的旅行；過夜包",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1562,7 +2481,26 @@
           "meaning_zh": "文書的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "administrative",
+          "ipa": "[ədˈmɪnəˌstretɪv]",
+          "meaning_zh": "行政的；管理的",
+          "pos": "adjective"
+        },
+        {
+          "word": "secretarial",
+          "ipa": "[ˌsɛkrəˈtɛrɪəl]",
+          "meaning_zh": "秘書的",
+          "pos": "adjective"
+        },
+        {
+          "word": "clerk",
+          "ipa": "[klɝk]",
+          "meaning_zh": "店員，職員",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1580,7 +2518,26 @@
           "meaning_zh": "卡住的，堵塞的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "congested",
+          "ipa": "[kənˈdʒɛstɪd]",
+          "meaning_zh": "堵塞的；擁擠的",
+          "pos": "adjective"
+        },
+        {
+          "word": "stuck",
+          "ipa": "[stʌk]",
+          "meaning_zh": "卡住的；動彈不得的",
+          "pos": "adjective"
+        },
+        {
+          "word": "clogged",
+          "ipa": "[klɑgd]",
+          "meaning_zh": "堵塞的；阻塞的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1598,7 +2555,14 @@
           "meaning_zh": "顯著的；重要的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "significance",
+          "ipa": "[sɪgˈnɪfəkəns]",
+          "meaning_zh": "重要性；特殊含義",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "significant increase",
@@ -1625,7 +2589,14 @@
           "meaning_zh": "明確的；特定的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "specify",
+          "ipa": "[ˈspɛsəˌfaɪ]",
+          "meaning_zh": "具體說明，明確指出",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "a specific topic",
@@ -1648,7 +2619,20 @@
           "meaning_zh": "初級的，基本的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "basic",
+          "ipa": "[ˈbesɪk]",
+          "meaning_zh": "基礎的，根本的",
+          "pos": "adjective"
+        },
+        {
+          "word": "rudimentary",
+          "ipa": "[ˌrudəˈmɛntərɪ]",
+          "meaning_zh": "基本的，初步的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1774,7 +2758,14 @@
           "meaning_zh": "實際上"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "actual",
+          "ipa": "[ˈæktʃuəl]",
+          "meaning_zh": "實際的，真正的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {

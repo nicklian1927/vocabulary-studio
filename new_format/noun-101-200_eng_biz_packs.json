@@ -12,7 +12,14 @@
           "meaning_zh": "對帳單；陳述"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "state",
+          "ipa": "[stet]",
+          "meaning_zh": "陳述，說明；聲明",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "a bank statement",
@@ -39,7 +46,14 @@
           "meaning_zh": "幹勁；魄力"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "motivation",
+          "ipa": "[ˌmotəˈveʃən]",
+          "meaning_zh": "幹勁；動機",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "the drive to + V",
@@ -80,7 +94,20 @@
           "meaning_zh": "意見，回饋"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "response",
+          "ipa": "[rɪˈspɑns]",
+          "meaning_zh": "答覆，回答",
+          "pos": "noun"
+        },
+        {
+          "word": "comment",
+          "ipa": "[ˈkɑmɛnt]",
+          "meaning_zh": "評論，發表意見",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -98,7 +125,14 @@
           "meaning_zh": "規定，規則"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "regulate",
+          "ipa": "[ˈrɛgjəˌlet]",
+          "meaning_zh": "規範；管理",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "rules and regulations",
@@ -121,7 +155,20 @@
           "meaning_zh": "缺點，短處"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "imperfection",
+          "ipa": "[ˌɪmpɚˈfɛkʃən]",
+          "meaning_zh": "缺點；瑕疵",
+          "pos": "noun"
+        },
+        {
+          "word": "deficiency",
+          "ipa": "[dɪˈfɪʃənsɪ]",
+          "meaning_zh": "缺點；不足",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -139,7 +186,14 @@
           "meaning_zh": "赤字；不足額"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "shortage",
+          "ipa": "[ˈʃɔrtɪdʒ]",
+          "meaning_zh": "缺少，匱乏",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -157,7 +211,20 @@
           "meaning_zh": "不便；打擾"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "trouble",
+          "ipa": "[ˈtrʌbəl]",
+          "meaning_zh": "打擾；麻煩",
+          "pos": "noun"
+        },
+        {
+          "word": "bother",
+          "ipa": "[ˈbɑðɚ]",
+          "meaning_zh": "麻煩；費心",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -202,7 +269,20 @@
           "meaning_zh": "比較，對照"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "comparable",
+          "ipa": "[ˈkɑmpərəbəl]",
+          "meaning_zh": "可比較的；比得上的",
+          "pos": "adjective"
+        },
+        {
+          "word": "comparative",
+          "ipa": "[kəmˈpærətɪv]",
+          "meaning_zh": "比較的；相對的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -220,7 +300,20 @@
           "meaning_zh": "障礙，妨礙"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "barrier",
+          "ipa": "[ˈbærɪɚ]",
+          "meaning_zh": "障礙物，妨礙",
+          "pos": "noun"
+        },
+        {
+          "word": "impediment",
+          "ipa": "[ɪmˈpɛdəmənt]",
+          "meaning_zh": "障礙物，妨礙",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "an obstacle to A",
@@ -243,7 +336,14 @@
           "meaning_zh": "範圍，領域"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "extent",
+          "ipa": "[ɪkˈstɛnt]",
+          "meaning_zh": "範圍；限度",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "expand/broaden the scope of A",
@@ -266,7 +366,20 @@
           "meaning_zh": "一部分；一份"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "patch",
+          "ipa": "[pætʃ]",
+          "meaning_zh": "斑塊，補片",
+          "pos": "noun"
+        },
+        {
+          "word": "segment",
+          "ipa": "[ˈsɛgmənt]",
+          "meaning_zh": "部分；部門",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -284,7 +397,20 @@
           "meaning_zh": "方面；觀點"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "facet",
+          "ipa": "[ˈfæsɪt]",
+          "meaning_zh": "方面，部分",
+          "pos": "noun"
+        },
+        {
+          "word": "angle",
+          "ipa": "[ˈæŋgəl]",
+          "meaning_zh": "角度；觀點",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -302,7 +428,14 @@
           "meaning_zh": "見解，看法"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "perceive",
+          "ipa": "[pɚˈsiv]",
+          "meaning_zh": "認為，看待",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -320,7 +453,14 @@
           "meaning_zh": "收穫，收成"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "crop",
+          "ipa": "[krɑp]",
+          "meaning_zh": "莊稼，作物",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "a harvest season",
@@ -347,7 +487,14 @@
           "meaning_zh": "率先；主動"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "initiate",
+          "ipa": "[ɪˈnɪʃɪˌet]",
+          "meaning_zh": "開始；創始",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "take the initiative in + V-ing / to + V",
@@ -370,7 +517,26 @@
           "meaning_zh": "遠見，洞察力"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "visible",
+          "ipa": "[ˈvɪzəbəl]",
+          "meaning_zh": "可看見的；引人注目的",
+          "pos": "adjective"
+        },
+        {
+          "word": "visionary",
+          "ipa": "[ˈvɪʒəˌnɛrɪ]",
+          "meaning_zh": "有遠見的",
+          "pos": "adjective"
+        },
+        {
+          "word": "foresight",
+          "ipa": "[ˈforˌsaɪt]",
+          "meaning_zh": "遠見；先見之明",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -388,7 +554,14 @@
           "meaning_zh": "偏愛，偏袒"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "prefer",
+          "ipa": "[prɪˈfɝ]",
+          "meaning_zh": "較喜歡；寧願",
+          "pos": "verb"
+        }
+      ],
       "collocations": [
         {
           "phrase": "have a preference for A",
@@ -429,7 +602,20 @@
           "meaning_zh": "證明；證書"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "license",
+          "ipa": "[ˈlaɪsns]",
+          "meaning_zh": "執照；許可證",
+          "pos": "noun"
+        },
+        {
+          "word": "certify",
+          "ipa": "[ˈsɝtəˌfaɪ]",
+          "meaning_zh": "證明，證實",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -447,7 +633,14 @@
           "meaning_zh": "提醒；提示"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "remind",
+          "ipa": "[rɪˈmaɪnd]",
+          "meaning_zh": "提醒",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -465,7 +658,20 @@
           "meaning_zh": "贊助；惠顧"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "custom",
+          "ipa": "[ˈkʌstəm]",
+          "meaning_zh": "惠顧；光顧",
+          "pos": "noun"
+        },
+        {
+          "word": "trade",
+          "ipa": "[tred]",
+          "meaning_zh": "顧客；主顧",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -501,7 +707,14 @@
           "meaning_zh": "餐旅業；款待"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "hospitable",
+          "ipa": "[hɑˈspɪtəbəl]",
+          "meaning_zh": "好客的；招待周到的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "hospitality industry",
@@ -528,7 +741,14 @@
           "meaning_zh": "同情，憐惜"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "compassion",
+          "ipa": "[kəmˈpæʃən]",
+          "meaning_zh": "同情，憐惜",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "It's a pity that...",
@@ -551,7 +771,32 @@
           "meaning_zh": "熱忱；熱心"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "enthusiastic",
+          "ipa": "[ɪnˌθjuziˈæstɪk]",
+          "meaning_zh": "熱心的；熱情的",
+          "pos": "adjective"
+        },
+        {
+          "word": "eagerness",
+          "ipa": "[ˈigɚnɪs]",
+          "meaning_zh": "熱心；熱切",
+          "pos": "noun"
+        },
+        {
+          "word": "zeal",
+          "ipa": "[zil]",
+          "meaning_zh": "熱心；熱誠",
+          "pos": "noun"
+        },
+        {
+          "word": "passion",
+          "ipa": "[ˈpæʃən]",
+          "meaning_zh": "熱情",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -592,7 +837,20 @@
           "meaning_zh": "名 努力，盡力 / 動 努力，盡力"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "effort",
+          "ipa": "[ˈɛfɚt]",
+          "meaning_zh": "努力，盡力",
+          "pos": "noun"
+        },
+        {
+          "word": "exertion",
+          "ipa": "[ɪgˈzɝʃən]",
+          "meaning_zh": "努力",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -610,7 +868,14 @@
           "meaning_zh": "演變；發展"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "evolve",
+          "ipa": "[ɪˈvɑlv]",
+          "meaning_zh": "演變；發展",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -628,7 +893,20 @@
           "meaning_zh": "過渡；轉變"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "transitional",
+          "ipa": "[trænˈzɪʃənəl]",
+          "meaning_zh": "過渡的；轉變的",
+          "pos": "adjective"
+        },
+        {
+          "word": "transit",
+          "ipa": "[ˈtrænsɪt]",
+          "meaning_zh": "過渡；轉變；運輸",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -646,7 +924,20 @@
           "meaning_zh": "依照；服從"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "observance",
+          "ipa": "[əbˈzɝvəns]",
+          "meaning_zh": "遵守；奉行",
+          "pos": "noun"
+        },
+        {
+          "word": "conformity",
+          "ipa": "[kənˈfɔrmətɪ]",
+          "meaning_zh": "遵守；順從",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -664,7 +955,20 @@
           "meaning_zh": "群；串；束；組"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "bunch",
+          "ipa": "[bʌntʃ]",
+          "meaning_zh": "群；串；束",
+          "pos": "noun"
+        },
+        {
+          "word": "crowd",
+          "ipa": "[kraʊd]",
+          "meaning_zh": "人群；一堆",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -682,7 +986,14 @@
           "meaning_zh": "配額；定額"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "allocation",
+          "ipa": "[ˌæləˈkeʃən]",
+          "meaning_zh": "分配，分派",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -700,7 +1011,14 @@
           "meaning_zh": "大量；一系列"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "selection",
+          "ipa": "[səˈlɛkʃən]",
+          "meaning_zh": "選擇，挑選",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "an array of A",
@@ -723,7 +1041,14 @@
           "meaning_zh": "階段；時期"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "stage",
+          "ipa": "[stedʒ]",
+          "meaning_zh": "階段；時期",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -741,7 +1066,14 @@
           "meaning_zh": "光譜；範圍"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "range",
+          "ipa": "[rendʒ]",
+          "meaning_zh": "範圍；距離",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "a broad/wide spectrum of A",
@@ -764,7 +1096,14 @@
           "meaning_zh": "小部分；片段"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "fragment",
+          "ipa": "[ˈfrægmənt]",
+          "meaning_zh": "碎片",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "a fraction of A",
@@ -787,7 +1126,20 @@
           "meaning_zh": "名 大多數；大量 / 形 大量的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "volume",
+          "ipa": "[ˈvɑljəm]",
+          "meaning_zh": "體積；大量",
+          "pos": "noun"
+        },
+        {
+          "word": "mass",
+          "ipa": "[mæs]",
+          "meaning_zh": "大部分；大量",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "in bulk",
@@ -814,7 +1166,20 @@
           "meaning_zh": "股份；利害關係；賭注；風險"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "interest",
+          "ipa": "[ˈɪntərɪst]",
+          "meaning_zh": "股份；利息；利益",
+          "pos": "noun"
+        },
+        {
+          "word": "share",
+          "ipa": "[ʃɛr]",
+          "meaning_zh": "股份；股票",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "at stake",
@@ -837,7 +1202,14 @@
           "meaning_zh": "集合地點；會場"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "location",
+          "ipa": "[loˈkeʃən]",
+          "meaning_zh": "地點；位置",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -855,7 +1227,14 @@
           "meaning_zh": "（經營）場地；前提"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "compound",
+          "ipa": "[ˈkɑmpaʊnd]",
+          "meaning_zh": "（圍起來的）場地；樓群",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -873,7 +1252,20 @@
           "meaning_zh": "容器；儲藏器具"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "bin",
+          "ipa": "[bɪn]",
+          "meaning_zh": "容器；儲藏箱",
+          "pos": "noun"
+        },
+        {
+          "word": "container",
+          "ipa": "[kənˈtenɚ]",
+          "meaning_zh": "容器；貨櫃",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -909,7 +1301,14 @@
           "meaning_zh": "架構，框架"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "frame",
+          "ipa": "[frem]",
+          "meaning_zh": "框架；骨架",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "steel framework",
@@ -932,7 +1331,20 @@
           "meaning_zh": "前輩，前任"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "precursor",
+          "ipa": "[priˈkɝsɚ]",
+          "meaning_zh": "前輩；先驅",
+          "pos": "noun"
+        },
+        {
+          "word": "successor",
+          "ipa": "[səkˈsɛsɚ]",
+          "meaning_zh": "繼任者，繼承人",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -950,7 +1362,14 @@
           "meaning_zh": "遺產；遺贈"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "heritage",
+          "ipa": "[ˈhɛrɪtɪdʒ]",
+          "meaning_zh": "（文化）遺產",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -968,7 +1387,14 @@
           "meaning_zh": "名 前提；先決條件 / 形 不可或缺的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "precondition",
+          "ipa": "[ˌprikənˈdɪʃən]",
+          "meaning_zh": "前提，先決條件",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "a prerequisite for A",
@@ -991,7 +1417,14 @@
           "meaning_zh": "禮物；貢獻"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "commendation",
+          "ipa": "[ˌkɑmɛnˈdeʃən]",
+          "meaning_zh": "讚揚，表彰",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "pay tribute to A",
@@ -1014,7 +1447,14 @@
           "meaning_zh": "根據，基礎；基金會"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "found",
+          "ipa": "[faʊnd]",
+          "meaning_zh": "建立，創辦",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1032,7 +1472,20 @@
           "meaning_zh": "直覺；直觀"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "intuitive",
+          "ipa": "[ɪnˈtjuɪtɪv]",
+          "meaning_zh": "憑直覺的",
+          "pos": "adjective"
+        },
+        {
+          "word": "insight",
+          "ipa": "[ˈɪnˌsaɪt]",
+          "meaning_zh": "洞察力；眼光",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1050,7 +1503,14 @@
           "meaning_zh": "詳細檢查；監視；監督"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "scrutinize",
+          "ipa": "[ˈskrutnˌaɪz]",
+          "meaning_zh": "詳細檢查；細看",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1068,7 +1528,14 @@
           "meaning_zh": "才能，天賦"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "talent",
+          "ipa": "[ˈtælənt]",
+          "meaning_zh": "才能；天賦",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1086,7 +1553,20 @@
           "meaning_zh": "特權；優待"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "privileged",
+          "ipa": "[ˈprɪvəlɪdʒd]",
+          "meaning_zh": "享有特權的；幸運的",
+          "pos": "adjective"
+        },
+        {
+          "word": "advantage",
+          "ipa": "[ədˈvæntɪdʒ]",
+          "meaning_zh": "優勢；好處",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1104,7 +1584,14 @@
           "meaning_zh": "尊嚴；莊嚴"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "dignified",
+          "ipa": "[ˈdɪgnəˌfaɪd]",
+          "meaning_zh": "有尊嚴的；莊嚴的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [
         {
           "phrase": "retain/lose one's dignity",
@@ -1127,7 +1614,14 @@
           "meaning_zh": "現象；奇蹟"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "sensation",
+          "ipa": "[sɛnˈseʃən]",
+          "meaning_zh": "轟動",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1145,7 +1639,20 @@
           "meaning_zh": "意外事故；偶發事件"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "contingent",
+          "ipa": "[kənˈtɪndʒənt]",
+          "meaning_zh": "偶然的，可能的",
+          "pos": "adjective"
+        },
+        {
+          "word": "emergency",
+          "ipa": "[ɪˈmɝdʒənsɪ]",
+          "meaning_zh": "緊急情況；突發事件",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1163,7 +1670,14 @@
           "meaning_zh": "不一致，差異"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "inconsistency",
+          "ipa": "[ˌɪnkənˈsɪstənsɪ]",
+          "meaning_zh": "不一致，前後矛盾",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1181,7 +1695,14 @@
           "meaning_zh": "缺點，瑕疵"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "defect",
+          "ipa": "[ˈdifɛkt]",
+          "meaning_zh": "缺點，缺陷",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1226,7 +1747,14 @@
           "meaning_zh": "偏見；偏袒"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "prejudice",
+          "ipa": "[ˈprɛdʒədɪs]",
+          "meaning_zh": "偏見；歧視",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "have a bias against A",
@@ -1249,7 +1777,20 @@
           "meaning_zh": "疲勞，勞累"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "tiredness",
+          "ipa": "[ˈtaɪərdnɪs]",
+          "meaning_zh": "疲勞，倦意",
+          "pos": "noun"
+        },
+        {
+          "word": "exhaustion",
+          "ipa": "[ɪgˈzɔstʃən]",
+          "meaning_zh": "精疲力竭，疲憊",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1267,7 +1808,20 @@
           "meaning_zh": "困境"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "difficulty",
+          "ipa": "[ˈdɪfəkʌltɪ]",
+          "meaning_zh": "困難，難處",
+          "pos": "noun"
+        },
+        {
+          "word": "predicament",
+          "ipa": "[prɪˈdɪkəmənt]",
+          "meaning_zh": "困境，窘境",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1285,7 +1839,14 @@
           "meaning_zh": "補救辦法；治療"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "remedial",
+          "ipa": "[rɪˈmɪdɪəl]",
+          "meaning_zh": "補救的；治療的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1303,7 +1864,20 @@
           "meaning_zh": "鄰近，接近"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "vicinity",
+          "ipa": "[vəˈsɪnətɪ]",
+          "meaning_zh": "鄰近地區，附近",
+          "pos": "noun"
+        },
+        {
+          "word": "accessibility",
+          "ipa": "[ækˌsɛsəˈbɪlətɪ]",
+          "meaning_zh": "易到達，易接近",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1321,7 +1895,14 @@
           "meaning_zh": "聯絡，聯繫"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "connection",
+          "ipa": "[kəˈnɛkʃən]",
+          "meaning_zh": "聯絡；連接；關聯",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1339,7 +1920,14 @@
           "meaning_zh": "規範；協議"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "formality",
+          "ipa": "[fɔrˈmælətɪ]",
+          "meaning_zh": "正式手續",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1357,7 +1945,20 @@
           "meaning_zh": "衝突，矛盾"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "clash",
+          "ipa": "[klæʃ]",
+          "meaning_zh": "衝突；牴觸",
+          "pos": "noun"
+        },
+        {
+          "word": "friction",
+          "ipa": "[ˈfrɪkʃən]",
+          "meaning_zh": "摩擦；爭執",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1375,7 +1976,20 @@
           "meaning_zh": "氛圍，氣氛"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "atmosphere",
+          "ipa": "[ˈætməsˌfɪr]",
+          "meaning_zh": "氣氛；大氣",
+          "pos": "noun"
+        },
+        {
+          "word": "setting",
+          "ipa": "[ˈsɛtɪŋ]",
+          "meaning_zh": "環境；設定",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1393,7 +2007,26 @@
           "meaning_zh": "名 誘惑；吸引 / 動 誘惑"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "charm",
+          "ipa": "[tʃɑrm]",
+          "meaning_zh": "魅力；咒語",
+          "pos": "noun"
+        },
+        {
+          "word": "temptation",
+          "ipa": "[tɛmpˈteʃən]",
+          "meaning_zh": "引誘，誘惑",
+          "pos": "noun"
+        },
+        {
+          "word": "lure",
+          "ipa": "[lʊr]",
+          "meaning_zh": "誘惑，魅力",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1411,7 +2044,14 @@
           "meaning_zh": "喧囂；忙亂"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "liveliness",
+          "ipa": "[ˈlaɪvlɪnɪs]",
+          "meaning_zh": "活潑，活力",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "hustle and bustle",
@@ -1434,7 +2074,14 @@
           "meaning_zh": "公開，揭發"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "disclose",
+          "ipa": "[dɪsˈkloz]",
+          "meaning_zh": "公開，揭發",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1452,7 +2099,14 @@
           "meaning_zh": "氣勢；推動力"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "impetus",
+          "ipa": "[ˈɪmpətəs]",
+          "meaning_zh": "推動力；衝力",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "gain / pick up momentum",
@@ -1497,7 +2151,20 @@
           "meaning_zh": "全神貫注；專心的事物"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "preoccupied",
+          "ipa": "[priˈɑkjəˌpaɪd]",
+          "meaning_zh": "全神貫注的，入神的",
+          "pos": "adjective"
+        },
+        {
+          "word": "absorption",
+          "ipa": "[əbˈsɔrpʃən]",
+          "meaning_zh": "全神貫注",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1515,7 +2182,26 @@
           "meaning_zh": "名 剩餘；盈餘 / 形 過剩的"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "excess",
+          "ipa": "[ɪkˈsɛs]",
+          "meaning_zh": "過剩，過度",
+          "pos": "noun"
+        },
+        {
+          "word": "glut",
+          "ipa": "[glʌt]",
+          "meaning_zh": "過度供給",
+          "pos": "noun"
+        },
+        {
+          "word": "oversupply",
+          "ipa": "[ˌovɚsəˈplaɪ]",
+          "meaning_zh": "過度供給",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1533,7 +2219,20 @@
           "meaning_zh": "全套服裝；全套裝備"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "attire",
+          "ipa": "[əˈtaɪɚ]",
+          "meaning_zh": "服裝，衣著",
+          "pos": "noun"
+        },
+        {
+          "word": "kit",
+          "ipa": "[kɪt]",
+          "meaning_zh": "成套工具",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1551,7 +2250,14 @@
           "meaning_zh": "出席，到場人數"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "attendance",
+          "ipa": "[əˈtɛndəns]",
+          "meaning_zh": "出席，到場人數",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1619,7 +2325,14 @@
           "meaning_zh": "食材；要素"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "constituent",
+          "ipa": "[kənˈstɪtʃuənt]",
+          "meaning_zh": "成分；要素",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1637,7 +2350,14 @@
           "meaning_zh": "渴望；食慾，胃口"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "craving",
+          "ipa": "[ˈkrevɪŋ]",
+          "meaning_zh": "渴望，渴求",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1709,7 +2429,14 @@
           "meaning_zh": "韌性；彈性"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "resilient",
+          "ipa": "[rɪˈzɪlɪənt]",
+          "meaning_zh": "迅速恢復精力的；有彈性的",
+          "pos": "adjective"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1727,7 +2454,20 @@
           "meaning_zh": "可能性，機會"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "likelihood",
+          "ipa": "[ˈlaɪklɪˌhʊd]",
+          "meaning_zh": "可能，可能性",
+          "pos": "noun"
+        },
+        {
+          "word": "probability",
+          "ipa": "[ˌprɑbəˈbɪlətɪ]",
+          "meaning_zh": "可能性，機率",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "The odds are that...",
@@ -1750,7 +2490,20 @@
           "meaning_zh": "擁護者，倡議者"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "advocate",
+          "ipa": "[ˈædvəkət]",
+          "meaning_zh": "擁護者，倡議者",
+          "pos": "noun"
+        },
+        {
+          "word": "champion",
+          "ipa": "[ˈtʃæmpɪən]",
+          "meaning_zh": "擁護者；冠軍",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1768,7 +2521,20 @@
           "meaning_zh": "業主；經營者"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "owner",
+          "ipa": "[ˈonɚ]",
+          "meaning_zh": "物主，主人",
+          "pos": "noun"
+        },
+        {
+          "word": "possessor",
+          "ipa": "[pəˈzɛsɚ]",
+          "meaning_zh": "擁有人",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1786,7 +2552,26 @@
           "meaning_zh": "中場休息；中斷"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "intermittent",
+          "ipa": "[ˌɪntɚˈmɪtnt]",
+          "meaning_zh": "間歇的；斷斷續續的",
+          "pos": "adjective"
+        },
+        {
+          "word": "interval",
+          "ipa": "[ˈɪntɚvəl]",
+          "meaning_zh": "中場休息，間隔",
+          "pos": "noun"
+        },
+        {
+          "word": "interlude",
+          "ipa": "[ˈɪntɚˌlud]",
+          "meaning_zh": "間歇；插曲",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1804,7 +2589,14 @@
           "meaning_zh": "水準，基準"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "standard",
+          "ipa": "[ˈstændərd]",
+          "meaning_zh": "標準，水準",
+          "pos": "noun"
+        }
+      ],
       "collocations": [
         {
           "phrase": "above/below the norm",
@@ -1845,7 +2637,20 @@
           "meaning_zh": "起初，開始"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "commencement",
+          "ipa": "[kəˈmɛnsmənt]",
+          "meaning_zh": "開始",
+          "pos": "noun"
+        },
+        {
+          "word": "onset",
+          "ipa": "[ˈɑnˌsɛt]",
+          "meaning_zh": "開始；進攻",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1863,7 +2668,14 @@
           "meaning_zh": "中斷；擾亂"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "discontinuance",
+          "ipa": "[ˌdɪskənˈtɪnjuəns]",
+          "meaning_zh": "中止，廢止",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1904,7 +2716,20 @@
           "meaning_zh": "重新編制；重新結盟"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "restructuring",
+          "ipa": "[riˈstrʌktʃərɪŋ]",
+          "meaning_zh": "重組；調整",
+          "pos": "noun"
+        },
+        {
+          "word": "realign",
+          "ipa": "[ˌriəˈlaɪn]",
+          "meaning_zh": "重新編制；重新結盟",
+          "pos": "verb"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1922,7 +2747,20 @@
           "meaning_zh": "僵局；膠著"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "deadlock",
+          "ipa": "[ˈdɛdˌlɑk]",
+          "meaning_zh": "僵局；停擺",
+          "pos": "noun"
+        },
+        {
+          "word": "impasse",
+          "ipa": "[ˈɪmpæs]",
+          "meaning_zh": "僵局；死路",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1940,7 +2778,20 @@
           "meaning_zh": "（有可能的）影響；暗示"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "ramification",
+          "ipa": "[ˌræməfəˈkeʃən]",
+          "meaning_zh": "衍生後果，可能的結果",
+          "pos": "noun"
+        },
+        {
+          "word": "repercussion",
+          "ipa": "[ˌripɚˈkʌʃən]",
+          "meaning_zh": "惡果，負面影響",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
@@ -1958,7 +2809,14 @@
           "meaning_zh": "盛大表演，盛會"
         }
       ],
-      "related_words": [],
+      "related_words": [
+        {
+          "word": "spectacle",
+          "ipa": "[ˈspɛktəkəl]",
+          "meaning_zh": "盛大表演，壯觀場面",
+          "pos": "noun"
+        }
+      ],
       "collocations": [],
       "short_sentences": [
         {
