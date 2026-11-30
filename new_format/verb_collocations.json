@@ -1,0 +1,768 @@
+{
+  "title": "高頻動詞搭配與片語（take / put / make / do / get）",
+  "active_pack_id": "verb_collocations_top5",
+  "description": "整理 take、put、make、do、get 的動詞搭配詞與動詞片語（含釋義與雙語例句）",
+  "words": {
+    "take": {
+      "word": "take",
+      "ipa": "[tek]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "拿；取；接受；承擔；需要（時間、努力等）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "took",
+          "ipa": "[tʊk]",
+          "meaning_zh": "take 的過去式",
+          "pos": "verb"
+        },
+        {
+          "word": "taken",
+          "ipa": "[ˈtekən]",
+          "meaning_zh": "take 的過去分詞",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "take a break",
+          "meaning_zh": "休息"
+        },
+        {
+          "phrase": "take a look",
+          "meaning_zh": "看一看"
+        },
+        {
+          "phrase": "take a photo",
+          "meaning_zh": "拍照"
+        },
+        {
+          "phrase": "take a seat",
+          "meaning_zh": "坐下"
+        },
+        {
+          "phrase": "take a chance",
+          "meaning_zh": "冒險"
+        },
+        {
+          "phrase": "take care",
+          "meaning_zh": "小心；保重"
+        },
+        {
+          "phrase": "take medicine",
+          "meaning_zh": "吃藥；服藥"
+        },
+        {
+          "phrase": "take action",
+          "meaning_zh": "採取行動"
+        },
+        {
+          "phrase": "take advantage of",
+          "meaning_zh": "利用"
+        },
+        {
+          "phrase": "take responsibility",
+          "meaning_zh": "承擔責任"
+        },
+        {
+          "phrase": "take part in",
+          "meaning_zh": "參加"
+        },
+        {
+          "phrase": "take + 時間 + off",
+          "meaning_zh": "請假；休假；休息一段時間（離開工作/學業）"
+        },
+        {
+          "phrase": "take leave",
+          "meaning_zh": "請假（較正式）；請公假/病假/特休等；告辭；離席"
+        },
+        {
+          "phrase": "take after",
+          "meaning_zh": "長得像；個性像（父母或長輩）"
+        },
+        {
+          "phrase": "take away",
+          "meaning_zh": "拿走；移除；（英式）外帶食物"
+        },
+        {
+          "phrase": "take back",
+          "meaning_zh": "收回（說過的話）；退回；收回（商品）"
+        },
+        {
+          "phrase": "take to",
+          "meaning_zh": "開始喜歡；對⋯產生好感；開始從事；養成（習慣）"
+        },
+        {
+          "phrase": "take in",
+          "meaning_zh": "理解；吸收（資訊）；欺騙"
+        },
+        {
+          "phrase": "take out",
+          "meaning_zh": "取出；拿出；（美式）外帶食物"
+        },
+        {
+          "phrase": "take on",
+          "meaning_zh": "承擔（責任、工作）；僱用"
+        },
+        {
+          "phrase": "take off",
+          "meaning_zh": "起飛；（事業）成功；脫掉（衣物）"
+        },
+        {
+          "phrase": "take up",
+          "meaning_zh": "開始從事（活動、嗜好）；佔據（空間、時間）"
+        },
+        {
+          "phrase": "take down",
+          "meaning_zh": "記下；抄錄；拆除；取下；擊倒（對手）"
+        },
+        {
+          "phrase": "take over",
+          "meaning_zh": "接管；收購"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I need to take a break after working for 3 hours.",
+          "zh": "連續工作三個小時後，我需要休息一下。"
+        },
+        {
+          "en": "Let's take a look at the report.",
+          "zh": "我們來看一下報告。"
+        },
+        {
+          "en": "Can you take a photo of us?",
+          "zh": "你可以幫我們拍照嗎？"
+        },
+        {
+          "en": "Please take a seat while you wait.",
+          "zh": "等候時請坐下。"
+        },
+        {
+          "en": "Sometimes you need to take a chance to succeed.",
+          "zh": "有時候，你需要冒險才能成功。"
+        },
+        {
+          "en": "Take care on your way home.",
+          "zh": "回家路上小心。"
+        },
+        {
+          "en": "Don't forget to take your medicine after dinner.",
+          "zh": "晚餐後別忘了吃藥。"
+        },
+        {
+          "en": "We need to take action immediately.",
+          "zh": "我們需要立即採取行動。"
+        },
+        {
+          "en": "She took advantage of the opportunity.",
+          "zh": "她利用了這個機會。"
+        },
+        {
+          "en": "He took responsibility for the mistake.",
+          "zh": "他對這個錯誤承擔責任。"
+        },
+        {
+          "en": "I will take part in the workshop.",
+          "zh": "我會參加這個工作坊。"
+        },
+        {
+          "en": "I'm taking a day off tomorrow.",
+          "zh": "我明天請一天假。"
+        },
+        {
+          "en": "She will take maternity leave next month.",
+          "zh": "她下個月要休產假。"
+        },
+        {
+          "en": "He takes after his father in both looks and temperament.",
+          "zh": "他在外貌和性格上都像他父親。"
+        },
+        {
+          "en": "Please take away these plates.",
+          "zh": "請把這些盤子拿走。"
+        },
+        {
+          "en": "I take back what I said.",
+          "zh": "我收回我剛剛說的話。"
+        },
+        {
+          "en": "The puppy quickly took to its new owner.",
+          "zh": "小狗很快就喜歡上了新主人。"
+        },
+        {
+          "en": "It was a lot of new information to take in at once.",
+          "zh": "一次要吸收這麼多新資訊有點困難。"
+        },
+        {
+          "en": "He took out his wallet.",
+          "zh": "他拿出了錢包。"
+        },
+        {
+          "en": "He is going to take on the role of project manager.",
+          "zh": "他將要承擔專案經理的角色。"
+        },
+        {
+          "en": "The plane took off on time.",
+          "zh": "飛機準時起飛。"
+        },
+        {
+          "en": "She has taken up painting as a hobby.",
+          "zh": "她開始以繪畫為嗜好。"
+        },
+        {
+          "en": "Please take down the minutes of the meeting.",
+          "zh": "請把會議紀錄寫下來。"
+        },
+        {
+          "en": "The larger company took over its main competitor.",
+          "zh": "這家較大的公司收購了其主要競爭對手。"
+        }
+      ]
+    },
+    "put": {
+      "word": "put",
+      "ipa": "[pʊt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "放；置；表達；說出；投資；投入"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "put together",
+          "meaning_zh": "組裝；組合；整理；組織"
+        },
+        {
+          "phrase": "put in danger",
+          "meaning_zh": "使陷入危險"
+        },
+        {
+          "phrase": "put it like that",
+          "meaning_zh": "這樣說；如此表達"
+        },
+        {
+          "phrase": "put away",
+          "meaning_zh": "收起來；放好；儲蓄；存錢；吃光；喝光"
+        },
+        {
+          "phrase": "put aside",
+          "meaning_zh": "擱置；暫存；儲蓄；存錢"
+        },
+        {
+          "phrase": "put out",
+          "meaning_zh": "熄滅；撲滅；出版；發行；使不便；打擾"
+        },
+        {
+          "phrase": "put in",
+          "meaning_zh": "投入；插入；申請；提出；花費時間"
+        },
+        {
+          "phrase": "put forward",
+          "meaning_zh": "提出；建議；提前；提早"
+        },
+        {
+          "phrase": "put through",
+          "meaning_zh": "接通電話；使經歷；使通過"
+        },
+        {
+          "phrase": "put on",
+          "meaning_zh": "穿上；戴上；上演；舉辦；假裝；偽裝"
+        },
+        {
+          "phrase": "put off",
+          "meaning_zh": "推遲；延後；使厭煩；使失去興趣"
+        },
+        {
+          "phrase": "put up",
+          "meaning_zh": "張貼；掛起；建造；搭建；提供住宿"
+        },
+        {
+          "phrase": "put down",
+          "meaning_zh": "放下；記下；批評；貶低；鎮壓；平息"
+        },
+        {
+          "phrase": "put up with",
+          "meaning_zh": "忍受；容忍"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It took us three hours to put together the furniture.",
+          "zh": "我們花了三個小時組裝家具。"
+        },
+        {
+          "en": "Ignoring the warning signs could put us in danger.",
+          "zh": "忽視警告標誌可能會讓我們陷入危險。"
+        },
+        {
+          "en": "If you put it like that, I can see your point.",
+          "zh": "如果你這樣說，我能明白你的觀點。"
+        },
+        {
+          "en": "Please put away your toys after playing.",
+          "zh": "玩完後請把玩具收好。"
+        },
+        {
+          "en": "Let's put aside our differences and work together.",
+          "zh": "讓我們擱置分歧，一起合作。"
+        },
+        {
+          "en": "Please put out the fire before leaving.",
+          "zh": "離開前請把火熄滅。"
+        },
+        {
+          "en": "Please put in your password to continue.",
+          "zh": "請輸入密碼以繼續。"
+        },
+        {
+          "en": "He put forward a new idea at the meeting.",
+          "zh": "他在會議上提出了一個新想法。"
+        },
+        {
+          "en": "Please put me through to the manager.",
+          "zh": "請幫我接通經理。"
+        },
+        {
+          "en": "Put on your coat before going out.",
+          "zh": "出門前穿上外套。"
+        },
+        {
+          "en": "Don't put off until tomorrow what you can do today.",
+          "zh": "今日事今日畢。"
+        },
+        {
+          "en": "They put up posters for the event.",
+          "zh": "他們為活動張貼海報。"
+        },
+        {
+          "en": "Please put down your name and address.",
+          "zh": "請寫下你的姓名和地址。"
+        },
+        {
+          "en": "I can't put up with this noise anymore.",
+          "zh": "我再也無法忍受這個噪音了。"
+        }
+      ]
+    },
+    "make": {
+      "word": "make",
+      "ipa": "[mek]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "製作；製造；使成為；促使"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "made",
+          "ipa": "[med]",
+          "meaning_zh": "make 的過去式與過去分詞",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "make a decision",
+          "meaning_zh": "做決定"
+        },
+        {
+          "phrase": "make a mistake",
+          "meaning_zh": "犯錯"
+        },
+        {
+          "phrase": "make money",
+          "meaning_zh": "賺錢"
+        },
+        {
+          "phrase": "make progress",
+          "meaning_zh": "取得進展；進步"
+        },
+        {
+          "phrase": "make sure",
+          "meaning_zh": "確保；確定"
+        },
+        {
+          "phrase": "make up",
+          "meaning_zh": "編造；化妝；和好；組成"
+        },
+        {
+          "phrase": "make out",
+          "meaning_zh": "辨認出；理解；填寫"
+        },
+        {
+          "phrase": "make up for",
+          "meaning_zh": "彌補；補償"
+        },
+        {
+          "phrase": "make sense",
+          "meaning_zh": "有道理；講得通"
+        },
+        {
+          "phrase": "make it",
+          "meaning_zh": "成功做到；準時到達"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We need to make a decision by tomorrow.",
+          "zh": "我們需要在明天前做出決定。"
+        },
+        {
+          "en": "Everyone makes a mistake sometimes.",
+          "zh": "每個人有時候都會犯錯。"
+        },
+        {
+          "en": "He works hard to make money for his family.",
+          "zh": "他努力工作為家庭賺錢。"
+        },
+        {
+          "en": "She is making good progress in English.",
+          "zh": "她的英文正在取得良好的進步。"
+        },
+        {
+          "en": "Please make sure all the doors are locked.",
+          "zh": "請確保所有的門都鎖好了。"
+        },
+        {
+          "en": "She made up an excuse for being late.",
+          "zh": "她為遲到編造了一個藉口。"
+        },
+        {
+          "en": "I could barely make out the sign in the fog.",
+          "zh": "在霧中我幾乎辨認不出那個標誌。"
+        },
+        {
+          "en": "Nothing can make up for the loss of time.",
+          "zh": "沒有什麼能彌補時間的損失。"
+        },
+        {
+          "en": "Your explanation makes a lot of sense.",
+          "zh": "你的解釋很有道理。"
+        },
+        {
+          "en": "I'm glad you could make it to the party.",
+          "zh": "很高興你能抽空來參加派對。"
+        }
+      ]
+    },
+    "do": {
+      "word": "do",
+      "ipa": "[du]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "做；執行；處理；對付；進行；從事"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "did",
+          "ipa": "[dɪd]",
+          "meaning_zh": "do 的過去式",
+          "pos": "verb"
+        },
+        {
+          "word": "done",
+          "ipa": "[dʌn]",
+          "meaning_zh": "do 的過去分詞",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "do homework",
+          "meaning_zh": "做作業；寫作業"
+        },
+        {
+          "phrase": "do business",
+          "meaning_zh": "做生意；經商"
+        },
+        {
+          "phrase": "do the dishes",
+          "meaning_zh": "洗碗；洗餐具"
+        },
+        {
+          "phrase": "do exercise",
+          "meaning_zh": "運動；鍛鍊"
+        },
+        {
+          "phrase": "do well",
+          "meaning_zh": "做得好；表現良好"
+        },
+        {
+          "phrase": "do one's best",
+          "meaning_zh": "盡力而為；全力以赴"
+        },
+        {
+          "phrase": "do research",
+          "meaning_zh": "做研究；進行研究"
+        },
+        {
+          "phrase": "do up",
+          "meaning_zh": "扣上；繫上；裝修；整修；打扮；化妝"
+        },
+        {
+          "phrase": "do over",
+          "meaning_zh": "重做；重新開始；重新裝修"
+        },
+        {
+          "phrase": "do with",
+          "meaning_zh": "需要；想要；與...有關；處理"
+        },
+        {
+          "phrase": "do without",
+          "meaning_zh": "沒有...也行；湊合著過"
+        },
+        {
+          "phrase": "do away with",
+          "meaning_zh": "廢除；取消；殺死；除掉"
+        },
+        {
+          "phrase": "do for",
+          "meaning_zh": "照顧；服務；毀掉；完蛋"
+        },
+        {
+          "phrase": "do in",
+          "meaning_zh": "殺死；幹掉；使筋疲力盡"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I need to do my homework before watching TV.",
+          "zh": "我需要在看電視前做作業。"
+        },
+        {
+          "en": "Our company does business with clients worldwide.",
+          "zh": "我們公司與世界各地的客戶做生意。"
+        },
+        {
+          "en": "It's my turn to do the dishes tonight.",
+          "zh": "今晚輪到我洗碗。"
+        },
+        {
+          "en": "She does exercise every morning to stay healthy.",
+          "zh": "她每天早上運動以保持健康。"
+        },
+        {
+          "en": "She always does well in her exams.",
+          "zh": "她考試總是表現得很好。"
+        },
+        {
+          "en": "I always do my best to help others.",
+          "zh": "我總是盡我所能幫助別人。"
+        },
+        {
+          "en": "Scientists do research to find new cures.",
+          "zh": "科學家做研究來尋找新的治療方法。"
+        },
+        {
+          "en": "Please do up your jacket, it's cold outside.",
+          "zh": "請把外套扣好，外面很冷。"
+        },
+        {
+          "en": "I made a mistake, so I need to do it over.",
+          "zh": "我犯了錯，所以需要重做。"
+        },
+        {
+          "en": "I could do with a cup of coffee right now.",
+          "zh": "我現在想要一杯咖啡。"
+        },
+        {
+          "en": "We'll have to do without a car for a while.",
+          "zh": "我們得暫時沒有車子湊合著過。"
+        },
+        {
+          "en": "The company decided to do away with the old policy.",
+          "zh": "公司決定廢除舊政策。"
+        },
+        {
+          "en": "She does for her elderly neighbor.",
+          "zh": "她照顧年長的鄰居。"
+        },
+        {
+          "en": "The villain tried to do in the hero.",
+          "zh": "反派試圖幹掉英雄。"
+        }
+      ]
+    },
+    "get": {
+      "word": "get",
+      "ipa": "[ɡɛt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "得到；獲得；變成；成為；到達；抵達"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "got",
+          "ipa": "[ɡɑt]",
+          "meaning_zh": "get 的過去式與英式過去分詞",
+          "pos": "verb"
+        },
+        {
+          "word": "gotten",
+          "ipa": "[ˈɡɑtn]",
+          "meaning_zh": "get 的美式過去分詞",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "get a job",
+          "meaning_zh": "找到工作；獲得工作"
+        },
+        {
+          "phrase": "get married",
+          "meaning_zh": "結婚"
+        },
+        {
+          "phrase": "get home",
+          "meaning_zh": "到家；回到家"
+        },
+        {
+          "phrase": "get ready",
+          "meaning_zh": "準備好；做好準備"
+        },
+        {
+          "phrase": "get lost",
+          "meaning_zh": "迷路；走失"
+        },
+        {
+          "phrase": "get better",
+          "meaning_zh": "好轉；康復；改善"
+        },
+        {
+          "phrase": "get angry",
+          "meaning_zh": "生氣；發怒"
+        },
+        {
+          "phrase": "get tired",
+          "meaning_zh": "感到疲累；變累"
+        },
+        {
+          "phrase": "get away",
+          "meaning_zh": "逃脫；逃走；度假；離開去休息；遠離；避開"
+        },
+        {
+          "phrase": "get along",
+          "meaning_zh": "相處；和睦共處；進展；過日子"
+        },
+        {
+          "phrase": "get by",
+          "meaning_zh": "勉強過活；維持生計；通過；擠過去；勉強應付；湊合"
+        },
+        {
+          "phrase": "get back",
+          "meaning_zh": "回來；返回；取回；找回"
+        },
+        {
+          "phrase": "get up",
+          "meaning_zh": "起床；起身；站起來"
+        },
+        {
+          "phrase": "get over",
+          "meaning_zh": "克服；恢復；忘記；放下"
+        },
+        {
+          "phrase": "get on",
+          "meaning_zh": "上車；上船；相處；進展"
+        },
+        {
+          "phrase": "get off",
+          "meaning_zh": "下車；下船；下班；離開工作；離開某地出發"
+        },
+        {
+          "phrase": "get through",
+          "meaning_zh": "完成；通過；接通電話"
+        },
+        {
+          "phrase": "get out",
+          "meaning_zh": "出去；離開；洩露；傳出"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "After months of searching, he finally got a job.",
+          "zh": "經過數月的尋找，他終於找到了工作。"
+        },
+        {
+          "en": "They got married in a beautiful ceremony.",
+          "zh": "他們在美麗的儀式中結婚了。"
+        },
+        {
+          "en": "I usually get home around 7 PM.",
+          "zh": "我通常晚上七點左右到家。"
+        },
+        {
+          "en": "Get ready for school, the bus is coming!",
+          "zh": "準備好去上學，公車要來了！"
+        },
+        {
+          "en": "We got lost in the forest and couldn't find our way back.",
+          "zh": "我們在森林裡迷路了，找不到回去的路。"
+        },
+        {
+          "en": "I hope you get better soon.",
+          "zh": "希望你早日康復。"
+        },
+        {
+          "en": "Don't get angry over small things.",
+          "zh": "不要為小事生氣。"
+        },
+        {
+          "en": "I get tired easily after working long hours.",
+          "zh": "長時間工作後我很容易感到疲累。"
+        },
+        {
+          "en": "The thief managed to get away before the police arrived.",
+          "zh": "小偷在警察到達前成功逃脫了。"
+        },
+        {
+          "en": "Do you get along well with your roommate?",
+          "zh": "你和室友相處得好嗎？"
+        },
+        {
+          "en": "He can barely get by on his small salary.",
+          "zh": "他靠微薄的薪水勉強過活。"
+        },
+        {
+          "en": "What time will you get back from work?",
+          "zh": "你什麼時候下班回來？"
+        },
+        {
+          "en": "I get up at 7 AM every morning.",
+          "zh": "我每天早上七點起床。"
+        },
+        {
+          "en": "It took me a long time to get over the flu.",
+          "zh": "我花了很長時間才從流感中恢復。"
+        },
+        {
+          "en": "Don't forget to get on the right bus.",
+          "zh": "別忘了上對公車。"
+        },
+        {
+          "en": "I need to get off at the next stop.",
+          "zh": "我需要在下一站下車。"
+        },
+        {
+          "en": "I finally got through all my homework.",
+          "zh": "我終於完成了所有作業。"
+        },
+        {
+          "en": "Get out of my room!",
+          "zh": "離開我的房間！"
+        }
+      ]
+    }
+  }
+}
