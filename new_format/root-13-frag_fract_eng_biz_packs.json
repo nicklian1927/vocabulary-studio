@@ -1,0 +1,315 @@
+{
+  "title": "字根單字 第 13 組（frag / fract）",
+  "active_pack_id": "root_sec_13_frag_fract",
+  "description": "",
+  "words": {
+    "fragile": {
+      "word": "fragile",
+      "ipa": "[fɹˈædʒəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "易碎的；脆弱的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fragility",
+          "ipa": "[fɹædʒˈɪlɪɾi]",
+          "meaning_zh": "脆弱性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "fragile equipment",
+          "meaning_zh": "易碎設備"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Handle fragile items with care.",
+          "zh": "小心搬運易碎物品。"
+        }
+      ]
+    },
+    "fragment": {
+      "word": "fragment",
+      "ipa": "[fɹˈæɡmənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "碎片；片段"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "使分裂"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fragmentation",
+          "ipa": "[fɹˌæɡməntˈeɪʃən]",
+          "meaning_zh": "碎片化",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a fragment of data",
+          "meaning_zh": "一小段資料"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We recovered a fragment of the file.",
+          "zh": "我們復原了檔案的一小部分。"
+        }
+      ]
+    },
+    "fragrance": {
+      "word": "fragrance",
+      "ipa": "[fɹˈeɪɡɹəns]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "芳香；香味"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fragrant",
+          "ipa": "[fɹˈeɪɡɹənt]",
+          "meaning_zh": "芳香的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pleasant fragrance",
+          "meaning_zh": "宜人的香氣"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The flowers have a pleasant fragrance.",
+          "zh": "這些花散發宜人的香氣。"
+        }
+      ]
+    },
+    "defrag": {
+      "word": "defrag",
+      "ipa": "[dˌiːfɹˈæɡ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "進行磁碟重組"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "defragmentation",
+          "ipa": "[dˌiːfɹˌæɡməntˈeɪʃən]",
+          "meaning_zh": "磁碟重組",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "defrag a hard drive",
+          "meaning_zh": "重組硬碟"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The tool can defrag a mechanical hard drive.",
+          "zh": "這個工具可以重組傳統硬碟。"
+        }
+      ]
+    },
+    "suffrage": {
+      "word": "suffrage",
+      "ipa": "[sˈʌfɹɪdʒ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "投票權；選舉權"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "franchise",
+          "ipa": "[fɹˈæntʃaɪz]",
+          "meaning_zh": "選舉權；特許經營權",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "universal suffrage",
+          "meaning_zh": "普選權"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Citizens demanded universal suffrage.",
+          "zh": "公民要求普選權。"
+        }
+      ]
+    },
+    "fraction": {
+      "word": "fraction",
+      "ipa": "[fɹˈækʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "分數；小部分"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fractional",
+          "ipa": "[fɹˈækʃənəl]",
+          "meaning_zh": "分數的；微小的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a fraction of the cost",
+          "meaning_zh": "成本的一小部分"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It costs a fraction of the original price.",
+          "zh": "它只需原價的一小部分。"
+        }
+      ]
+    },
+    "diffract": {
+      "word": "diffract",
+      "ipa": "[dɪfɹˈækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使繞射；產生繞射"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "diffraction",
+          "ipa": "[dɪfɹˈækʃən]",
+          "meaning_zh": "繞射",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "diffract light",
+          "meaning_zh": "使光繞射"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Light can diffract around an edge.",
+          "zh": "光可以繞過邊緣產生繞射。"
+        }
+      ]
+    },
+    "fracture": {
+      "word": "fracture",
+      "ipa": "[fɹˈæktʃɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "骨折；裂縫"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "使破裂；骨折"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "break",
+          "ipa": "[bɹˈeɪk]",
+          "meaning_zh": "打破；折斷",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "bone fracture",
+          "meaning_zh": "骨折"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The doctor identified a small fracture.",
+          "zh": "醫師發現了一處小骨折。"
+        }
+      ]
+    },
+    "infraction": {
+      "word": "infraction",
+      "ipa": "[ɪnfɹˈækʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "違反；違規行為"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "infringe",
+          "ipa": "[ɪnfɹˈɪndʒ]",
+          "meaning_zh": "侵犯；違反",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "minor infraction",
+          "meaning_zh": "輕微違規"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He received a warning for a minor infraction.",
+          "zh": "他因輕微違規而受到警告。"
+        }
+      ]
+    },
+    "refract": {
+      "word": "refract",
+      "ipa": "[ɹɪfɹˈækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使折射"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "refraction",
+          "ipa": "[ɹɪfɹˈækʃən]",
+          "meaning_zh": "折射",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "refract light",
+          "meaning_zh": "使光折射"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Water refracts light.",
+          "zh": "水會使光折射。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "title": "字根單字 第 39 組（volv / volu / volut）",
+  "active_pack_id": "root_sec_39_volv_volu_volut",
+  "description": "",
+  "words": {
+    "revolve": {
+      "word": "revolve",
+      "ipa": "[ɹɪvˈɑːlv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "旋轉；圍繞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "revolution",
+          "ipa": "[ɹˌɛvəlˈuːʃən]",
+          "meaning_zh": "公轉；革命",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "revolve around",
+          "meaning_zh": "圍繞；以…為中心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The discussion revolved around system stability.",
+          "zh": "討論圍繞系統穩定性展開。"
+        }
+      ]
+    },
+    "convolve": {
+      "word": "convolve",
+      "ipa": "[kənvˈɑːlv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "盤繞；進行卷積運算"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "convolution",
+          "ipa": "[kɑːnvəlˈuːʃən]",
+          "meaning_zh": "卷積；盤繞",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "convolve two signals",
+          "meaning_zh": "對兩個訊號進行卷積"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The algorithm convolves two signals.",
+          "zh": "演算法對兩個訊號進行卷積運算。"
+        }
+      ]
+    },
+    "devolve": {
+      "word": "devolve",
+      "ipa": "[dɪvˈɑːlv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "移交；下放；退化"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "devolution",
+          "ipa": "[dɪvəlˈuːʃən]",
+          "meaning_zh": "權力下放；退化",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "devolve responsibility",
+          "meaning_zh": "下放責任"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The organization devolved responsibility to local teams.",
+          "zh": "組織將責任下放給地方團隊。"
+        }
+      ]
+    },
+    "evolve": {
+      "word": "evolve",
+      "ipa": "[ɪvˈɑːlv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "演化；逐步發展"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evolution",
+          "ipa": "[ˌɛvəlˈuːʃən]",
+          "meaning_zh": "演化",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "evolve over time",
+          "meaning_zh": "隨時間演化"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The architecture evolved over time.",
+          "zh": "架構隨時間逐步演化。"
+        }
+      ]
+    },
+    "involve": {
+      "word": "involve",
+      "ipa": "[ɪnvˈɑːlv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "涉及；使參與；牽涉"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "involvement",
+          "ipa": "[ɪnvˈɑːlvmənt]",
+          "meaning_zh": "參與；涉及",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "involve multiple teams",
+          "meaning_zh": "涉及多個團隊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The project involves multiple teams.",
+          "zh": "這個專案涉及多個團隊。"
+        }
+      ]
+    },
+    "volume": {
+      "word": "volume",
+      "ipa": "[vˈɑːljuːm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "體積；音量；數量；卷冊"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "voluminous",
+          "ipa": "[vəlˈuːmɪnəs]",
+          "meaning_zh": "大量的；龐大的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "traffic volume",
+          "meaning_zh": "流量"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Traffic volume increased during peak hours.",
+          "zh": "尖峰時段的流量增加了。"
+        }
+      ]
+    },
+    "evolution": {
+      "word": "evolution",
+      "ipa": "[ˌɛvəlˈuːʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "演化；演變"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evolutionary",
+          "ipa": "[ˌɛvəlˈuːʃənˌɛɹi]",
+          "meaning_zh": "演化的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "technological evolution",
+          "meaning_zh": "技術演進"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Technological evolution changes how we work.",
+          "zh": "技術演進改變我們的工作方式。"
+        }
+      ]
+    },
+    "involution": {
+      "word": "involution",
+      "ipa": "[ɪnvəlˈuːʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "內捲；退化；回縮"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "involute",
+          "ipa": "[ɪnvˈɑːluːt]",
+          "meaning_zh": "內捲；向內捲曲",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "uterine involution",
+          "meaning_zh": "子宮復舊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The study examined uterine involution after childbirth.",
+          "zh": "研究探討產後的子宮復舊。"
+        }
+      ]
+    },
+    "revolution": {
+      "word": "revolution",
+      "ipa": "[ɹˌɛvəlˈuːʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "革命；公轉；旋轉一周"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "revolutionary",
+          "ipa": "[ɹˌɛvəlˈuːʃənˌɛɹi]",
+          "meaning_zh": "革命性的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "industrial revolution",
+          "meaning_zh": "工業革命"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The industrial revolution transformed society.",
+          "zh": "工業革命改變了社會。"
+        }
+      ]
+    }
+  }
+}

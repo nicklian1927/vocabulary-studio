@@ -1,0 +1,349 @@
+{
+  "title": "字根單字 第 10 組（fer）",
+  "active_pack_id": "root_sec_10_fer",
+  "description": "",
+  "words": {
+    "ferry": {
+      "word": "ferry",
+      "ipa": "[fˈɛri]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "渡輪；渡運"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "運送；渡運"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transport",
+          "ipa": "[trˈænspoːrt]",
+          "meaning_zh": "運送",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "take a ferry",
+          "meaning_zh": "搭乘渡輪"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We took a ferry across the river.",
+          "zh": "我們搭渡輪過河。"
+        }
+      ]
+    },
+    "confer": {
+      "word": "confer",
+      "ipa": "[kənfˈɜː]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "商議；授予"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conference",
+          "ipa": "[kˈɑːnfrəns]",
+          "meaning_zh": "會議",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "confer with colleagues",
+          "meaning_zh": "與同事商議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The manager conferred with the engineers.",
+          "zh": "主管與工程師商議。"
+        }
+      ]
+    },
+    "defer": {
+      "word": "defer",
+      "ipa": "[dɪfˈɜː]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "推遲；順從"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "deference",
+          "ipa": "[dˈɛfrəns]",
+          "meaning_zh": "敬重；順從",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "defer a decision",
+          "meaning_zh": "延後決定"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We deferred the decision until Friday.",
+          "zh": "我們將決定延至星期五。"
+        }
+      ]
+    },
+    "differ": {
+      "word": "differ",
+      "ipa": "[dˈɪfɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "不同；相異"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "difference",
+          "ipa": "[dˈɪfrəns]",
+          "meaning_zh": "差異",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "differ from expectations",
+          "meaning_zh": "與預期不同"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The results differ from our expectations.",
+          "zh": "結果與我們的預期不同。"
+        }
+      ]
+    },
+    "infer": {
+      "word": "infer",
+      "ipa": "[ɪnfˈɜː]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "推斷；推論"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inference",
+          "ipa": "[ˈɪnfɚrəns]",
+          "meaning_zh": "推論",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "infer from data",
+          "meaning_zh": "從資料推論"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We inferred the cause from the data.",
+          "zh": "我們從資料推論出原因。"
+        }
+      ]
+    },
+    "interfere": {
+      "word": "interfere",
+      "ipa": "[ˌɪntəfˈɪr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "干涉；干擾"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "interference",
+          "ipa": "[ˌɪntəfˈɪrəns]",
+          "meaning_zh": "干擾",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "interfere with operations",
+          "meaning_zh": "干擾作業"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The update must not interfere with existing services.",
+          "zh": "更新不得干擾現有服務。"
+        }
+      ]
+    },
+    "offer": {
+      "word": "offer",
+      "ipa": "[ˈɑːfɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提供；提議"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "提議；報價"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "proposal",
+          "ipa": "[prəpˈoʊzəl]",
+          "meaning_zh": "提案",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "offer assistance",
+          "meaning_zh": "提供協助"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The team offered assistance to the client.",
+          "zh": "團隊向客戶提供協助。"
+        }
+      ]
+    },
+    "prefer": {
+      "word": "prefer",
+      "ipa": "[prɪfˈɜː]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "偏好；更喜歡"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "preference",
+          "ipa": "[prˈɛfrəns]",
+          "meaning_zh": "偏好",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "prefer A to B",
+          "meaning_zh": "比起 B 更喜歡 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I prefer working in small teams.",
+          "zh": "我更喜歡在小型團隊工作。"
+        }
+      ]
+    },
+    "refer": {
+      "word": "refer",
+      "ipa": "[rɪfˈɜː]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "參考；提及；轉介"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reference",
+          "ipa": "[rˈɛfrəns]",
+          "meaning_zh": "參考資料",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "refer to documentation",
+          "meaning_zh": "參考文件"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please refer to the documentation.",
+          "zh": "請參考文件。"
+        }
+      ]
+    },
+    "suffer": {
+      "word": "suffer",
+      "ipa": "[sˈʌfɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "遭受；忍受"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "suffering",
+          "ipa": "[sˈʌfɚrɪŋ]",
+          "meaning_zh": "痛苦",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "suffer from delays",
+          "meaning_zh": "受到延遲之苦"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The service suffered from frequent delays.",
+          "zh": "該服務經常受到延遲影響。"
+        }
+      ]
+    },
+    "transfer": {
+      "word": "transfer",
+      "ipa": "[trænsˈfɜr / ˈtrænsfɜr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "轉移；轉帳"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "轉移；轉帳"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transferable",
+          "ipa": "[trænsˈfɜrəbəl]",
+          "meaning_zh": "可轉移的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "transfer funds",
+          "meaning_zh": "轉移資金；轉帳"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The bank transferred the funds securely.",
+          "zh": "銀行安全地轉移了資金。"
+        }
+      ]
+    }
+  }
+}

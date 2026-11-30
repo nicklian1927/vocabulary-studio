@@ -1,0 +1,375 @@
+{
+  "title": "字根單字 第 01 組（cede / ceed / cess）",
+  "active_pack_id": "root_sec_01_cede_ceed_cess",
+  "description": "",
+  "words": {
+    "cede": {
+      "word": "cede",
+      "ipa": "[sˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "放棄；割讓"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "surrender",
+          "ipa": "[sɚrˈɛndɚ]",
+          "meaning_zh": "放棄；投降",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "cede control",
+          "meaning_zh": "交出控制權"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company agreed to cede control of the project.",
+          "zh": "公司同意交出該專案的控制權。"
+        }
+      ]
+    },
+    "accede": {
+      "word": "accede",
+      "ipa": "[ɐksˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "同意；就任"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "consent",
+          "ipa": "[kənsˈɛnt]",
+          "meaning_zh": "同意",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "accede to a request",
+          "meaning_zh": "同意請求"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The board acceded to our request.",
+          "zh": "董事會同意了我們的請求。"
+        }
+      ]
+    },
+    "concede": {
+      "word": "concede",
+      "ipa": "[kənsˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "承認；讓步"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "concession",
+          "ipa": "[kənsˈɛʃən]",
+          "meaning_zh": "讓步",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "concede defeat",
+          "meaning_zh": "承認失敗"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He conceded that the estimate was inaccurate.",
+          "zh": "他承認估算不準確。"
+        }
+      ]
+    },
+    "intercede": {
+      "word": "intercede",
+      "ipa": "[ˌɪntɚsˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "調解；代為求情"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "mediate",
+          "ipa": "[mˈiːdɪˌeɪt]",
+          "meaning_zh": "調解",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "intercede on behalf of someone",
+          "meaning_zh": "替某人求情"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She interceded on behalf of her colleague.",
+          "zh": "她替同事求情。"
+        }
+      ]
+    },
+    "precede": {
+      "word": "precede",
+      "ipa": "[prɪsˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "在……之前；先於"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "preceding",
+          "ipa": "[prɪsˈiːdɪŋ]",
+          "meaning_zh": "先前的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "precede an event",
+          "meaning_zh": "先於某事件"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A brief review will precede the meeting.",
+          "zh": "會議前將先進行簡短審查。"
+        }
+      ]
+    },
+    "recede": {
+      "word": "recede",
+      "ipa": "[rɪsˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "後退；消退"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "retreat",
+          "ipa": "[rɪtrˈiːt]",
+          "meaning_zh": "撤退",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "recede into the distance",
+          "meaning_zh": "退至遠方"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The floodwaters began to recede.",
+          "zh": "洪水開始消退。"
+        }
+      ]
+    },
+    "secede": {
+      "word": "secede",
+      "ipa": "[sɛsˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "脫離；退出"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "secession",
+          "ipa": "[sɛsˈɛʃən]",
+          "meaning_zh": "脫離",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "secede from a union",
+          "meaning_zh": "退出聯盟"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The region voted to secede from the union.",
+          "zh": "該地區投票決定退出聯盟。"
+        }
+      ]
+    },
+    "exceed": {
+      "word": "exceed",
+      "ipa": "[ɛksˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "超過；超越"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "excess",
+          "ipa": "[ɛksˈɛs]",
+          "meaning_zh": "過量",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "exceed expectations",
+          "meaning_zh": "超出預期"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Sales exceeded our expectations.",
+          "zh": "銷售額超出我們的預期。"
+        }
+      ]
+    },
+    "proceed": {
+      "word": "proceed",
+      "ipa": "[prəsˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "前進；繼續"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "procedure",
+          "ipa": "[prəsˈiːdʒɚ]",
+          "meaning_zh": "程序",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "proceed with the plan",
+          "meaning_zh": "繼續執行計畫"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We can proceed with the deployment.",
+          "zh": "我們可以繼續部署。"
+        }
+      ]
+    },
+    "succeed": {
+      "word": "succeed",
+      "ipa": "[səksˈiːd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "成功；繼任"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "success",
+          "ipa": "[səksˈɛs]",
+          "meaning_zh": "成功",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "succeed in doing something",
+          "meaning_zh": "成功做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She succeeded in reducing costs.",
+          "zh": "她成功降低了成本。"
+        }
+      ]
+    },
+    "access": {
+      "word": "access",
+      "ipa": "[ˈæksɛs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "通路；使用權"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "存取；使用"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "accessible",
+          "ipa": "[æksˈɛsəbəl]",
+          "meaning_zh": "可存取的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "gain access to data",
+          "meaning_zh": "取得資料存取權"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Only authorized users can access the database.",
+          "zh": "只有授權使用者才能存取資料庫。"
+        }
+      ]
+    },
+    "process": {
+      "word": "process",
+      "ipa": "[ˈprɑsɛs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "過程；流程"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "處理"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "processing",
+          "ipa": "[prˈɑːsɛsɪŋ]",
+          "meaning_zh": "處理",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "process a request",
+          "meaning_zh": "處理請求"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The system processes requests automatically.",
+          "zh": "系統會自動處理請求。"
+        }
+      ]
+    }
+  }
+}

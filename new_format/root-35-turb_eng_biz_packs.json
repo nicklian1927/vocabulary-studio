@@ -1,0 +1,191 @@
+{
+  "title": "字根單字 第 35 組（turb）",
+  "active_pack_id": "root_sec_35_turb",
+  "description": "",
+  "words": {
+    "turbulent": {
+      "word": "turbulent",
+      "ipa": "[tˈɜːbjʊlənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "動盪的；湍流的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "turbulence",
+          "ipa": "[tˈɜːbjʊləns]",
+          "meaning_zh": "動盪；亂流",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "turbulent times",
+          "meaning_zh": "動盪時期"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company survived turbulent times.",
+          "zh": "公司度過了動盪時期。"
+        }
+      ]
+    },
+    "turbid": {
+      "word": "turbid",
+      "ipa": "[tˈɜːbɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "混濁的；不清澈的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "turbidity",
+          "ipa": "[tɜːbˈɪdɪɾi]",
+          "meaning_zh": "混濁度",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "turbid water",
+          "meaning_zh": "混濁的水"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Heavy rain made the river turbid.",
+          "zh": "大雨使河水變得混濁。"
+        }
+      ]
+    },
+    "turbine": {
+      "word": "turbine",
+      "ipa": "[tˈɜːbaɪn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "渦輪機；葉輪機"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "rotor",
+          "ipa": "[ɹˈoʊɾɚ]",
+          "meaning_zh": "轉子",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "wind turbine",
+          "meaning_zh": "風力渦輪機"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The wind turbine generates electricity.",
+          "zh": "風力渦輪機產生電力。"
+        }
+      ]
+    },
+    "turbo": {
+      "word": "turbo",
+      "ipa": "[tˈɜːboʊ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "渦輪增壓器"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "渦輪增壓的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "turbocharger",
+          "ipa": "[tˈɜːbətʃˌɑːɹɡɚ]",
+          "meaning_zh": "渦輪增壓器",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "turbo engine",
+          "meaning_zh": "渦輪增壓引擎"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The car has a turbo engine.",
+          "zh": "這輛車配備渦輪增壓引擎。"
+        }
+      ]
+    },
+    "disturb": {
+      "word": "disturb",
+      "ipa": "[dɪstˈɜːb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "打擾；擾亂"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disturbance",
+          "ipa": "[dɪstˈɜːbəns]",
+          "meaning_zh": "干擾",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "disturb the peace",
+          "meaning_zh": "擾亂安寧"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please do not disturb the meeting.",
+          "zh": "請勿打擾會議。"
+        }
+      ]
+    },
+    "perturb": {
+      "word": "perturb",
+      "ipa": "[pɚtˈɜːb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使不安；擾動"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "perturbation",
+          "ipa": "[pɚɾɚbˈeɪʃən]",
+          "meaning_zh": "擾動；不安",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deeply perturbed",
+          "meaning_zh": "深感不安"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The unexpected results perturbed the researchers.",
+          "zh": "出乎意料的結果使研究人員感到不安。"
+        }
+      ]
+    }
+  }
+}

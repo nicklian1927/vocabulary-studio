@@ -1,0 +1,315 @@
+{
+  "title": "字根單字 第 16 組（join / junct）",
+  "active_pack_id": "root_sec_16_join_junct",
+  "description": "",
+  "words": {
+    "join": {
+      "word": "join",
+      "ipa": "[dʒˈɔɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "連接；加入"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "連接處"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "joint",
+          "ipa": "[dʒˈɔɪnt]",
+          "meaning_zh": "共同的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "join a team",
+          "meaning_zh": "加入團隊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She joined the development team.",
+          "zh": "她加入了開發團隊。"
+        }
+      ]
+    },
+    "adjoin": {
+      "word": "adjoin",
+      "ipa": "[ɐdʒˈɔɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "毗連；鄰接"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "adjoining",
+          "ipa": "[ɐdʒˈɔɪnɪŋ]",
+          "meaning_zh": "相鄰的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adjoin a building",
+          "meaning_zh": "與建築物相鄰"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The garden adjoins the office.",
+          "zh": "花園與辦公室相鄰。"
+        }
+      ]
+    },
+    "conjoin": {
+      "word": "conjoin",
+      "ipa": "[kəndʒˈɔɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "結合；聯合"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conjoined",
+          "ipa": "[kəndʒˈɔɪnd]",
+          "meaning_zh": "相連的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "conjoin two clauses",
+          "meaning_zh": "連接兩個子句"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The conjunction conjoins two clauses.",
+          "zh": "這個連接詞連接兩個子句。"
+        }
+      ]
+    },
+    "disjoin": {
+      "word": "disjoin",
+      "ipa": "[dɪsdʒˈɔɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "分離；拆開"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disjoint",
+          "ipa": "[dɪsdʒˈɔɪnt]",
+          "meaning_zh": "不相交的；不連貫的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "disjoin two elements",
+          "meaning_zh": "分離兩個元素"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The operation disjoins the linked elements.",
+          "zh": "這項操作將相連的元素分開。"
+        }
+      ]
+    },
+    "enjoin": {
+      "word": "enjoin",
+      "ipa": "[ɛndʒˈɔɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "命令；依法禁止"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "injunction",
+          "ipa": "[ɪndʒˈʌŋkʃən]",
+          "meaning_zh": "禁制令；命令",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "enjoin someone from acting",
+          "meaning_zh": "依法禁止某人行動"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The court enjoined the company from selling the product.",
+          "zh": "法院禁止該公司銷售這項產品。"
+        }
+      ]
+    },
+    "rejoin": {
+      "word": "rejoin",
+      "ipa": "[ɹɪdʒˈɔɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "重新加入；反駁"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "rejoinder",
+          "ipa": "[ɹɪdʒˈɔɪndɚ]",
+          "meaning_zh": "反駁；回應",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "rejoin the team",
+          "meaning_zh": "重新加入團隊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He rejoined the team on Monday.",
+          "zh": "他星期一重新加入團隊。"
+        }
+      ]
+    },
+    "adjunct": {
+      "word": "adjunct",
+      "ipa": "[ˈæddʒʌŋkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "附屬物；兼任人員"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "附屬的；兼任的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "supplement",
+          "ipa": "[sˈʌplɪmənt]",
+          "meaning_zh": "補充物",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adjunct professor",
+          "meaning_zh": "兼任教授"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She works as an adjunct professor.",
+          "zh": "她擔任兼任教授。"
+        }
+      ]
+    },
+    "conjunction": {
+      "word": "conjunction",
+      "ipa": "[kəndʒˈʌŋkʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "連接詞；結合"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conjunctive",
+          "ipa": "[kəndʒˈʌŋktɪv]",
+          "meaning_zh": "連接的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "in conjunction with",
+          "meaning_zh": "與……共同；配合"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We use Redis in conjunction with MySQL.",
+          "zh": "我們搭配使用 Redis 與 MySQL。"
+        }
+      ]
+    },
+    "disjunction": {
+      "word": "disjunction",
+      "ipa": "[dɪsdʒˈʌŋkʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "分離；脫節；邏輯析取"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disjunctive",
+          "ipa": "[dɪsdʒˈʌŋktɪv]",
+          "meaning_zh": "分離的；析取的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "logical disjunction",
+          "meaning_zh": "邏輯析取"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A logical disjunction uses the OR operator.",
+          "zh": "邏輯析取使用 OR 運算子。"
+        }
+      ]
+    },
+    "junction": {
+      "word": "junction",
+      "ipa": "[dʒˈʌŋkʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "交會處；交叉口；接合處"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "junctional",
+          "ipa": "[dʒˈʌŋkʃənəl]",
+          "meaning_zh": "接合處的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "road junction",
+          "meaning_zh": "道路交叉口"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Turn left at the next junction.",
+          "zh": "在下一個交叉口左轉。"
+        }
+      ]
+    }
+  }
+}

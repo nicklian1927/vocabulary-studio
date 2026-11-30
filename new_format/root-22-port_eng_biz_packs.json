@@ -1,0 +1,331 @@
+{
+  "title": "字根單字 第 22 組（port）",
+  "active_pack_id": "root_sec_22_port",
+  "description": "",
+  "words": {
+    "port": {
+      "word": "port",
+      "ipa": "[pˈoːɹt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "港口；連接埠"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "移植軟體"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "portability",
+          "ipa": "[pˌoːɹɾəbˈɪlɪɾi]",
+          "meaning_zh": "可攜性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "network port",
+          "meaning_zh": "網路連接埠"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The server listens on this port.",
+          "zh": "伺服器監聽這個連接埠。"
+        }
+      ]
+    },
+    "airport": {
+      "word": "airport",
+      "ipa": "[ˈɛɹpoːɹt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "機場"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "airline",
+          "ipa": "[ˈɛɹlaɪn]",
+          "meaning_zh": "航空公司",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "international airport",
+          "meaning_zh": "國際機場"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We arrived at the airport early.",
+          "zh": "我們提早抵達機場。"
+        }
+      ]
+    },
+    "deport": {
+      "word": "deport",
+      "ipa": "[dɪpˈoːɹt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "驅逐出境"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "deportation",
+          "ipa": "[dɪpoːɹtˈeɪʃən]",
+          "meaning_zh": "驅逐出境",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deport a person",
+          "meaning_zh": "將某人驅逐出境"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The court reviewed the decision to deport him.",
+          "zh": "法院審查了將他驅逐出境的決定。"
+        }
+      ]
+    },
+    "export": {
+      "word": "export",
+      "ipa": "[ˈɛkspɔɹt] (noun); [ɪkˈspɔɹt] (verb)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "出口；匯出"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "出口商品；出口"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exporter",
+          "ipa": "[ɛkspˈoːɹɾɚ]",
+          "meaning_zh": "出口商",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "export data",
+          "meaning_zh": "匯出資料"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You can export data as JSON.",
+          "zh": "你可以將資料匯出為 JSON。"
+        }
+      ]
+    },
+    "import": {
+      "word": "import",
+      "ipa": "[ˈɪmpɔɹt] (noun); [ɪmˈpɔɹt] (verb)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "進口；匯入"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "進口商品；進口"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "importer",
+          "ipa": "[ɪmpˈoːɹɾɚ]",
+          "meaning_zh": "進口商",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "import a file",
+          "meaning_zh": "匯入檔案"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please import the configuration file.",
+          "zh": "請匯入設定檔。"
+        }
+      ]
+    },
+    "portable": {
+      "word": "portable",
+      "ipa": "[pˈoːɹɾəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "便攜的；可移植的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "portability",
+          "ipa": "[pˌoːɹɾəbˈɪlɪɾi]",
+          "meaning_zh": "可攜性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "portable device",
+          "meaning_zh": "便攜式裝置"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "This device is lightweight and portable.",
+          "zh": "這個裝置輕巧且便於攜帶。"
+        }
+      ]
+    },
+    "portfolio": {
+      "word": "portfolio",
+      "ipa": "[poːɹtfˈoʊlɪˌoʊ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "作品集；投資組合"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "investment",
+          "ipa": "[ɪnvˈɛstmənt]",
+          "meaning_zh": "投資",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "investment portfolio",
+          "meaning_zh": "投資組合"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She diversified her investment portfolio.",
+          "zh": "她分散了投資組合。"
+        }
+      ]
+    },
+    "report": {
+      "word": "report",
+      "ipa": "[ɹɪpˈoːɹt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "報告"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "報告；通報"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reporter",
+          "ipa": "[ɹɪpˈoːɹɾɚ]",
+          "meaning_zh": "記者",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "report an issue",
+          "meaning_zh": "通報問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please report any errors immediately.",
+          "zh": "請立即通報任何錯誤。"
+        }
+      ]
+    },
+    "support": {
+      "word": "support",
+      "ipa": "[səpˈoːɹt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "支持；支援"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "支持；支援"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "supportive",
+          "ipa": "[səpˈoːɹɾɪv]",
+          "meaning_zh": "支持的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "technical support",
+          "meaning_zh": "技術支援"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The application supports multiple languages.",
+          "zh": "這個應用程式支援多種語言。"
+        }
+      ]
+    },
+    "transport": {
+      "word": "transport",
+      "ipa": "[ˈtɹænspɔɹt] (noun); [tɹænˈspɔɹt] (verb)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "運送"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "運輸"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transportation",
+          "ipa": "[tɹænspoːɹtˈeɪʃən]",
+          "meaning_zh": "運輸",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "public transport",
+          "meaning_zh": "大眾運輸"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company transports goods overseas.",
+          "zh": "公司將貨物運送至海外。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "title": "字根單字 第 07 組（dict / dic）",
+  "active_pack_id": "root_sec_07_dict_dic",
+  "description": "",
+  "words": {
+    "dictate": {
+      "word": "dictate",
+      "ipa": "[ˈdɪkteɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "口述；命令；支配"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "命令；規定"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dictation",
+          "ipa": "[dɪktˈeɪʃən]",
+          "meaning_zh": "口述；聽寫",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "dictate the terms",
+          "meaning_zh": "規定條款"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "No single supplier should dictate the terms.",
+          "zh": "任何單一供應商都不應主宰條款。"
+        }
+      ]
+    },
+    "addict": {
+      "word": "addict",
+      "ipa": "[ˈædɪkt / əˈdɪkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "成癮者"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "使成癮"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "addiction",
+          "ipa": "[ɐdˈɪkʃən]",
+          "meaning_zh": "成癮",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a drug addict",
+          "meaning_zh": "藥物成癮者"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "An addict may need professional support.",
+          "zh": "成癮者可能需要專業協助。"
+        }
+      ]
+    },
+    "benediction": {
+      "word": "benediction",
+      "ipa": "[bˌɛnɪdˈɪkʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "祝福；祝禱"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "blessing",
+          "ipa": "[blˈɛsɪŋ]",
+          "meaning_zh": "祝福",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "give a benediction",
+          "meaning_zh": "給予祝福"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The ceremony ended with a benediction.",
+          "zh": "儀式以祝禱結束。"
+        }
+      ]
+    },
+    "contradict": {
+      "word": "contradict",
+      "ipa": "[kˌɑːntrədˈɪkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "反駁；與……矛盾"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "contradiction",
+          "ipa": "[kˌɑːntrədˈɪkʃən]",
+          "meaning_zh": "矛盾",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "contradict the evidence",
+          "meaning_zh": "與證據矛盾"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The results contradict our initial assumption.",
+          "zh": "結果與我們最初的假設矛盾。"
+        }
+      ]
+    },
+    "edict": {
+      "word": "edict",
+      "ipa": "[ˈiːdɪkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "法令；布告"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "decree",
+          "ipa": "[dᵻkrˈiː]",
+          "meaning_zh": "法令",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "issue an edict",
+          "meaning_zh": "發布法令"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The ruler issued an edict.",
+          "zh": "統治者發布了一道法令。"
+        }
+      ]
+    },
+    "indict": {
+      "word": "indict",
+      "ipa": "[ɪnˈdaɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "起訴；控告"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "indictment",
+          "ipa": "[ɪnˈdaɪtmənt]",
+          "meaning_zh": "起訴書；起訴",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "indict someone for fraud",
+          "meaning_zh": "以詐欺罪起訴某人"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The grand jury indicted him for fraud.",
+          "zh": "大陪審團以詐欺罪起訴他。"
+        }
+      ]
+    },
+    "malediction": {
+      "word": "malediction",
+      "ipa": "[mˌælɪdˈɪkʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "詛咒；咒罵"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "curse",
+          "ipa": "[kˈɜːs]",
+          "meaning_zh": "詛咒",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "utter a malediction",
+          "meaning_zh": "發出詛咒"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The character uttered a malediction.",
+          "zh": "那個角色發出詛咒。"
+        }
+      ]
+    },
+    "predict": {
+      "word": "predict",
+      "ipa": "[prɪdˈɪkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "預測；預言"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prediction",
+          "ipa": "[prɪdˈɪkʃən]",
+          "meaning_zh": "預測",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "predict customer churn",
+          "meaning_zh": "預測客戶流失"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The model predicts customer churn.",
+          "zh": "模型預測客戶流失。"
+        }
+      ]
+    },
+    "verdict": {
+      "word": "verdict",
+      "ipa": "[vˈɜːdɪkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "裁決；判決"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "judgment",
+          "ipa": "[dʒˈʌdʒmənt]",
+          "meaning_zh": "判決；判斷",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "reach a verdict",
+          "meaning_zh": "作出裁決"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The jury reached a verdict.",
+          "zh": "陪審團作出了裁決。"
+        }
+      ]
+    },
+    "abdicate": {
+      "word": "abdicate",
+      "ipa": "[ˈæbdᵻkˌeɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "退位；放棄權力或責任"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "abdication",
+          "ipa": "[ˌæbdɪkˈeɪʃən]",
+          "meaning_zh": "退位；放棄權力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "abdicate responsibility",
+          "meaning_zh": "放棄責任"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Leaders must not abdicate responsibility.",
+          "zh": "領導者不得放棄責任。"
+        }
+      ]
+    },
+    "dedicate": {
+      "word": "dedicate",
+      "ipa": "[dˈɛdᵻkˌeɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "奉獻；致力於"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dedication",
+          "ipa": "[dˌɛdɪkˈeɪʃən]",
+          "meaning_zh": "奉獻；投入",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "dedicate time to learning",
+          "meaning_zh": "投入時間學習"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She dedicates time to learning English.",
+          "zh": "她投入時間學習英文。"
+        }
+      ]
+    },
+    "indicate": {
+      "word": "indicate",
+      "ipa": "[ˈɪndᵻkˌeɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "指示；表明"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "indication",
+          "ipa": "[ˌɪndɪkˈeɪʃən]",
+          "meaning_zh": "跡象；指示",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "indicate a problem",
+          "meaning_zh": "顯示有問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The metrics indicate a performance issue.",
+          "zh": "指標顯示有效能問題。"
+        }
+      ]
+    }
+  }
+}

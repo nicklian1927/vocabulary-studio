@@ -1,0 +1,277 @@
+{
+  "title": "字根單字 第 33 組（therm）",
+  "active_pack_id": "root_sec_33_therm",
+  "description": "",
+  "words": {
+    "thermal": {
+      "word": "thermal",
+      "ipa": "[θˈɜːməl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "熱的；保暖的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "thermally",
+          "ipa": "[θˈɜːməli]",
+          "meaning_zh": "在熱方面",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "thermal energy",
+          "meaning_zh": "熱能"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The device converts thermal energy into electricity.",
+          "zh": "裝置將熱能轉換為電力。"
+        }
+      ]
+    },
+    "thermometer": {
+      "word": "thermometer",
+      "ipa": "[θɜːmˈɑːmɪɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "溫度計；體溫計"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "temperature",
+          "ipa": "[tˈɛmpɹɪtʃɚ]",
+          "meaning_zh": "溫度",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "digital thermometer",
+          "meaning_zh": "數位溫度計"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Use a thermometer to measure the temperature.",
+          "zh": "使用溫度計測量溫度。"
+        }
+      ]
+    },
+    "thermos": {
+      "word": "thermos",
+      "ipa": "[θˈɜːməs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "保溫瓶"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "flask",
+          "ipa": "[flˈæsk]",
+          "meaning_zh": "瓶；燒瓶",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a thermos of coffee",
+          "meaning_zh": "一保溫瓶咖啡"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She brought a thermos of coffee.",
+          "zh": "她帶了一保溫瓶咖啡。"
+        }
+      ]
+    },
+    "thermostat": {
+      "word": "thermostat",
+      "ipa": "[θˈɜːməstˌæt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "恆溫器"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "temperature",
+          "ipa": "[tˈɛmpɹɪtʃɚ]",
+          "meaning_zh": "溫度",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adjust the thermostat",
+          "meaning_zh": "調整恆溫器"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Adjust the thermostat to save energy.",
+          "zh": "調整恆溫器以節省能源。"
+        }
+      ]
+    },
+    "endothermic": {
+      "word": "endothermic",
+      "ipa": "[ˌɛndoʊθˈɜːmɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "吸熱的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exothermic",
+          "ipa": "[ɛɡzəðˈɜːmɪk]",
+          "meaning_zh": "放熱的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "endothermic reaction",
+          "meaning_zh": "吸熱反應"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "An endothermic reaction absorbs heat.",
+          "zh": "吸熱反應會吸收熱量。"
+        }
+      ]
+    },
+    "exothermic": {
+      "word": "exothermic",
+      "ipa": "[ɛɡzəðˈɜːmɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "放熱的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "endothermic",
+          "ipa": "[ˌɛndoʊθˈɜːmɪk]",
+          "meaning_zh": "吸熱的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "exothermic reaction",
+          "meaning_zh": "放熱反應"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "An exothermic reaction releases heat.",
+          "zh": "放熱反應會釋放熱量。"
+        }
+      ]
+    },
+    "geothermal": {
+      "word": "geothermal",
+      "ipa": "[dʒˌiːoʊθˈɜːməl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "地熱的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "geothermal energy",
+          "ipa": "[dʒˌiːoʊθˈɜːməl ˈɛnɚdʒi]",
+          "meaning_zh": "地熱能",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "geothermal power",
+          "meaning_zh": "地熱發電"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The region uses geothermal power.",
+          "zh": "該地區使用地熱發電。"
+        }
+      ]
+    },
+    "hypothermia": {
+      "word": "hypothermia",
+      "ipa": "[hˌaɪpoʊθˈɜːmɪə]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "低體溫症；失溫症"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "hyperthermia",
+          "ipa": "[hˌaɪpɚθˈɜːmɪə]",
+          "meaning_zh": "體溫過高",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "risk of hypothermia",
+          "meaning_zh": "失溫風險"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Cold water increases the risk of hypothermia.",
+          "zh": "冷水會增加失溫風險。"
+        }
+      ]
+    },
+    "isothermal": {
+      "word": "isothermal",
+      "ipa": "[ˌaɪsəðˈɜːməl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "等溫的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "isotherm",
+          "ipa": "[ˈaɪsəðˌɜːm]",
+          "meaning_zh": "等溫線",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "isothermal process",
+          "meaning_zh": "等溫過程"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Temperature remains constant during an isothermal process.",
+          "zh": "等溫過程中溫度保持不變。"
+        }
+      ]
+    }
+  }
+}

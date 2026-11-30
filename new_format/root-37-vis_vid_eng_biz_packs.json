@@ -1,0 +1,315 @@
+{
+  "title": "字根單字 第 37 組（vis / vid）",
+  "active_pack_id": "root_sec_37_vis_vid",
+  "description": "",
+  "words": {
+    "vision": {
+      "word": "vision",
+      "ipa": "[vˈɪʒən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "視力；願景"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "visual",
+          "ipa": "[vˈɪʒuːəl]",
+          "meaning_zh": "視覺的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "long-term vision",
+          "meaning_zh": "長期願景"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The team shares a long-term vision.",
+          "zh": "團隊擁有共同的長期願景。"
+        }
+      ]
+    },
+    "advise": {
+      "word": "advise",
+      "ipa": "[ɐdvˈaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "建議；忠告"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "advice",
+          "ipa": "[ɐdvˈaɪs]",
+          "meaning_zh": "建議",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "advise someone to do something",
+          "meaning_zh": "建議某人做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I advised him to review the code.",
+          "zh": "我建議他審查程式碼。"
+        }
+      ]
+    },
+    "revise": {
+      "word": "revise",
+      "ipa": "[ɹɪvˈaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "修訂；複習"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "revision",
+          "ipa": "[ɹɪvˈɪʒən]",
+          "meaning_zh": "修訂；複習",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "revise a proposal",
+          "meaning_zh": "修訂提案"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please revise the proposal by Friday.",
+          "zh": "請在週五前修訂提案。"
+        }
+      ]
+    },
+    "supervise": {
+      "word": "supervise",
+      "ipa": "[sˈuːpɚvˌaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "監督；管理"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "supervisor",
+          "ipa": "[sˈuːpɚvˌaɪzɚ]",
+          "meaning_zh": "主管",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "supervise a team",
+          "meaning_zh": "監督團隊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She supervises the development team.",
+          "zh": "她管理開發團隊。"
+        }
+      ]
+    },
+    "visible": {
+      "word": "visible",
+      "ipa": "[vˈɪzəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "可見的；明顯的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "visibility",
+          "ipa": "[vˌɪzəbˈɪlɪɾi]",
+          "meaning_zh": "可見度",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "visible improvement",
+          "meaning_zh": "明顯的改善"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The dashboard shows a visible improvement.",
+          "zh": "儀表板顯示出明顯的改善。"
+        }
+      ]
+    },
+    "visit": {
+      "word": "visit",
+      "ipa": "[vˈɪzɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "拜訪；參觀"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "拜訪；參觀"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "visitor",
+          "ipa": "[vˈɪzɪɾɚ]",
+          "meaning_zh": "訪客",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "visit a client",
+          "meaning_zh": "拜訪客戶"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We visited a client yesterday.",
+          "zh": "我們昨天拜訪了一位客戶。"
+        }
+      ]
+    },
+    "video": {
+      "word": "video",
+      "ipa": "[vˈɪdɪoʊ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "影片；視訊"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recording",
+          "ipa": "[ɹɪkˈoːɹdɪŋ]",
+          "meaning_zh": "錄影；錄音",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "video conference",
+          "meaning_zh": "視訊會議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We held a video conference.",
+          "zh": "我們舉行了視訊會議。"
+        }
+      ]
+    },
+    "evidence": {
+      "word": "evidence",
+      "ipa": "[ˈɛvɪdəns]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "證據；跡象"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "證明（正式用法）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evident",
+          "ipa": "[ˈɛvɪdənt]",
+          "meaning_zh": "明顯的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "gather evidence",
+          "meaning_zh": "蒐集證據"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Engineers gathered evidence from the logs.",
+          "zh": "工程師從日誌蒐集證據。"
+        }
+      ]
+    },
+    "evident": {
+      "word": "evident",
+      "ipa": "[ˈɛvɪdənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "明顯的；顯然的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evidently",
+          "ipa": "[ˈɛvɪdəntli]",
+          "meaning_zh": "顯然",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "clearly evident",
+          "meaning_zh": "十分明顯"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The benefits were evident after testing.",
+          "zh": "測試後，效益十分明顯。"
+        }
+      ]
+    },
+    "provide": {
+      "word": "provide",
+      "ipa": "[pɹəvˈaɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提供；供應"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "provider",
+          "ipa": "[pɹəvˈaɪdɚ]",
+          "meaning_zh": "供應商；提供者",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "provide support",
+          "meaning_zh": "提供支援"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The service provides technical support.",
+          "zh": "該服務提供技術支援。"
+        }
+      ]
+    }
+  }
+}

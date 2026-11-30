@@ -1,0 +1,285 @@
+{
+  "title": "字根單字 第 17 組（jur / jud）",
+  "active_pack_id": "root_sec_17_jur_jud",
+  "description": "",
+  "words": {
+    "jury": {
+      "word": "jury",
+      "ipa": "[dʒˈʊɹɹi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "陪審團；評審團"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "juror",
+          "ipa": "[dʒjˈʊɹɚ]",
+          "meaning_zh": "陪審員",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "jury verdict",
+          "meaning_zh": "陪審團裁決"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The jury reached a verdict.",
+          "zh": "陪審團作出了裁決。"
+        }
+      ]
+    },
+    "abjure": {
+      "word": "abjure",
+      "ipa": "[ɐbdʒjˈʊɹ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "正式放棄；發誓放棄"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "abjuration",
+          "ipa": "[ɐbdʒjʊɹˈeɪʃən]",
+          "meaning_zh": "正式放棄",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "abjure violence",
+          "meaning_zh": "正式放棄暴力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The group abjured violence.",
+          "zh": "該團體正式放棄暴力。"
+        }
+      ]
+    },
+    "adjure": {
+      "word": "adjure",
+      "ipa": "[ɐdʒjˈʊɹ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "鄭重懇求；敦促（正式）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "implore",
+          "ipa": "[ɪmplˈoːɹ]",
+          "meaning_zh": "懇求",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adjure someone to act",
+          "meaning_zh": "鄭重敦促某人行動"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She adjured him to tell the truth.",
+          "zh": "她鄭重懇求他說出真相。"
+        }
+      ]
+    },
+    "conjure": {
+      "word": "conjure",
+      "ipa": "[kˈʌndʒɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "變魔術；喚起"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conjurer",
+          "ipa": "[kˈʌndʒjʊɹɚ]",
+          "meaning_zh": "魔術師",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "conjure up memories",
+          "meaning_zh": "喚起回憶"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The song conjured up old memories.",
+          "zh": "這首歌喚起了往日回憶。"
+        }
+      ]
+    },
+    "injure": {
+      "word": "injure",
+      "ipa": "[ˈɪndʒɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "傷害；損害"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "injury",
+          "ipa": "[ˈɪndʒɚɹi]",
+          "meaning_zh": "傷害；受傷",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "seriously injure",
+          "meaning_zh": "嚴重傷害"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The accident injured two workers.",
+          "zh": "這場事故造成兩名工人受傷。"
+        }
+      ]
+    },
+    "perjure": {
+      "word": "perjure",
+      "ipa": "[pˈɜːdʒjʊɹ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使自己作偽證"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "perjury",
+          "ipa": "[pˈɜːdʒɚɹi]",
+          "meaning_zh": "偽證罪",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "perjure oneself",
+          "meaning_zh": "作偽證"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He refused to perjure himself.",
+          "zh": "他拒絕作偽證。"
+        }
+      ]
+    },
+    "judge": {
+      "word": "judge",
+      "ipa": "[dʒˈʌdʒ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "法官；裁判"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "判斷；審判"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "judgment",
+          "ipa": "[dʒˈʌdʒmənt]",
+          "meaning_zh": "判斷；判決",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "judge fairly",
+          "meaning_zh": "公正判斷"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Do not judge people too quickly.",
+          "zh": "不要太快評斷他人。"
+        }
+      ]
+    },
+    "judicial": {
+      "word": "judicial",
+      "ipa": "[dʒuːdˈɪʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "司法的；法院的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "judiciary",
+          "ipa": "[dʒuːdˈɪʃɚɹi]",
+          "meaning_zh": "司法機關",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "judicial review",
+          "meaning_zh": "司法審查"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The decision is subject to judicial review.",
+          "zh": "該決定須接受司法審查。"
+        }
+      ]
+    },
+    "prejudice": {
+      "word": "prejudice",
+      "ipa": "[pɹˈɛdʒuːdˌɪs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "偏見"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "使產生偏見；損害"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prejudiced",
+          "ipa": "[pɹˈɛdʒuːdˌɪst]",
+          "meaning_zh": "有偏見的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "racial prejudice",
+          "meaning_zh": "種族偏見"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We should challenge unfair prejudice.",
+          "zh": "我們應該挑戰不公平的偏見。"
+        }
+      ]
+    }
+  }
+}

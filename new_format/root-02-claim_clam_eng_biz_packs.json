@@ -1,0 +1,259 @@
+{
+  "title": "字根單字 第 02 組（claim / clam）",
+  "active_pack_id": "root_sec_02_claim_clam",
+  "description": "",
+  "words": {
+    "claim": {
+      "word": "claim",
+      "ipa": "[klˈeɪm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "聲稱；主張；索賠"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "主張；索賠要求"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "assert",
+          "ipa": "[ɐsˈɜːt]",
+          "meaning_zh": "聲稱",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "file a claim",
+          "meaning_zh": "提出索賠"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The customer filed a claim for compensation.",
+          "zh": "客戶提出賠償要求。"
+        }
+      ]
+    },
+    "acclaim": {
+      "word": "acclaim",
+      "ipa": "[ɐklˈeɪm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "熱烈讚揚"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "喝采；讚譽"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "praise",
+          "ipa": "[prˈeɪz]",
+          "meaning_zh": "讚揚",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "receive critical acclaim",
+          "meaning_zh": "獲得評論界好評"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The film received widespread acclaim.",
+          "zh": "這部電影廣受好評。"
+        }
+      ]
+    },
+    "declaim": {
+      "word": "declaim",
+      "ipa": "[dᵻklˈeɪm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "慷慨激昂地演說；朗誦"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recite",
+          "ipa": "[rɪsˈaɪt]",
+          "meaning_zh": "朗誦",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "declaim a poem",
+          "meaning_zh": "朗誦詩歌"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He declaimed a poem before the audience.",
+          "zh": "他在觀眾面前朗誦了一首詩。"
+        }
+      ]
+    },
+    "disclaim": {
+      "word": "disclaim",
+      "ipa": "[dɪsklˈeɪm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "否認；拒絕承擔責任"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disclaimer",
+          "ipa": "[dɪsklˈeɪmɚ]",
+          "meaning_zh": "免責聲明",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "disclaim liability",
+          "meaning_zh": "免除責任"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The provider disclaims liability for indirect losses.",
+          "zh": "供應商聲明不承擔間接損失的責任。"
+        }
+      ]
+    },
+    "exclaim": {
+      "word": "exclaim",
+      "ipa": "[ɛksklˈeɪm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "驚呼；大喊"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exclamation",
+          "ipa": "[ɛksklɐmˈeɪʃən]",
+          "meaning_zh": "驚呼",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "exclaim in surprise",
+          "meaning_zh": "驚訝地喊出"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She exclaimed in surprise at the news.",
+          "zh": "她聽到消息後驚呼出聲。"
+        }
+      ]
+    },
+    "proclaim": {
+      "word": "proclaim",
+      "ipa": "[prəklˈeɪm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "宣告；公布"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "proclamation",
+          "ipa": "[prˌɑːklɐmˈeɪʃən]",
+          "meaning_zh": "公告",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "proclaim independence",
+          "meaning_zh": "宣布獨立"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "They proclaimed the opening of the festival.",
+          "zh": "他們宣布節慶活動開幕。"
+        }
+      ]
+    },
+    "reclaim": {
+      "word": "reclaim",
+      "ipa": "[rɪklˈeɪm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "收回；開墾；填海造地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reclamation",
+          "ipa": "[rɪklɐmˈeɪʃən]",
+          "meaning_zh": "開墾；回收",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "reclaim land",
+          "meaning_zh": "開墾土地"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The city plans to reclaim unused land.",
+          "zh": "市府計畫重新利用閒置土地。"
+        }
+      ]
+    },
+    "clamor": {
+      "word": "clamor",
+      "ipa": "[klˈæmɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "喧嘩；強烈要求"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "吵鬧；大聲要求"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "outcry",
+          "ipa": "[ˈaʊtkraɪ]",
+          "meaning_zh": "強烈抗議",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "clamor for change",
+          "meaning_zh": "強烈要求改變"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Residents clamored for better services.",
+          "zh": "居民強烈要求改善服務。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,315 @@
+{
+  "title": "字根單字 第 03 組（cogn / gnos / gnor）",
+  "active_pack_id": "root_sec_03_cogn_gnos_gnor",
+  "description": "",
+  "words": {
+    "recognize": {
+      "word": "recognize",
+      "ipa": "[rˈɛkəɡnˌaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "認出；承認"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recognition",
+          "ipa": "[rˌɛkəɡnˈɪʃən]",
+          "meaning_zh": "辨識；認可",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "recognize a problem",
+          "meaning_zh": "察覺問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We recognized the need for change.",
+          "zh": "我們意識到有改變的必要。"
+        }
+      ]
+    },
+    "cognition": {
+      "word": "cognition",
+      "ipa": "[kɑːɡnˈɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "認知；認識能力"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cognitive",
+          "ipa": "[kˈɑːɡnɪtˌɪv]",
+          "meaning_zh": "認知的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "human cognition",
+          "meaning_zh": "人類認知"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Sleep plays an important role in cognition.",
+          "zh": "睡眠對認知能力很重要。"
+        }
+      ]
+    },
+    "cognizant": {
+      "word": "cognizant",
+      "ipa": "[kˈɑːɡnɪzənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "察覺的；意識到的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "aware",
+          "ipa": "[ɐwˈɛr]",
+          "meaning_zh": "察覺的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be cognizant of risks",
+          "meaning_zh": "意識到風險"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Managers must be cognizant of the risks.",
+          "zh": "主管必須意識到這些風險。"
+        }
+      ]
+    },
+    "incognito": {
+      "word": "incognito",
+      "ipa": "[ɪnkɑːɡnˈiːɾoʊ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "隱姓埋名的"
+        },
+        {
+          "pos": "adverb",
+          "meaning_zh": "隱姓埋名地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "anonymous",
+          "ipa": "[ɐnˈɑːnəməs]",
+          "meaning_zh": "匿名的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "travel incognito",
+          "meaning_zh": "隱姓埋名地旅行"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The actor traveled incognito.",
+          "zh": "那位演員隱姓埋名地旅行。"
+        }
+      ]
+    },
+    "metacognition": {
+      "word": "metacognition",
+      "ipa": "[mˌɛɾəkəɡnˈɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "後設認知"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "metacognitive",
+          "ipa": "[mˌɛɾəkˈɑːɡnɪtˌɪv]",
+          "meaning_zh": "後設認知的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "develop metacognition",
+          "meaning_zh": "培養後設認知"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Metacognition helps learners evaluate their strategies.",
+          "zh": "後設認知幫助學習者評估自己的策略。"
+        }
+      ]
+    },
+    "precognition": {
+      "word": "precognition",
+      "ipa": "[prˌiːkɑːɡnˈɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "預知；預感"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "premonition",
+          "ipa": "[prɪmənˈɪʃən]",
+          "meaning_zh": "預感",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "claim to have precognition",
+          "meaning_zh": "聲稱具有預知能力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The novel explores the idea of precognition.",
+          "zh": "這部小說探討預知的概念。"
+        }
+      ]
+    },
+    "diagnosis": {
+      "word": "diagnosis",
+      "ipa": "[dˌaɪəɡnˈoʊsɪs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "診斷；判斷"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "diagnose",
+          "ipa": "[dˌaɪəɡnˈoʊz]",
+          "meaning_zh": "診斷",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "make a diagnosis",
+          "meaning_zh": "作出診斷"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The doctor confirmed the diagnosis.",
+          "zh": "醫師確認了診斷結果。"
+        }
+      ]
+    },
+    "agnostic": {
+      "word": "agnostic",
+      "ipa": "[æɡnˈɑːstɪk]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "不可知論者"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "不可知論的；不依賴特定平台的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "agnosticism",
+          "ipa": "[æɡnˈɑːstɪsˌɪzəm]",
+          "meaning_zh": "不可知論",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "platform-agnostic software",
+          "meaning_zh": "不依賴特定平台的軟體"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The application is platform-agnostic.",
+          "zh": "這個應用程式不依賴特定平台。"
+        }
+      ]
+    },
+    "ignore": {
+      "word": "ignore",
+      "ipa": "[ɪɡnˈoːr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "忽略；不理睬"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "ignorance",
+          "ipa": "[ˈɪɡnɚrəns]",
+          "meaning_zh": "無知",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "ignore a warning",
+          "meaning_zh": "忽略警告"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Never ignore critical error messages.",
+          "zh": "切勿忽略重大錯誤訊息。"
+        }
+      ]
+    },
+    "prognosis": {
+      "word": "prognosis",
+      "ipa": "[prɑːɡnˈoʊsɪs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "預後；預測"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "forecast",
+          "ipa": "[fˈɔːrkæst]",
+          "meaning_zh": "預測",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a favorable prognosis",
+          "meaning_zh": "良好的預後"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The patient has a favorable prognosis.",
+          "zh": "這名病人的預後良好。"
+        }
+      ]
+    }
+  }
+}

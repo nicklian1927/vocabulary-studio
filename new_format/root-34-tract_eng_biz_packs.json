@@ -1,0 +1,323 @@
+{
+  "title": "字根單字 第 34 組（tract）",
+  "active_pack_id": "root_sec_34_tract",
+  "description": "",
+  "words": {
+    "tractor": {
+      "word": "tractor",
+      "ipa": "[tɹˈæktɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "曳引機；拖拉機"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "traction",
+          "ipa": "[tɹˈækʃən]",
+          "meaning_zh": "牽引力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "farm tractor",
+          "meaning_zh": "農用曳引機"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The farmer drives a tractor.",
+          "zh": "農夫駕駛曳引機。"
+        }
+      ]
+    },
+    "abstract": {
+      "word": "abstract",
+      "ipa": "[ˈæbstrækt] (noun/adjective); [æbˈstrækt] (verb)",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "抽象的"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "摘要"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "提取；抽離"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "abstraction",
+          "ipa": "[ɐbstɹˈækʃən]",
+          "meaning_zh": "抽象概念",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "abstract concept",
+          "meaning_zh": "抽象概念"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The interface hides abstract implementation details.",
+          "zh": "該介面隱藏了抽象的實作細節。"
+        }
+      ]
+    },
+    "attract": {
+      "word": "attract",
+      "ipa": "[ɐtɹˈækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "吸引；引起"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "attraction",
+          "ipa": "[ɐtɹˈækʃən]",
+          "meaning_zh": "吸引力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "attract customers",
+          "meaning_zh": "吸引客戶"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The campaign attracted new customers.",
+          "zh": "活動吸引了新客戶。"
+        }
+      ]
+    },
+    "contract": {
+      "word": "contract",
+      "ipa": "[ˈkɑntrækt] (noun); [kənˈtrækt] (verb)",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "合約"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "收縮；締約；感染"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "contractual",
+          "ipa": "[kəntɹˈæktʃuːəl]",
+          "meaning_zh": "合約上的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "sign a contract",
+          "meaning_zh": "簽署合約"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Both parties signed the contract.",
+          "zh": "雙方簽署了合約。"
+        }
+      ]
+    },
+    "distract": {
+      "word": "distract",
+      "ipa": "[dɪstɹˈækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使分心"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "distraction",
+          "ipa": "[dɪstɹˈækʃən]",
+          "meaning_zh": "使人分心的事物",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "distract someone from work",
+          "meaning_zh": "使某人工作分心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Notifications distract me from work.",
+          "zh": "通知使我工作分心。"
+        }
+      ]
+    },
+    "extract": {
+      "word": "extract",
+      "ipa": "[ˈɛkstrækt] (noun); [ɪkˈstrækt] (verb)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提取；萃取"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "萃取物；摘錄"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "extraction",
+          "ipa": "[ɛkstɹˈækʃən]",
+          "meaning_zh": "提取",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "extract data",
+          "meaning_zh": "擷取資料"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The script extracts data from logs.",
+          "zh": "腳本從日誌擷取資料。"
+        }
+      ]
+    },
+    "protract": {
+      "word": "protract",
+      "ipa": "[pɹətɹˈækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "延長；拖延"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "protracted",
+          "ipa": "[pɹətɹˈæktᵻd]",
+          "meaning_zh": "拖延的；持久的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "protract negotiations",
+          "meaning_zh": "延長談判"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The dispute protracted the negotiations.",
+          "zh": "爭議延長了談判。"
+        }
+      ]
+    },
+    "retract": {
+      "word": "retract",
+      "ipa": "[ɹɪtɹˈækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "縮回；撤回"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "retraction",
+          "ipa": "[ɹɪtɹˈækʃən]",
+          "meaning_zh": "撤回",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "retract a statement",
+          "meaning_zh": "撤回聲明"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company retracted its statement.",
+          "zh": "公司撤回了聲明。"
+        }
+      ]
+    },
+    "subtract": {
+      "word": "subtract",
+      "ipa": "[sʌbtɹˈækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "減去；扣除"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "subtraction",
+          "ipa": "[sʌbtɹˈækʃən]",
+          "meaning_zh": "減法",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "subtract A from B",
+          "meaning_zh": "從 B 減去 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Subtract the discount from the total.",
+          "zh": "從總額扣除折扣。"
+        }
+      ]
+    },
+    "traction": {
+      "word": "traction",
+      "ipa": "[tɹˈækʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "牽引力；抓地力；進展"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "tractor",
+          "ipa": "[tɹˈæktɚ]",
+          "meaning_zh": "曳引機",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "gain traction",
+          "meaning_zh": "逐漸受到支持；取得進展"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The new product is gaining traction.",
+          "zh": "新產品正逐漸受到市場支持。"
+        }
+      ]
+    }
+  }
+}

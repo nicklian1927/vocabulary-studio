@@ -1,0 +1,251 @@
+{
+  "title": "字根單字 第 08 組（divid / divis）",
+  "active_pack_id": "root_sec_08_divid_divis",
+  "description": "",
+  "words": {
+    "divide": {
+      "word": "divide",
+      "ipa": "[dɪvˈaɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "分開；劃分；除以"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "division",
+          "ipa": "[dɪvˈɪʒən]",
+          "meaning_zh": "劃分；部門",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "divide tasks among members",
+          "meaning_zh": "在成員之間分配任務"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We divided the tasks among three engineers.",
+          "zh": "我們將任務分配給三位工程師。"
+        }
+      ]
+    },
+    "dividend": {
+      "word": "dividend",
+      "ipa": "[dˈɪvɪdˌɛnd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "紅利；股息；被除數"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "shareholder",
+          "ipa": "[ʃˈɛrhoʊldɚ]",
+          "meaning_zh": "股東",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pay a dividend",
+          "meaning_zh": "支付股息"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company paid a dividend to shareholders.",
+          "zh": "公司向股東支付了股息。"
+        }
+      ]
+    },
+    "individual": {
+      "word": "individual",
+      "ipa": "[ˌɪndɪvˈɪdʒuːəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "個人；個體"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "個別的；個人的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "individually",
+          "ipa": "[ˌɪndɪvˈɪdʒuːəli]",
+          "meaning_zh": "個別地",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "individual needs",
+          "meaning_zh": "個別需求"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The system adapts to individual needs.",
+          "zh": "系統會配合個別需求。"
+        }
+      ]
+    },
+    "subdivide": {
+      "word": "subdivide",
+      "ipa": "[sˌʌbdɪvˈaɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "細分；再分"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "subdivision",
+          "ipa": "[sˌʌbdɪvˈɪʒən]",
+          "meaning_zh": "細分；分區",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "subdivide a task",
+          "meaning_zh": "細分任務"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We subdivided the project into smaller tasks.",
+          "zh": "我們將專案細分成較小的任務。"
+        }
+      ]
+    },
+    "division": {
+      "word": "division",
+      "ipa": "[dɪvˈɪʒən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "部門；除法；劃分"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "divide",
+          "ipa": "[dɪvˈaɪd]",
+          "meaning_zh": "劃分",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "sales division",
+          "meaning_zh": "銷售部門"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She works in the sales division.",
+          "zh": "她在銷售部門工作。"
+        }
+      ]
+    },
+    "divisible": {
+      "word": "divisible",
+      "ipa": "[dɪvˈɪzəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "可分開的；可整除的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "divisibility",
+          "ipa": "[dɪvˌɪzəbˈɪlɪɾi]",
+          "meaning_zh": "可整除性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "divisible by ten",
+          "meaning_zh": "可被十整除"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "One hundred is divisible by ten.",
+          "zh": "一百可以被十整除。"
+        }
+      ]
+    },
+    "indivisible": {
+      "word": "indivisible",
+      "ipa": "[ˌɪndɪvˈɪzəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "不可分割的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inseparable",
+          "ipa": "[ɪnsˈɛpɚrəbəl]",
+          "meaning_zh": "不可分離的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an indivisible unit",
+          "meaning_zh": "不可分割的單位"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The operation is treated as an indivisible unit.",
+          "zh": "該操作被視為不可分割的單位。"
+        }
+      ]
+    },
+    "divisive": {
+      "word": "divisive",
+      "ipa": "[dɪvˈaɪsɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "引起分歧的；造成分裂的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "polarizing",
+          "ipa": "[pˈoʊlɚrˌaɪzɪŋ]",
+          "meaning_zh": "造成兩極分化的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a divisive issue",
+          "meaning_zh": "引起分歧的議題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The proposal became a divisive issue.",
+          "zh": "這項提案成了引起分歧的議題。"
+        }
+      ]
+    }
+  }
+}

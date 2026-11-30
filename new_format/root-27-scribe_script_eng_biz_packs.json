@@ -1,0 +1,319 @@
+{
+  "title": "字根單字 第 27 組（scribe / script）",
+  "active_pack_id": "root_sec_27_scribe_script",
+  "description": "",
+  "words": {
+    "scribe": {
+      "word": "scribe",
+      "ipa": "[skɹˈaɪb]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "抄寫員；書記"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "刻寫"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "scribal",
+          "ipa": "[skɹˈɪbəl]",
+          "meaning_zh": "抄寫員的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "medieval scribe",
+          "meaning_zh": "中世紀抄寫員"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A scribe copied the manuscript.",
+          "zh": "一位抄寫員抄錄了手稿。"
+        }
+      ]
+    },
+    "describe": {
+      "word": "describe",
+      "ipa": "[dɪskɹˈaɪb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "描述；形容"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "description",
+          "ipa": "[dɪskɹˈɪpʃən]",
+          "meaning_zh": "描述",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "describe a problem",
+          "meaning_zh": "描述問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Can you describe the problem in detail?",
+          "zh": "你能詳細描述這個問題嗎？"
+        }
+      ]
+    },
+    "inscribe": {
+      "word": "inscribe",
+      "ipa": "[ɪnskɹˈaɪb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "題寫；銘刻"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inscription",
+          "ipa": "[ɪnskɹˈɪpʃən]",
+          "meaning_zh": "銘文",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "inscribe a name",
+          "meaning_zh": "刻上名字"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "They inscribed her name on the trophy.",
+          "zh": "他們將她的名字刻在獎盃上。"
+        }
+      ]
+    },
+    "prescribe": {
+      "word": "prescribe",
+      "ipa": "[pɹɪskɹˈaɪb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "開處方；規定"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prescription",
+          "ipa": "[pɹɪskɹˈɪpʃən]",
+          "meaning_zh": "處方；規定",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "prescribe medication",
+          "meaning_zh": "開立藥物處方"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The doctor prescribed medication.",
+          "zh": "醫師開立了藥物處方。"
+        }
+      ]
+    },
+    "scribble": {
+      "word": "scribble",
+      "ipa": "[skɹˈɪbəl]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "潦草書寫；塗鴉"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "潦草字跡"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "doodle",
+          "ipa": "[dˈuːdəl]",
+          "meaning_zh": "塗鴉",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "scribble a note",
+          "meaning_zh": "草草寫下便條"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She scribbled a note before leaving.",
+          "zh": "她離開前草草寫了一張便條。"
+        }
+      ]
+    },
+    "subscribe": {
+      "word": "subscribe",
+      "ipa": "[səbskɹˈaɪb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "訂閱；認同"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "subscription",
+          "ipa": "[sʌbskɹˈɪpʃən]",
+          "meaning_zh": "訂閱",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "subscribe to a service",
+          "meaning_zh": "訂閱服務"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Users can subscribe to the newsletter.",
+          "zh": "使用者可以訂閱電子報。"
+        }
+      ]
+    },
+    "transcribe": {
+      "word": "transcribe",
+      "ipa": "[tɹænskɹˈaɪb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "轉錄；抄寫"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transcription",
+          "ipa": "[tɹænskɹˈɪpʃən]",
+          "meaning_zh": "轉錄",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "transcribe an interview",
+          "meaning_zh": "轉錄訪談"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We transcribed the recorded interview.",
+          "zh": "我們將訪談錄音轉錄成文字。"
+        }
+      ]
+    },
+    "script": {
+      "word": "script",
+      "ipa": "[skɹˈɪpt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "劇本；腳本"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "撰寫腳本"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "scripting",
+          "ipa": "[skɹˈɪptɪŋ]",
+          "meaning_zh": "腳本撰寫",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "run a script",
+          "meaning_zh": "執行腳本"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I wrote a script to automate testing.",
+          "zh": "我撰寫了一個腳本來自動化測試。"
+        }
+      ]
+    },
+    "manuscript": {
+      "word": "manuscript",
+      "ipa": "[mˈænjuːskɹˌɪpt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "手稿；原稿"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "draft",
+          "ipa": "[dɹˈæft]",
+          "meaning_zh": "草稿",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "submit a manuscript",
+          "meaning_zh": "提交原稿"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The author submitted her manuscript.",
+          "zh": "作者提交了她的原稿。"
+        }
+      ]
+    },
+    "postscript": {
+      "word": "postscript",
+      "ipa": "[pˈoʊstskɹɪpt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "附言；補記"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "afterthought",
+          "ipa": "[ˈæftɚθˌɔːt]",
+          "meaning_zh": "事後想到的補充",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "add a postscript",
+          "meaning_zh": "加上附言"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He added a postscript to the letter.",
+          "zh": "他在信末加上附言。"
+        }
+      ]
+    }
+  }
+}

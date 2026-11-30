@@ -1,0 +1,255 @@
+{
+  "title": "字根單字 第 24 組（press）",
+  "active_pack_id": "root_sec_24_press",
+  "description": "",
+  "words": {
+    "press": {
+      "word": "press",
+      "ipa": "[pɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "按壓；催促"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "新聞界；印刷機"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pressure",
+          "ipa": "[pɹˈɛʃɚ]",
+          "meaning_zh": "壓力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "press a button",
+          "meaning_zh": "按下按鈕"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Press the button to continue.",
+          "zh": "按下按鈕以繼續。"
+        }
+      ]
+    },
+    "impress": {
+      "word": "impress",
+      "ipa": "[ɪmpɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使印象深刻；壓印"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "impression",
+          "ipa": "[ɪmpɹˈɛʃən]",
+          "meaning_zh": "印象",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "impress a client",
+          "meaning_zh": "讓客戶留下深刻印象"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Her presentation impressed the client.",
+          "zh": "她的簡報讓客戶印象深刻。"
+        }
+      ]
+    },
+    "express": {
+      "word": "express",
+      "ipa": "[ɛkspɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "表達"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "快速的；明確的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "expression",
+          "ipa": "[ɛkspɹˈɛʃən]",
+          "meaning_zh": "表達；表達式",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "express concern",
+          "meaning_zh": "表達疑慮"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The manager expressed concern about the deadline.",
+          "zh": "經理對截止日期表達疑慮。"
+        }
+      ]
+    },
+    "compress": {
+      "word": "compress",
+      "ipa": "[kəmpɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "壓縮；濃縮"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "compression",
+          "ipa": "[kəmpɹˈɛʃən]",
+          "meaning_zh": "壓縮",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "compress a file",
+          "meaning_zh": "壓縮檔案"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We compressed the log files.",
+          "zh": "我們壓縮了日誌檔案。"
+        }
+      ]
+    },
+    "depress": {
+      "word": "depress",
+      "ipa": "[dɪpɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使沮喪；壓低"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "depression",
+          "ipa": "[dɪpɹˈɛʃən]",
+          "meaning_zh": "低迷；沮喪",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "depress demand",
+          "meaning_zh": "壓低需求"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Higher prices may depress demand.",
+          "zh": "較高的價格可能壓低需求。"
+        }
+      ]
+    },
+    "suppress": {
+      "word": "suppress",
+      "ipa": "[səpɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "抑制；鎮壓；隱瞞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "suppression",
+          "ipa": "[səpɹˈɛʃən]",
+          "meaning_zh": "抑制",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "suppress warnings",
+          "meaning_zh": "抑制警告"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Do not suppress important warnings.",
+          "zh": "不要抑制重要警告。"
+        }
+      ]
+    },
+    "repress": {
+      "word": "repress",
+      "ipa": "[ɹɪpɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "壓抑；克制；鎮壓"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "repression",
+          "ipa": "[ɹɪpɹˈɛʃən]",
+          "meaning_zh": "壓抑；鎮壓",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "repress emotions",
+          "meaning_zh": "壓抑情緒"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He tried to repress his anger.",
+          "zh": "他試著壓抑怒氣。"
+        }
+      ]
+    },
+    "oppress": {
+      "word": "oppress",
+      "ipa": "[əpɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "壓迫；使苦惱"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "oppression",
+          "ipa": "[əpɹˈɛʃən]",
+          "meaning_zh": "壓迫",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "oppress minorities",
+          "meaning_zh": "壓迫少數群體"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Unjust laws can oppress minorities.",
+          "zh": "不公正的法律可能壓迫少數群體。"
+        }
+      ]
+    }
+  }
+}

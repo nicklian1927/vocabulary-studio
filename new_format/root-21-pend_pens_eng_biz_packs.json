@@ -1,0 +1,311 @@
+{
+  "title": "字根單字 第 21 組（pend / pens）",
+  "active_pack_id": "root_sec_21_pend_pens",
+  "description": "",
+  "words": {
+    "pending": {
+      "word": "pending",
+      "ipa": "[pˈɛndɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "待決的；尚未處理的"
+        },
+        {
+          "pos": "preposition",
+          "meaning_zh": "等待…期間"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pendency",
+          "ipa": "[pˈɛndənsi]",
+          "meaning_zh": "待決狀態",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pending approval",
+          "meaning_zh": "等待核准"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The request is still pending.",
+          "zh": "該請求仍待處理。"
+        }
+      ]
+    },
+    "append": {
+      "word": "append",
+      "ipa": "[ɐpˈɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "附加；增補"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "appendix",
+          "ipa": "[ɐpˈɛndɪks]",
+          "meaning_zh": "附錄",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "append a file",
+          "meaning_zh": "附加檔案"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Append the results to the report.",
+          "zh": "將結果附加到報告中。"
+        }
+      ]
+    },
+    "depend": {
+      "word": "depend",
+      "ipa": "[dɪpˈɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "依賴；取決於"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dependent",
+          "ipa": "[dɪpˈɛndənt]",
+          "meaning_zh": "依賴的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "depend on",
+          "meaning_zh": "取決於"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The outcome depends on demand.",
+          "zh": "結果取決於需求。"
+        }
+      ]
+    },
+    "expend": {
+      "word": "expend",
+      "ipa": "[ɛkspˈɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "花費；消耗"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "expenditure",
+          "ipa": "[ɛkspˈɛndɪtʃɚ]",
+          "meaning_zh": "支出",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "expend resources",
+          "meaning_zh": "耗費資源"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We expended considerable effort on testing.",
+          "zh": "我們投入了大量心力進行測試。"
+        }
+      ]
+    },
+    "pendant": {
+      "word": "pendant",
+      "ipa": "[pˈɛndənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "吊飾；項鍊墜"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "necklace",
+          "ipa": "[nˈɛkləs]",
+          "meaning_zh": "項鍊",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "silver pendant",
+          "meaning_zh": "銀製吊墜"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She wore a silver pendant.",
+          "zh": "她戴著銀製吊墜。"
+        }
+      ]
+    },
+    "suspend": {
+      "word": "suspend",
+      "ipa": "[səspˈɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "暫停；停職；懸掛"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "suspension",
+          "ipa": "[səspˈɛnʃən]",
+          "meaning_zh": "暫停；停職",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "suspend operations",
+          "meaning_zh": "暫停營運"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We suspended the deployment.",
+          "zh": "我們暫停了部署。"
+        }
+      ]
+    },
+    "spend": {
+      "word": "spend",
+      "ipa": "[spˈɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "花費；度過"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "spending",
+          "ipa": "[spˈɛndɪŋ]",
+          "meaning_zh": "支出",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "spend time on",
+          "meaning_zh": "花時間在…上"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We spent two hours debugging.",
+          "zh": "我們花了兩小時除錯。"
+        }
+      ]
+    },
+    "compensate": {
+      "word": "compensate",
+      "ipa": "[kˈɑːmpənsˌeɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "補償；賠償"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "compensation",
+          "ipa": "[kˌɑːmpənsˈeɪʃən]",
+          "meaning_zh": "補償；薪酬",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "compensate for losses",
+          "meaning_zh": "補償損失"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company compensated customers for the delay.",
+          "zh": "公司因延誤而補償客戶。"
+        }
+      ]
+    },
+    "dispense": {
+      "word": "dispense",
+      "ipa": "[dɪspˈɛns]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "分發；配藥"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dispenser",
+          "ipa": "[dɪspˈɛnsɚ]",
+          "meaning_zh": "分配器",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "dispense medication",
+          "meaning_zh": "配發藥物"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The pharmacist dispenses medication.",
+          "zh": "藥師配發藥物。"
+        }
+      ]
+    },
+    "pension": {
+      "word": "pension",
+      "ipa": "[pˈɛnʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "退休金；養老金"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pensioner",
+          "ipa": "[pˈɛnʃənɚ]",
+          "meaning_zh": "領取退休金者",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pension plan",
+          "meaning_zh": "退休金計畫"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She contributes to a pension plan.",
+          "zh": "她定期提撥退休金。"
+        }
+      ]
+    }
+  }
+}

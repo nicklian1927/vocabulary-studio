@@ -1,0 +1,319 @@
+{
+  "title": "字根單字 第 36 組（vert / vers）",
+  "active_pack_id": "root_sec_36_vert_vers",
+  "description": "",
+  "words": {
+    "convert": {
+      "word": "convert",
+      "ipa": "[kənˈvɝt] (verb); [ˈkɑnvɝt] (noun)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "轉換；改變信仰"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "改變信仰者"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conversion",
+          "ipa": "[kənvˈɜːʒən]",
+          "meaning_zh": "轉換",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "convert A into B",
+          "meaning_zh": "將 A 轉換成 B"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Convert the file into JSON format.",
+          "zh": "將檔案轉換成 JSON 格式。"
+        }
+      ]
+    },
+    "divert": {
+      "word": "divert",
+      "ipa": "[daɪvˈɜːt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使轉向；轉移"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "diversion",
+          "ipa": "[daɪvˈɜːʒən]",
+          "meaning_zh": "轉向；轉移",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "divert traffic",
+          "meaning_zh": "分流交通或流量"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We diverted traffic to another server.",
+          "zh": "我們將流量轉移至另一台伺服器。"
+        }
+      ]
+    },
+    "invert": {
+      "word": "invert",
+      "ipa": "[ɪnvˈɜːt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "倒置；反轉"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inversion",
+          "ipa": "[ɪnvˈɜːʒən]",
+          "meaning_zh": "反轉；倒裝",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "invert the order",
+          "meaning_zh": "反轉順序"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Invert the order of the elements.",
+          "zh": "反轉元素的順序。"
+        }
+      ]
+    },
+    "revert": {
+      "word": "revert",
+      "ipa": "[ɹɪvˈɜːt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "恢復；回復"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reversion",
+          "ipa": "[ɹɪvˈɜːʒən]",
+          "meaning_zh": "恢復",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "revert to a previous version",
+          "meaning_zh": "恢復至先前版本"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We reverted to the previous version.",
+          "zh": "我們恢復至先前的版本。"
+        }
+      ]
+    },
+    "advertise": {
+      "word": "advertise",
+      "ipa": "[ˈædvɚtˌaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "刊登廣告；宣傳"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "advertisement",
+          "ipa": "[ˌædvɚtˈaɪzmənt]",
+          "meaning_zh": "廣告",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "advertise a product",
+          "meaning_zh": "宣傳產品"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "They advertise their products online.",
+          "zh": "他們在網路上宣傳產品。"
+        }
+      ]
+    },
+    "versatile": {
+      "word": "versatile",
+      "ipa": "[vˈɜːsətˌaɪl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "多才多藝的；多用途的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "versatility",
+          "ipa": "[vˌɜːsətˈɪlɪɾi]",
+          "meaning_zh": "多用途性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "versatile tool",
+          "meaning_zh": "多用途工具"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Python is a versatile programming language.",
+          "zh": "Python 是一種用途廣泛的程式語言。"
+        }
+      ]
+    },
+    "version": {
+      "word": "version",
+      "ipa": "[vˈɜːʒən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "版本；說法"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "revision",
+          "ipa": "[ɹɪvˈɪʒən]",
+          "meaning_zh": "修訂",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "latest version",
+          "meaning_zh": "最新版本"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Install the latest version of the software.",
+          "zh": "安裝軟體的最新版本。"
+        }
+      ]
+    },
+    "adverse": {
+      "word": "adverse",
+      "ipa": "[ædvˈɜːs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "不利的；有害的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "adversity",
+          "ipa": "[ædvˈɚsɪɾi]",
+          "meaning_zh": "逆境",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adverse effects",
+          "meaning_zh": "不良影響"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The change had adverse effects on performance.",
+          "zh": "這項變更對效能造成不良影響。"
+        }
+      ]
+    },
+    "reverse": {
+      "word": "reverse",
+      "ipa": "[ɹɪvˈɜːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "反轉；撤銷"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "相反面"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "相反的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reversal",
+          "ipa": "[ɹɪvˈɜːsəl]",
+          "meaning_zh": "逆轉；撤銷",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "reverse a decision",
+          "meaning_zh": "撤銷決定"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The manager reversed the decision.",
+          "zh": "經理撤銷了該決定。"
+        }
+      ]
+    },
+    "universe": {
+      "word": "universe",
+      "ipa": "[jˈuːnɪvˌɜːs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "宇宙；整體領域"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "universal",
+          "ipa": "[jˌuːnɪvˈɜːsəl]",
+          "meaning_zh": "普遍的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "observable universe",
+          "meaning_zh": "可觀測宇宙"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Scientists study the observable universe.",
+          "zh": "科學家研究可觀測宇宙。"
+        }
+      ]
+    }
+  }
+}

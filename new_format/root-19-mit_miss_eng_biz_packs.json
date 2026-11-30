@@ -1,0 +1,375 @@
+{
+  "title": "字根單字 第 19 組（mit / miss）",
+  "active_pack_id": "root_sec_19_mit_miss",
+  "description": "",
+  "words": {
+    "admit": {
+      "word": "admit",
+      "ipa": "[ɐdmˈɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "承認；准許進入"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "admission",
+          "ipa": "[ɐdmˈɪʃən]",
+          "meaning_zh": "承認；入場許可",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "admit a mistake",
+          "meaning_zh": "承認錯誤"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He admitted his mistake.",
+          "zh": "他承認了自己的錯誤。"
+        }
+      ]
+    },
+    "commit": {
+      "word": "commit",
+      "ipa": "[kəmˈɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "承諾；犯下；投入"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "commitment",
+          "ipa": "[kəmˈɪtmənt]",
+          "meaning_zh": "承諾；投入",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "commit to a plan",
+          "meaning_zh": "承諾執行計畫"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We committed to improving quality.",
+          "zh": "我們承諾改善品質。"
+        }
+      ]
+    },
+    "emit": {
+      "word": "emit",
+      "ipa": "[ɪmˈɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "發出；散發；排放"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "emission",
+          "ipa": "[ɪmˈɪʃən]",
+          "meaning_zh": "排放；發射",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "emit a signal",
+          "meaning_zh": "發出訊號"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The device emits a warning signal.",
+          "zh": "裝置發出警告訊號。"
+        }
+      ]
+    },
+    "intermittent": {
+      "word": "intermittent",
+      "ipa": "[ˌɪntɚmˈɪtənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "間歇的；斷斷續續的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "intermittently",
+          "ipa": "[ˌɪntɚmˈɪtəntli]",
+          "meaning_zh": "間歇地",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "intermittent failures",
+          "meaning_zh": "間歇性故障"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We detected intermittent network failures.",
+          "zh": "我們偵測到間歇性的網路故障。"
+        }
+      ]
+    },
+    "omit": {
+      "word": "omit",
+      "ipa": "[oʊmˈɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "省略；遺漏"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "omission",
+          "ipa": "[oʊmˈɪʃən]",
+          "meaning_zh": "省略；遺漏",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "omit unnecessary details",
+          "meaning_zh": "省略不必要的細節"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please omit unnecessary details.",
+          "zh": "請省略不必要的細節。"
+        }
+      ]
+    },
+    "permit": {
+      "word": "permit",
+      "ipa": "[ˈpɜrmɪt] (noun); [pərˈmɪt] (verb)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "允許；核准"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "許可證"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "permission",
+          "ipa": "[pɚmˈɪʃən]",
+          "meaning_zh": "許可",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "work permit",
+          "meaning_zh": "工作許可證"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The policy permits remote work.",
+          "zh": "這項政策允許遠端工作。"
+        }
+      ]
+    },
+    "remit": {
+      "word": "remit",
+      "ipa": "[ˈrimɪt] (noun); [rɪˈmɪt] (verb)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "匯款；免除"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "職責範圍"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "remittance",
+          "ipa": "[ɹɪmˈɪtəns]",
+          "meaning_zh": "匯款",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "remit payment",
+          "meaning_zh": "匯付款項"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please remit payment by Friday.",
+          "zh": "請在星期五前匯付款項。"
+        }
+      ]
+    },
+    "submit": {
+      "word": "submit",
+      "ipa": "[səbmˈɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提交；屈服"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "submission",
+          "ipa": "[səbmˈɪʃən]",
+          "meaning_zh": "提交；屈服",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "submit a report",
+          "meaning_zh": "提交報告"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please submit the report by Monday.",
+          "zh": "請在星期一前提交報告。"
+        }
+      ]
+    },
+    "transmit": {
+      "word": "transmit",
+      "ipa": "[tɹænsmˈɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "傳播；傳送"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transmission",
+          "ipa": "[tɹænsmˈɪʃən]",
+          "meaning_zh": "傳輸；傳播",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "transmit data",
+          "meaning_zh": "傳輸資料"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The sensor transmits data wirelessly.",
+          "zh": "感測器以無線方式傳輸資料。"
+        }
+      ]
+    },
+    "dismiss": {
+      "word": "dismiss",
+      "ipa": "[dɪsmˈɪs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "解僱；解散；駁回"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dismissal",
+          "ipa": "[dɪsmˈɪsəl]",
+          "meaning_zh": "解僱；駁回",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "dismiss a claim",
+          "meaning_zh": "駁回主張"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The court dismissed the claim.",
+          "zh": "法院駁回了該主張。"
+        }
+      ]
+    },
+    "missile": {
+      "word": "missile",
+      "ipa": "[mˈɪsəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "飛彈；投射物"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "projectile",
+          "ipa": "[pɹədʒˈɛktəl]",
+          "meaning_zh": "投射物",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "missile defense",
+          "meaning_zh": "飛彈防禦"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The museum displays a retired missile.",
+          "zh": "博物館展示了一枚退役飛彈。"
+        }
+      ]
+    },
+    "mission": {
+      "word": "mission",
+      "ipa": "[mˈɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "任務；使命"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "objective",
+          "ipa": "[ɑːbdʒˈɛktɪv]",
+          "meaning_zh": "目標",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "mission statement",
+          "meaning_zh": "使命宣言"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our mission is to improve reliability.",
+          "zh": "我們的使命是提升可靠性。"
+        }
+      ]
+    }
+  }
+}

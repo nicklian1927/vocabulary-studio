@@ -1,0 +1,229 @@
+{
+  "title": "字根單字 第 14 組（gram）",
+  "active_pack_id": "root_sec_14_gram",
+  "description": "",
+  "words": {
+    "grammar": {
+      "word": "grammar",
+      "ipa": "[ɡɹˈæmɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "文法；語法"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "grammatical",
+          "ipa": "[ɡɹɐmˈæɾɪkəl]",
+          "meaning_zh": "文法的；合乎文法的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "grammar rules",
+          "meaning_zh": "文法規則"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We practiced basic grammar rules.",
+          "zh": "我們練習了基本文法規則。"
+        }
+      ]
+    },
+    "anagram": {
+      "word": "anagram",
+      "ipa": "[ˈænɐɡɹˌæm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "變位詞；字母重組詞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "rearrange",
+          "ipa": "[ɹˌiːɚɹˈeɪndʒ]",
+          "meaning_zh": "重新排列",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "solve an anagram",
+          "meaning_zh": "解開變位詞"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Listen is an anagram of silent.",
+          "zh": "Listen 是 silent 的字母重組詞。"
+        }
+      ]
+    },
+    "diagram": {
+      "word": "diagram",
+      "ipa": "[dˈaɪəɡɹˌæm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "圖表；示意圖"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "用圖表示"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "illustration",
+          "ipa": "[ˌɪləstɹˈeɪʃən]",
+          "meaning_zh": "插圖；圖解",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "draw a diagram",
+          "meaning_zh": "繪製示意圖"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The engineer drew a system diagram.",
+          "zh": "工程師繪製了一張系統示意圖。"
+        }
+      ]
+    },
+    "epigram": {
+      "word": "epigram",
+      "ipa": "[ˈɛpɪɡɹˌæm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "警句；詼諧短詩"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "aphorism",
+          "ipa": "[ˈæfɚɹˌɪzəm]",
+          "meaning_zh": "格言",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "witty epigram",
+          "meaning_zh": "詼諧警句"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The writer ended with a witty epigram.",
+          "zh": "作家以一句詼諧的警句作結。"
+        }
+      ]
+    },
+    "monogram": {
+      "word": "monogram",
+      "ipa": "[mˈɑːnoʊɡɹˌæm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "字母組合圖案"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "加上字母組合圖案"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "initial",
+          "ipa": "[ɪnˈɪʃəl]",
+          "meaning_zh": "姓名首字母",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "embroidered monogram",
+          "meaning_zh": "刺繡字母圖案"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The bag has an embroidered monogram.",
+          "zh": "包包上有刺繡字母圖案。"
+        }
+      ]
+    },
+    "program": {
+      "word": "program",
+      "ipa": "[pɹˈoʊɡɹæm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "節目；計畫；程式"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "撰寫程式；安排"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "programming",
+          "ipa": "[pɹˈoʊɡɹæmɪŋ]",
+          "meaning_zh": "程式設計",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "run a program",
+          "meaning_zh": "執行程式"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We wrote a program to process data.",
+          "zh": "我們撰寫了處理資料的程式。"
+        }
+      ]
+    },
+    "telegram": {
+      "word": "telegram",
+      "ipa": "[tˈɛlɪɡɹˌæm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "電報"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "telegraph",
+          "ipa": "[tˈɛlɪɡɹˌæf]",
+          "meaning_zh": "電報機；電報系統",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "send a telegram",
+          "meaning_zh": "發送電報"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She sent a telegram to her family.",
+          "zh": "她寄了一封電報給家人。"
+        }
+      ]
+    }
+  }
+}

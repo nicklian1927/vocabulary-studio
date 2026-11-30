@@ -1,0 +1,289 @@
+{
+  "title": "字根單字 第 04 組（cor / cord / cour / cardi）",
+  "active_pack_id": "root_sec_04_cor_cord_cour_cardi",
+  "description": "",
+  "words": {
+    "core": {
+      "word": "core",
+      "ipa": "[kˈoːr]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "核心；中心"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "核心的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "central",
+          "ipa": "[sˈɛntrəl]",
+          "meaning_zh": "核心的；中心的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "core functionality",
+          "meaning_zh": "核心功能"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We tested the core functionality first.",
+          "zh": "我們先測試了核心功能。"
+        }
+      ]
+    },
+    "accord": {
+      "word": "accord",
+      "ipa": "[ɐkˈoːrd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "一致；協議"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "給予；符合"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "accordance",
+          "ipa": "[ɐkˈoːrdəns]",
+          "meaning_zh": "一致；符合",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "in accordance with",
+          "meaning_zh": "依照"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The two countries signed a trade accord.",
+          "zh": "兩國簽署了貿易協議。"
+        }
+      ]
+    },
+    "concord": {
+      "word": "concord",
+      "ipa": "[kənkˈoːrd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "和諧；一致"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "harmony",
+          "ipa": "[hˈɑːrməni]",
+          "meaning_zh": "和諧",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "live in concord",
+          "meaning_zh": "和睦共處"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The communities lived in concord.",
+          "zh": "這些社區和睦共處。"
+        }
+      ]
+    },
+    "cordial": {
+      "word": "cordial",
+      "ipa": "[kˈɔːrdʒəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "熱情的；誠懇的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cordially",
+          "ipa": "[kˈɔːrdʒəli]",
+          "meaning_zh": "誠摯地",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a cordial relationship",
+          "meaning_zh": "友好關係"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We maintain a cordial relationship with our clients.",
+          "zh": "我們與客戶維持友好的關係。"
+        }
+      ]
+    },
+    "discord": {
+      "word": "discord",
+      "ipa": "[dˈɪskoːrd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "不和；爭執"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disagreement",
+          "ipa": "[dˌɪsɐɡrˈiːmənt]",
+          "meaning_zh": "意見不合",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "cause discord",
+          "meaning_zh": "引起爭執"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The decision caused discord within the team.",
+          "zh": "這項決定引起團隊內部的爭執。"
+        }
+      ]
+    },
+    "record": {
+      "word": "record",
+      "ipa": "[ˈrɛkərd / rɪˈkɔrd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "紀錄；記錄"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "記錄；錄製"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recording",
+          "ipa": "[rɪkˈoːrdɪŋ]",
+          "meaning_zh": "錄音；錄製",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "record test results",
+          "meaning_zh": "記錄測試結果"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please record all test results.",
+          "zh": "請記錄所有測試結果。"
+        }
+      ]
+    },
+    "courage": {
+      "word": "courage",
+      "ipa": "[kˈɜːrɪdʒ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "勇氣；膽量"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "courageous",
+          "ipa": "[kɜːrˈeɪdʒəs]",
+          "meaning_zh": "勇敢的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have the courage to do something",
+          "meaning_zh": "有勇氣做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She had the courage to raise the issue.",
+          "zh": "她有勇氣提出這個問題。"
+        }
+      ]
+    },
+    "encourage": {
+      "word": "encourage",
+      "ipa": "[ɛnkˈɜːrɪdʒ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "鼓勵；激勵"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "encouragement",
+          "ipa": "[ɛnkˈɜːrɪdʒmənt]",
+          "meaning_zh": "鼓勵",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "encourage someone to do something",
+          "meaning_zh": "鼓勵某人做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We encourage engineers to share ideas.",
+          "zh": "我們鼓勵工程師分享想法。"
+        }
+      ]
+    },
+    "cardiac": {
+      "word": "cardiac",
+      "ipa": "[kˈɑːrdɪˌæk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "心臟的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cardiology",
+          "ipa": "[kˌɑːrdɪˈoʊlədʒi]",
+          "meaning_zh": "心臟病學",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "cardiac arrest",
+          "meaning_zh": "心臟停止跳動"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The hospital provides cardiac care.",
+          "zh": "這家醫院提供心臟照護。"
+        }
+      ]
+    }
+  }
+}

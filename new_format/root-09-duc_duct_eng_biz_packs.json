@@ -1,0 +1,405 @@
+{
+  "title": "字根單字 第 09 組（duc / duct）",
+  "active_pack_id": "root_sec_09_duc_duct",
+  "description": "",
+  "words": {
+    "adduce": {
+      "word": "adduce",
+      "ipa": "[ɐdˈuːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "引證；舉出"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cite",
+          "ipa": "[sˈaɪt]",
+          "meaning_zh": "引用",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adduce evidence",
+          "meaning_zh": "提出證據"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The researcher adduced evidence to support the claim.",
+          "zh": "研究人員提出證據支持該主張。"
+        }
+      ]
+    },
+    "deduce": {
+      "word": "deduce",
+      "ipa": "[dɪdˈuːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "推斷；演繹"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "deduction",
+          "ipa": "[dɪdˈʌkʃən]",
+          "meaning_zh": "推論",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deduce from evidence",
+          "meaning_zh": "根據證據推斷"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We deduced the cause from the logs.",
+          "zh": "我們從日誌推斷出原因。"
+        }
+      ]
+    },
+    "educate": {
+      "word": "educate",
+      "ipa": "[ˈɛdʒuːkˌeɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "教育；培養"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "education",
+          "ipa": "[ˌɛdʒuːkˈeɪʃən]",
+          "meaning_zh": "教育",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "educate users about security",
+          "meaning_zh": "教育使用者資安知識"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We educate users about online security.",
+          "zh": "我們向使用者傳授網路安全知識。"
+        }
+      ]
+    },
+    "induce": {
+      "word": "induce",
+      "ipa": "[ɪndˈuːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "引發；誘使"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "induction",
+          "ipa": "[ɪndˈʌkʃən]",
+          "meaning_zh": "誘導；歸納",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "induce a response",
+          "meaning_zh": "引發反應"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The medication may induce sleep.",
+          "zh": "這種藥物可能引發睡意。"
+        }
+      ]
+    },
+    "introduce": {
+      "word": "introduce",
+      "ipa": "[ˌɪntrədˈuːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "介紹；引進"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "introduction",
+          "ipa": "[ˌɪntrədˈʌkʃən]",
+          "meaning_zh": "介紹；引進",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "introduce a new feature",
+          "meaning_zh": "推出新功能"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We introduced a new search feature.",
+          "zh": "我們推出了新的搜尋功能。"
+        }
+      ]
+    },
+    "produce": {
+      "word": "produce",
+      "ipa": "[prəˈduːs / ˈproʊduːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "生產；製造；產生"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "農產品"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "production",
+          "ipa": "[prədˈʌkʃən]",
+          "meaning_zh": "生產",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "produce results",
+          "meaning_zh": "產生成果"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The new method produced better results.",
+          "zh": "新方法產生了更好的成果。"
+        }
+      ]
+    },
+    "reduce": {
+      "word": "reduce",
+      "ipa": "[rɪdˈuːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "減少；降低"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reduction",
+          "ipa": "[rɪdˈʌkʃən]",
+          "meaning_zh": "減少",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "reduce response time",
+          "meaning_zh": "縮短回應時間"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Caching reduced the response time.",
+          "zh": "快取縮短了回應時間。"
+        }
+      ]
+    },
+    "seduce": {
+      "word": "seduce",
+      "ipa": "[sɪdˈuːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "勾引；誘惑"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "seduction",
+          "ipa": "[sɪdˈʌkʃən]",
+          "meaning_zh": "誘惑",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "seduce someone into doing something",
+          "meaning_zh": "誘惑某人做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The advertisement seduced buyers into spending more.",
+          "zh": "廣告誘使買家花更多錢。"
+        }
+      ]
+    },
+    "traduce": {
+      "word": "traduce",
+      "ipa": "[trəˈduːs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "中傷；誹謗"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "slander",
+          "ipa": "[slˈændɚ]",
+          "meaning_zh": "誹謗",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "traduce someone's reputation",
+          "meaning_zh": "中傷某人的名譽"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The article traduced his reputation.",
+          "zh": "這篇文章中傷了他的名譽。"
+        }
+      ]
+    },
+    "duct": {
+      "word": "duct",
+      "ipa": "[dˈʌkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "管道；導管"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conduit",
+          "ipa": "[kˈɑːnduːˌɪt]",
+          "meaning_zh": "導管",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "air duct",
+          "meaning_zh": "通風管道"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The air duct needs cleaning.",
+          "zh": "通風管道需要清潔。"
+        }
+      ]
+    },
+    "abduct": {
+      "word": "abduct",
+      "ipa": "[ɐbdˈʌkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "綁架；劫持"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "abduction",
+          "ipa": "[ɐbdˈʌkʃən]",
+          "meaning_zh": "綁架",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "abduct a person",
+          "meaning_zh": "綁架某人"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The police investigated the attempt to abduct a child.",
+          "zh": "警方調查了企圖綁架兒童的事件。"
+        }
+      ]
+    },
+    "aqueduct": {
+      "word": "aqueduct",
+      "ipa": "[ˈækwᵻdˌʌkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "渡槽；高架水渠"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "waterway",
+          "ipa": "[wˈɔːɾɚwˌeɪ]",
+          "meaning_zh": "水道",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "ancient aqueduct",
+          "meaning_zh": "古代渡槽"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The aqueduct carried water to the city.",
+          "zh": "渡槽將水輸送至城市。"
+        }
+      ]
+    },
+    "conduct": {
+      "word": "conduct",
+      "ipa": "[kənˈdʌkt / ˈkɑndʌkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "指揮；引導；進行"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "行為；舉止"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conductor",
+          "ipa": "[kəndˈʌktɚ]",
+          "meaning_zh": "指揮者；導體",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "conduct a survey",
+          "meaning_zh": "進行調查"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We conducted a performance test.",
+          "zh": "我們進行了效能測試。"
+        }
+      ]
+    }
+  }
+}

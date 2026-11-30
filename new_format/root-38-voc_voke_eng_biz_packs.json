@@ -1,0 +1,315 @@
+{
+  "title": "字根單字 第 38 組（voc / voke）",
+  "active_pack_id": "root_sec_38_voc_voke",
+  "description": "",
+  "words": {
+    "vocal": {
+      "word": "vocal",
+      "ipa": "[vˈoʊkəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "聲音的；直言不諱的"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "歌曲中的人聲部分"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "vocally",
+          "ipa": "[vˈoʊkəli]",
+          "meaning_zh": "以聲音；公開表達地",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "vocal critic",
+          "meaning_zh": "直言不諱的批評者"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She was a vocal critic of the policy.",
+          "zh": "她公開批評該政策。"
+        }
+      ]
+    },
+    "vocabulary": {
+      "word": "vocabulary",
+      "ipa": "[voʊkˈæbjʊlˌɛɹi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "詞彙；字彙量"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "lexicon",
+          "ipa": "[lˈɛksɪkən]",
+          "meaning_zh": "詞彙庫",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "expand vocabulary",
+          "meaning_zh": "擴充字彙量"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Reading helps expand your vocabulary.",
+          "zh": "閱讀有助於擴充字彙量。"
+        }
+      ]
+    },
+    "vocation": {
+      "word": "vocation",
+      "ipa": "[voʊkˈeɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "職業；志業；天職"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "vocational",
+          "ipa": "[voʊkˈeɪʃənəl]",
+          "meaning_zh": "職業的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "vocational training",
+          "meaning_zh": "職業訓練"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Teaching became her vocation.",
+          "zh": "教學成為她的志業。"
+        }
+      ]
+    },
+    "advocate": {
+      "word": "advocate",
+      "ipa": "[ˈædvəkeɪt] (verb); [ˈædvəkət] (noun)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提倡；擁護"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "倡議者；擁護者"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "advocacy",
+          "ipa": "[ˈædvəkəsi]",
+          "meaning_zh": "倡議；擁護",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "advocate for change",
+          "meaning_zh": "倡議變革"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She advocates for better testing practices.",
+          "zh": "她倡議更好的測試實務。"
+        }
+      ]
+    },
+    "equivocate": {
+      "word": "equivocate",
+      "ipa": "[ɪkwˈɪvəkˌeɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "含糊其詞；模稜兩可地說"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "equivocation",
+          "ipa": "[ɪkwˌɪvəkˈeɪʃən]",
+          "meaning_zh": "含糊其詞",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "equivocate on an issue",
+          "meaning_zh": "對議題含糊其詞"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The spokesperson equivocated on the issue.",
+          "zh": "發言人對該議題含糊其詞。"
+        }
+      ]
+    },
+    "convoke": {
+      "word": "convoke",
+      "ipa": "[kənvˈoʊk]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "召集；召開（正式用法）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "convocation",
+          "ipa": "[kɑːnvəkˈeɪʃən]",
+          "meaning_zh": "集會；召集",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "convoke an assembly",
+          "meaning_zh": "召集大會"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The chair convoked a special assembly.",
+          "zh": "主席召集了特別大會。"
+        }
+      ]
+    },
+    "evoke": {
+      "word": "evoke",
+      "ipa": "[ɪvˈoʊk]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "喚起；引發"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evocative",
+          "ipa": "[ɪvˈɑːkətˌɪv]",
+          "meaning_zh": "喚起回憶或情感的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "evoke memories",
+          "meaning_zh": "喚起回憶"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The song evoked childhood memories.",
+          "zh": "這首歌喚起童年回憶。"
+        }
+      ]
+    },
+    "invoke": {
+      "word": "invoke",
+      "ipa": "[ɪnvˈoʊk]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "援引；祈求；呼叫"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "invocation",
+          "ipa": "[ɪnvoʊkˈeɪʃən]",
+          "meaning_zh": "援引；呼叫",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "invoke a method",
+          "meaning_zh": "呼叫方法"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The application invokes the method automatically.",
+          "zh": "應用程式自動呼叫該方法。"
+        }
+      ]
+    },
+    "provoke": {
+      "word": "provoke",
+      "ipa": "[pɹəvˈoʊk]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "激怒；引發"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "provocation",
+          "ipa": "[pɹɑːvəkˈeɪʃən]",
+          "meaning_zh": "挑釁；激怒",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "provoke a reaction",
+          "meaning_zh": "引發反應"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The announcement provoked a strong reaction.",
+          "zh": "公告引發了強烈反應。"
+        }
+      ]
+    },
+    "revoke": {
+      "word": "revoke",
+      "ipa": "[ɹɪvˈoʊk]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "撤銷；廢除"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "revocation",
+          "ipa": "[ɹɪvəkˈeɪʃən]",
+          "meaning_zh": "撤銷",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "revoke access",
+          "meaning_zh": "撤銷存取權"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Administrators revoked his access.",
+          "zh": "管理員撤銷了他的存取權。"
+        }
+      ]
+    }
+  }
+}

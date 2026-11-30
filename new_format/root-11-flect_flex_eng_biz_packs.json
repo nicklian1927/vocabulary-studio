@@ -1,0 +1,187 @@
+{
+  "title": "字根單字 第 11 組（flect / flex）",
+  "active_pack_id": "root_sec_11_flect_flex",
+  "description": "",
+  "words": {
+    "reflect": {
+      "word": "reflect",
+      "ipa": "[ɹɪflˈɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "反射；反映；深思"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reflection",
+          "ipa": "[ɹɪflˈɛkʃən]",
+          "meaning_zh": "反射；反思",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "reflect on mistakes",
+          "meaning_zh": "反思錯誤"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We reflected on our mistakes.",
+          "zh": "我們反思了自己的錯誤。"
+        }
+      ]
+    },
+    "deflect": {
+      "word": "deflect",
+      "ipa": "[dɪflˈɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使偏轉；轉移"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "deflection",
+          "ipa": "[dɪflˈɛkʃən]",
+          "meaning_zh": "偏轉",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deflect criticism",
+          "meaning_zh": "轉移批評"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He tried to deflect criticism.",
+          "zh": "他試圖轉移批評。"
+        }
+      ]
+    },
+    "genuflect": {
+      "word": "genuflect",
+      "ipa": "[dʒˈɛnəflˌɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "屈膝下跪"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "kneel",
+          "ipa": "[nˈiːl]",
+          "meaning_zh": "跪下",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "genuflect before the altar",
+          "meaning_zh": "在祭壇前屈膝"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "They genuflected before the altar.",
+          "zh": "他們在祭壇前屈膝下跪。"
+        }
+      ]
+    },
+    "inflect": {
+      "word": "inflect",
+      "ipa": "[ɪnflˈɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "改變語調；使詞形變化"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inflection",
+          "ipa": "[ɪnflˈɛkʃən]",
+          "meaning_zh": "語調變化；詞形變化",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "inflect a verb",
+          "meaning_zh": "使動詞產生詞形變化"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "English verbs inflect for tense.",
+          "zh": "英文動詞會隨時態產生詞形變化。"
+        }
+      ]
+    },
+    "flex": {
+      "word": "flex",
+      "ipa": "[flˈɛks]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "彎曲；繃緊肌肉"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "flexible",
+          "ipa": "[flˈɛksɪbəl]",
+          "meaning_zh": "有彈性的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "flex your muscles",
+          "meaning_zh": "繃緊肌肉"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Flex your knees slightly.",
+          "zh": "稍微彎曲你的膝蓋。"
+        }
+      ]
+    },
+    "reflex": {
+      "word": "reflex",
+      "ipa": "[ɹˈiːflɛks]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "反射動作"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reflexive",
+          "ipa": "[ɹɪflˈɛksɪv]",
+          "meaning_zh": "反射性的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "quick reflexes",
+          "meaning_zh": "快速反射能力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Good drivers need quick reflexes.",
+          "zh": "優秀的駕駛需要快速反射能力。"
+        }
+      ]
+    }
+  }
+}

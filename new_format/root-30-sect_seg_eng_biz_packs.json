@@ -1,0 +1,285 @@
+{
+  "title": "字根單字 第 30 組（sect / seg）",
+  "active_pack_id": "root_sec_30_sect_seg",
+  "description": "",
+  "words": {
+    "sect": {
+      "word": "sect",
+      "ipa": "[sˈɛkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "宗派；教派"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sectarian",
+          "ipa": "[sɛktˈɛɹiən]",
+          "meaning_zh": "宗派的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "religious sect",
+          "meaning_zh": "宗教派別"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The book describes a small religious sect.",
+          "zh": "這本書描述了一個小型宗教派別。"
+        }
+      ]
+    },
+    "section": {
+      "word": "section",
+      "ipa": "[sˈɛkʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "部分；區段；截面"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "分割"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sectional",
+          "ipa": "[sˈɛkʃənəl]",
+          "meaning_zh": "分區的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "the next section",
+          "meaning_zh": "下一節"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Read the next section carefully.",
+          "zh": "請仔細閱讀下一節。"
+        }
+      ]
+    },
+    "bisect": {
+      "word": "bisect",
+      "ipa": "[baɪsˈɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "二等分；對半切"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "bisection",
+          "ipa": "[baɪsˈɛkʃən]",
+          "meaning_zh": "二等分",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "bisect an angle",
+          "meaning_zh": "平分角度"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "This line bisects the angle.",
+          "zh": "這條線將角度平分。"
+        }
+      ]
+    },
+    "dissect": {
+      "word": "dissect",
+      "ipa": "[dˈaɪsɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "解剖；仔細分析"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dissection",
+          "ipa": "[daɪsˈɛkʃən]",
+          "meaning_zh": "解剖；剖析",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "dissect an argument",
+          "meaning_zh": "剖析論點"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We dissected the proposal in detail.",
+          "zh": "我們詳細剖析了提案。"
+        }
+      ]
+    },
+    "insect": {
+      "word": "insect",
+      "ipa": "[ˈɪnsɛkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "昆蟲"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "insecticide",
+          "ipa": "[ˌɪnsˈɛktɪsˌaɪd]",
+          "meaning_zh": "殺蟲劑",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "insect bite",
+          "meaning_zh": "昆蟲叮咬"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "An insect landed on the window.",
+          "zh": "一隻昆蟲停在窗戶上。"
+        }
+      ]
+    },
+    "intersect": {
+      "word": "intersect",
+      "ipa": "[ˌɪntɚsˈɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "相交；交叉"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "intersection",
+          "ipa": "[ˌɪntɚsˈɛkʃən]",
+          "meaning_zh": "交叉口；交集",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "intersect at a point",
+          "meaning_zh": "相交於一點"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The two lines intersect at this point.",
+          "zh": "這兩條線相交於此點。"
+        }
+      ]
+    },
+    "sector": {
+      "word": "sector",
+      "ipa": "[sˈɛktɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "扇形區；產業部門；區域"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "industry",
+          "ipa": "[ˈɪndʌstɹi]",
+          "meaning_zh": "產業",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "technology sector",
+          "meaning_zh": "科技產業"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She works in the technology sector.",
+          "zh": "她在科技產業工作。"
+        }
+      ]
+    },
+    "trisect": {
+      "word": "trisect",
+      "ipa": "[tɹˈaɪsɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "三等分"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "trisection",
+          "ipa": "[tɹaɪsˈɛkʃən]",
+          "meaning_zh": "三等分",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "trisect a line segment",
+          "meaning_zh": "將線段三等分"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We trisected the line segment.",
+          "zh": "我們將線段三等分。"
+        }
+      ]
+    },
+    "segment": {
+      "word": "segment",
+      "ipa": "[ˈsɛɡmənt] (noun); [ˈsɛɡmɛnt] (verb)",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "部分；區段"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "分割；區隔"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "segmentation",
+          "ipa": "[sˌɛɡməntˈeɪʃən]",
+          "meaning_zh": "分割；區隔",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "market segment",
+          "meaning_zh": "市場區隔"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We identified a new market segment.",
+          "zh": "我們辨識出一個新的市場區隔。"
+        }
+      ]
+    }
+  }
+}

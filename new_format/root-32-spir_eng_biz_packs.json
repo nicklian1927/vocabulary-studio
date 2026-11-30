@@ -1,0 +1,315 @@
+{
+  "title": "字根單字 第 32 組（spir）",
+  "active_pack_id": "root_sec_32_spir",
+  "description": "",
+  "words": {
+    "spirit": {
+      "word": "spirit",
+      "ipa": "[spˈɪɹɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "精神；靈魂；氣概"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "spiritual",
+          "ipa": "[spˈɪɹɪtʃˌuːəl]",
+          "meaning_zh": "精神上的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "team spirit",
+          "meaning_zh": "團隊精神"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The project strengthened team spirit.",
+          "zh": "這個專案增強了團隊精神。"
+        }
+      ]
+    },
+    "inspire": {
+      "word": "inspire",
+      "ipa": "[ɪnspˈaɪɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "啟發；鼓舞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inspiration",
+          "ipa": "[ˌɪnspɚɹˈeɪʃən]",
+          "meaning_zh": "靈感；鼓舞",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "inspire confidence",
+          "meaning_zh": "激發信心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Her leadership inspires confidence.",
+          "zh": "她的領導方式令人產生信心。"
+        }
+      ]
+    },
+    "aspire": {
+      "word": "aspire",
+      "ipa": "[ɐspˈaɪɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "渴望；追求"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "aspiration",
+          "ipa": "[ˌæspɚɹˈeɪʃən]",
+          "meaning_zh": "抱負",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "aspire to become",
+          "meaning_zh": "渴望成為"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She aspires to become an engineer.",
+          "zh": "她渴望成為工程師。"
+        }
+      ]
+    },
+    "conspire": {
+      "word": "conspire",
+      "ipa": "[kənspˈaɪɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "密謀；共謀"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conspiracy",
+          "ipa": "[kənspˈɪɹəsi]",
+          "meaning_zh": "陰謀",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "conspire against",
+          "meaning_zh": "密謀反對"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "They conspired against their rivals.",
+          "zh": "他們密謀對付競爭對手。"
+        }
+      ]
+    },
+    "expire": {
+      "word": "expire",
+      "ipa": "[ɛkspˈaɪɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "到期；失效"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "expiration",
+          "ipa": "[ɛkspɚɹˈeɪʃən]",
+          "meaning_zh": "到期",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "expire automatically",
+          "meaning_zh": "自動到期"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The access token expires automatically.",
+          "zh": "存取權杖會自動到期。"
+        }
+      ]
+    },
+    "perspire": {
+      "word": "perspire",
+      "ipa": "[pɚspˈaɪɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "出汗"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "perspiration",
+          "ipa": "[pɚspɚɹˈeɪʃən]",
+          "meaning_zh": "汗水",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "perspire heavily",
+          "meaning_zh": "大量出汗"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He perspired heavily during exercise.",
+          "zh": "他運動時大量出汗。"
+        }
+      ]
+    },
+    "respire": {
+      "word": "respire",
+      "ipa": "[ɹɪspˈaɪɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "呼吸；進行呼吸作用"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "respiration",
+          "ipa": "[ɹˌɛspᵻɹˈeɪʃən]",
+          "meaning_zh": "呼吸作用",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "respire aerobically",
+          "meaning_zh": "進行有氧呼吸"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Most plant cells respire aerobically when oxygen is available.",
+          "zh": "在有氧氣時，多數植物細胞進行有氧呼吸。"
+        }
+      ]
+    },
+    "transpire": {
+      "word": "transpire",
+      "ipa": "[tɹænspˈaɪɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "發生；被揭露；蒸散"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transpiration",
+          "ipa": "[tɹænspɚɹˈeɪʃən]",
+          "meaning_zh": "蒸散作用",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "it transpired that",
+          "meaning_zh": "後來發現"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It transpired that the report was inaccurate.",
+          "zh": "後來發現報告並不準確。"
+        }
+      ]
+    },
+    "spire": {
+      "word": "spire",
+      "ipa": "[spˈaɪɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "尖塔；尖頂"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "steeple",
+          "ipa": "[stˈiːpəl]",
+          "meaning_zh": "教堂尖塔",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "church spire",
+          "meaning_zh": "教堂尖塔"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The church spire was visible from afar.",
+          "zh": "從遠處就能看見教堂尖塔。"
+        }
+      ]
+    },
+    "spiral": {
+      "word": "spiral",
+      "ipa": "[spˈaɪɚɹəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "螺旋"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "盤旋；急遽變化"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "螺旋形的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "coil",
+          "ipa": "[kˈɔɪl]",
+          "meaning_zh": "線圈",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "spiral staircase",
+          "meaning_zh": "螺旋樓梯"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Costs began to spiral out of control.",
+          "zh": "成本開始急遽上升而失控。"
+        }
+      ]
+    }
+  }
+}

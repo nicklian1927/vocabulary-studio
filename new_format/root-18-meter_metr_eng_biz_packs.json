@@ -1,0 +1,281 @@
+{
+  "title": "字根單字 第 18 組（meter / metr）",
+  "active_pack_id": "root_sec_18_meter_metr",
+  "description": "",
+  "words": {
+    "meter": {
+      "word": "meter",
+      "ipa": "[mˈiːɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "公尺；儀表"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "計量"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "measurement",
+          "ipa": "[mˈɛʒɚmənt]",
+          "meaning_zh": "測量；測量結果",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "electricity meter",
+          "meaning_zh": "電表"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The technician checked the electricity meter.",
+          "zh": "技術人員檢查了電表。"
+        }
+      ]
+    },
+    "barometer": {
+      "word": "barometer",
+      "ipa": "[bɚɹˈɑːmɪɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "氣壓計；指標"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "barometric",
+          "ipa": "[bˌæɹoʊmˈɛtɹɪk]",
+          "meaning_zh": "氣壓的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "barometer reading",
+          "meaning_zh": "氣壓計讀數"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The barometer reading fell overnight.",
+          "zh": "氣壓計讀數在夜間下降。"
+        }
+      ]
+    },
+    "diameter": {
+      "word": "diameter",
+      "ipa": "[daɪˈæmɪɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "直徑"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "radius",
+          "ipa": "[ɹˈeɪdɪəs]",
+          "meaning_zh": "半徑",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "measure the diameter",
+          "meaning_zh": "測量直徑"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We measured the diameter of the pipe.",
+          "zh": "我們測量了管子的直徑。"
+        }
+      ]
+    },
+    "pedometer": {
+      "word": "pedometer",
+      "ipa": "[pɛdˈɑːmɪɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "計步器"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "step counter",
+          "ipa": "[stˈɛp kˈaʊntɚ]",
+          "meaning_zh": "計步器",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "wear a pedometer",
+          "meaning_zh": "佩戴計步器"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She wears a pedometer every day.",
+          "zh": "她每天佩戴計步器。"
+        }
+      ]
+    },
+    "perimeter": {
+      "word": "perimeter",
+      "ipa": "[pɚɹˈɪmɪɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "周長；周界"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "boundary",
+          "ipa": "[bˈaʊndɚɹi]",
+          "meaning_zh": "邊界",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "security perimeter",
+          "meaning_zh": "安全周界"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Guards checked the security perimeter.",
+          "zh": "警衛檢查了安全周界。"
+        }
+      ]
+    },
+    "speedometer": {
+      "word": "speedometer",
+      "ipa": "[spiːdˈɑːmɪɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "速度計；車速表"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "speed",
+          "ipa": "[spˈiːd]",
+          "meaning_zh": "速度",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "check the speedometer",
+          "meaning_zh": "查看車速表"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He checked the speedometer while driving.",
+          "zh": "他開車時查看了車速表。"
+        }
+      ]
+    },
+    "thermometer": {
+      "word": "thermometer",
+      "ipa": "[θɜːmˈɑːmɪɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "溫度計；體溫計"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "temperature",
+          "ipa": "[tˈɛmpɹɪtʃɚ]",
+          "meaning_zh": "溫度",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "digital thermometer",
+          "meaning_zh": "數位溫度計"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We used a digital thermometer.",
+          "zh": "我們使用了數位溫度計。"
+        }
+      ]
+    },
+    "geometry": {
+      "word": "geometry",
+      "ipa": "[dʒɪˈɑːmətɹi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "幾何學；幾何形狀"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "geometric",
+          "ipa": "[dʒˌiːoʊmˈɛtɹɪk]",
+          "meaning_zh": "幾何的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "study geometry",
+          "meaning_zh": "學習幾何學"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Students study geometry at school.",
+          "zh": "學生在學校學習幾何學。"
+        }
+      ]
+    },
+    "symmetry": {
+      "word": "symmetry",
+      "ipa": "[sˈɪmətɹi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "對稱；均衡"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "symmetrical",
+          "ipa": "[sɪmˈɛtɹɪkəl]",
+          "meaning_zh": "對稱的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "bilateral symmetry",
+          "meaning_zh": "雙側對稱"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The design has perfect symmetry.",
+          "zh": "這個設計具有完美的對稱性。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "title": "字根單字 第 26 組（scope）",
+  "active_pack_id": "root_sec_26_scope",
+  "description": "",
+  "words": {
+    "scope": {
+      "word": "scope",
+      "ipa": "[skˈoʊp]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "範圍；眼界"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "界定範圍"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "extent",
+          "ipa": "[ɛkstˈɛnt]",
+          "meaning_zh": "程度；範圍",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "scope of work",
+          "meaning_zh": "工作範圍"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We need to define the project scope.",
+          "zh": "我們需要界定專案範圍。"
+        }
+      ]
+    },
+    "horoscope": {
+      "word": "horoscope",
+      "ipa": "[hˈoːɹəskˌoʊp]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "星座運勢；占星預測"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "astrology",
+          "ipa": "[ɐstɹˈɑːlədʒi]",
+          "meaning_zh": "占星術",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "daily horoscope",
+          "meaning_zh": "每日星座運勢"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She reads her daily horoscope.",
+          "zh": "她閱讀每日星座運勢。"
+        }
+      ]
+    },
+    "kaleidoscope": {
+      "word": "kaleidoscope",
+      "ipa": "[kəlˈaɪdəskˌoʊp]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "萬花筒；千變萬化的景象"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "kaleidoscopic",
+          "ipa": "[kəlˌaɪdəskˈɑːpɪk]",
+          "meaning_zh": "千變萬化的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a kaleidoscope of colors",
+          "meaning_zh": "繽紛變化的色彩"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The festival was a kaleidoscope of colors.",
+          "zh": "節慶呈現出千變萬化的色彩。"
+        }
+      ]
+    },
+    "microscope": {
+      "word": "microscope",
+      "ipa": "[mˈaɪkɹəskˌoʊp]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "顯微鏡"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "microscopic",
+          "ipa": "[mˌaɪkɹəskˈɑːpɪk]",
+          "meaning_zh": "微小的；顯微鏡下的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "under a microscope",
+          "meaning_zh": "在顯微鏡下"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We examined the sample under a microscope.",
+          "zh": "我們在顯微鏡下檢查樣本。"
+        }
+      ]
+    },
+    "periscope": {
+      "word": "periscope",
+      "ipa": "[pˈɛɹɪskˌoʊp]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "潛望鏡"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "submarine",
+          "ipa": "[sˈʌbmɚɹˌiːn]",
+          "meaning_zh": "潛水艇",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "raise a periscope",
+          "meaning_zh": "升起潛望鏡"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The submarine raised its periscope.",
+          "zh": "潛水艇升起了潛望鏡。"
+        }
+      ]
+    },
+    "stethoscope": {
+      "word": "stethoscope",
+      "ipa": "[stˈɛθəskˌoʊp]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "聽診器"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "auscultation",
+          "ipa": "[ˌɔːskəltˈeɪʃən]",
+          "meaning_zh": "聽診",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "use a stethoscope",
+          "meaning_zh": "使用聽診器"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The doctor used a stethoscope.",
+          "zh": "醫師使用了聽診器。"
+        }
+      ]
+    },
+    "telescope": {
+      "word": "telescope",
+      "ipa": "[tˈɛlɪskˌoʊp]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "望遠鏡"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "縮短；套疊"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "telescopic",
+          "ipa": "[tˌɛlɪskˈɑːpɪk]",
+          "meaning_zh": "伸縮式的；望遠鏡的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "optical telescope",
+          "meaning_zh": "光學望遠鏡"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We observed the moon through a telescope.",
+          "zh": "我們透過望遠鏡觀察月球。"
+        }
+      ]
+    }
+  }
+}

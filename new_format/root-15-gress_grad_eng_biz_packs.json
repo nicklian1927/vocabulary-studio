@@ -1,0 +1,379 @@
+{
+  "title": "字根單字 第 15 組（gress / grad）",
+  "active_pack_id": "root_sec_15_gress_grad",
+  "description": "",
+  "words": {
+    "aggress": {
+      "word": "aggress",
+      "ipa": "[ɐɡɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "挑釁；侵略（罕用）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "aggression",
+          "ipa": "[ɐɡɹˈɛʃən]",
+          "meaning_zh": "侵略；攻擊行為",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "aggress against others",
+          "meaning_zh": "侵略他人"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "States must not aggress against their neighbors.",
+          "zh": "國家不得侵略鄰國。"
+        }
+      ]
+    },
+    "congress": {
+      "word": "congress",
+      "ipa": "[kˈɑːnɡɹəs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "國會；代表大會"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "congressional",
+          "ipa": "[kənɡɹˈɛʃənəl]",
+          "meaning_zh": "國會的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an international congress",
+          "meaning_zh": "國際代表大會"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The researchers attended an international congress.",
+          "zh": "研究人員參加了一場國際代表大會。"
+        }
+      ]
+    },
+    "digress": {
+      "word": "digress",
+      "ipa": "[daɪɡɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "離題；偏離主題"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "digression",
+          "ipa": "[daɪɡɹˈɛʃən]",
+          "meaning_zh": "離題",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "digress from the topic",
+          "meaning_zh": "偏離主題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please do not digress from the topic.",
+          "zh": "請不要偏離主題。"
+        }
+      ]
+    },
+    "egress": {
+      "word": "egress",
+      "ipa": "[ˈɛɡɹɛs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "出口；離開"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "離開（正式）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exit",
+          "ipa": "[ˈɛɡzɪt]",
+          "meaning_zh": "出口",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "emergency egress",
+          "meaning_zh": "緊急出口"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Keep all emergency egress routes clear.",
+          "zh": "保持所有緊急逃生通道暢通。"
+        }
+      ]
+    },
+    "ingress": {
+      "word": "ingress",
+      "ipa": "[ɪnɡɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "進入；入口"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "entry",
+          "ipa": "[ˈɛntɹi]",
+          "meaning_zh": "進入；入口",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "network ingress traffic",
+          "meaning_zh": "網路入站流量"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The gateway controls ingress traffic.",
+          "zh": "閘道控制入站流量。"
+        }
+      ]
+    },
+    "progress": {
+      "word": "progress",
+      "ipa": "[ˈprɑɡrɛs] (noun); [prəˈɡrɛs] (verb)",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "進展；進步"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "進展；前進"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "progressive",
+          "ipa": "[pɹəɡɹˈɛsɪv]",
+          "meaning_zh": "逐步的；進步的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "make progress",
+          "meaning_zh": "取得進展"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We made significant progress this week.",
+          "zh": "我們本週取得重大進展。"
+        }
+      ]
+    },
+    "regress": {
+      "word": "regress",
+      "ipa": "[ɹɪɡɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "倒退；退化"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "regression",
+          "ipa": "[ɹɪɡɹˈɛʃən]",
+          "meaning_zh": "退化；回歸",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "regress to an earlier state",
+          "meaning_zh": "退回較早的狀態"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The system may regress after the update.",
+          "zh": "系統可能在更新後退化。"
+        }
+      ]
+    },
+    "retrogress": {
+      "word": "retrogress",
+      "ipa": "[ɹˌɛtɹoʊɡɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "倒退；退化（正式）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "retrogression",
+          "ipa": "[ɹˌɛtɹoʊɡɹˈɛʃən]",
+          "meaning_zh": "倒退；退化",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "retrogress to an earlier stage",
+          "meaning_zh": "退回較早階段"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The reforms must not retrogress.",
+          "zh": "改革不得倒退。"
+        }
+      ]
+    },
+    "transgress": {
+      "word": "transgress",
+      "ipa": "[tɹænsɡɹˈɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "逾越；違反"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transgression",
+          "ipa": "[tɹænsɡɹˈɛʃən]",
+          "meaning_zh": "違規；過失",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "transgress moral boundaries",
+          "meaning_zh": "逾越道德界線"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "They refused to transgress ethical boundaries.",
+          "zh": "他們拒絕逾越道德界線。"
+        }
+      ]
+    },
+    "grade": {
+      "word": "grade",
+      "ipa": "[ɡɹˈeɪd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "等級；成績"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "評分；分級"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "grading",
+          "ipa": "[ɡɹˈeɪdɪŋ]",
+          "meaning_zh": "評分；分級",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "high grade",
+          "meaning_zh": "高分；高等級"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She received a high grade.",
+          "zh": "她取得了高分。"
+        }
+      ]
+    },
+    "gradient": {
+      "word": "gradient",
+      "ipa": "[ɡɹˈeɪdiənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "坡度；梯度"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "slope",
+          "ipa": "[slˈoʊp]",
+          "meaning_zh": "斜坡；斜率",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "gradient descent",
+          "meaning_zh": "梯度下降"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The model uses gradient descent.",
+          "zh": "這個模型使用梯度下降法。"
+        }
+      ]
+    },
+    "gradual": {
+      "word": "gradual",
+      "ipa": "[ɡɹˈædʒuːəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "逐漸的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "gradually",
+          "ipa": "[ɡɹˈædʒuːəli]",
+          "meaning_zh": "逐漸地",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "gradual improvement",
+          "meaning_zh": "逐步改善"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We observed a gradual improvement.",
+          "zh": "我們觀察到逐步改善。"
+        }
+      ]
+    }
+  }
+}

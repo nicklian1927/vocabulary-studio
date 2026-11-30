@@ -1,0 +1,503 @@
+{
+  "title": "字根單字 第 23 組（pose / posit / pon）",
+  "active_pack_id": "root_sec_23_pose_posit_pon",
+  "description": "",
+  "words": {
+    "pose": {
+      "word": "pose",
+      "ipa": "[pˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "造成；提出；擺姿勢"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "姿勢"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "posture",
+          "ipa": "[pˈɑːstʃɚ]",
+          "meaning_zh": "姿勢",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pose a risk",
+          "meaning_zh": "造成風險"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The vulnerability poses a serious risk.",
+          "zh": "這個漏洞造成嚴重風險。"
+        }
+      ]
+    },
+    "compose": {
+      "word": "compose",
+      "ipa": "[kəmpˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "組成；創作；使平靜"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "composition",
+          "ipa": "[kˌɑːmpəzˈɪʃən]",
+          "meaning_zh": "組成；作品",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be composed of",
+          "meaning_zh": "由…組成"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The team is composed of five engineers.",
+          "zh": "團隊由五位工程師組成。"
+        }
+      ]
+    },
+    "decompose": {
+      "word": "decompose",
+      "ipa": "[dˌiːkəmpˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "分解；腐爛"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "decomposition",
+          "ipa": "[dˌiːkɑːmpəzˈɪʃən]",
+          "meaning_zh": "分解",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "decompose a problem",
+          "meaning_zh": "拆解問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We decomposed the problem into smaller tasks.",
+          "zh": "我們將問題拆解成較小的任務。"
+        }
+      ]
+    },
+    "propose": {
+      "word": "propose",
+      "ipa": "[pɹəpˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提議；建議；求婚"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "proposal",
+          "ipa": "[pɹəpˈoʊzəl]",
+          "meaning_zh": "提案",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "propose a solution",
+          "meaning_zh": "提出解決方案"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She proposed a simpler solution.",
+          "zh": "她提出了更簡單的解決方案。"
+        }
+      ]
+    },
+    "dispose": {
+      "word": "dispose",
+      "ipa": "[dɪspˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "處置；使傾向於"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disposal",
+          "ipa": "[dɪspˈoʊzəl]",
+          "meaning_zh": "處置",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "dispose of waste",
+          "meaning_zh": "處理廢棄物"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Dispose of old batteries safely.",
+          "zh": "請安全處理舊電池。"
+        }
+      ]
+    },
+    "depose": {
+      "word": "depose",
+      "ipa": "[dɪpˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "罷黜；宣誓作證"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "deposition",
+          "ipa": "[dˌɛpəsˈɪʃən]",
+          "meaning_zh": "罷黜；宣誓證詞",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "depose a ruler",
+          "meaning_zh": "罷黜統治者"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The ruler was deposed after the uprising.",
+          "zh": "統治者在起義後遭到罷黜。"
+        }
+      ]
+    },
+    "expose": {
+      "word": "expose",
+      "ipa": "[ɛkspˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "暴露；揭露"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exposure",
+          "ipa": "[ɛkspˈoʊʒɚ]",
+          "meaning_zh": "暴露",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "expose sensitive data",
+          "meaning_zh": "暴露敏感資料"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The bug exposed sensitive data.",
+          "zh": "這個錯誤暴露了敏感資料。"
+        }
+      ]
+    },
+    "impose": {
+      "word": "impose",
+      "ipa": "[ɪmpˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "強加；徵收；施行"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "imposition",
+          "ipa": "[ɪmpəzˈɪʃən]",
+          "meaning_zh": "強加；徵收",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "impose restrictions",
+          "meaning_zh": "施加限制"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The gateway imposes rate limits.",
+          "zh": "閘道器施加速率限制。"
+        }
+      ]
+    },
+    "oppose": {
+      "word": "oppose",
+      "ipa": "[əpˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "反對；對抗"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "opposition",
+          "ipa": "[ˌɑːpəzˈɪʃən]",
+          "meaning_zh": "反對",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "oppose a proposal",
+          "meaning_zh": "反對提案"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Several members opposed the proposal.",
+          "zh": "數位成員反對該提案。"
+        }
+      ]
+    },
+    "repose": {
+      "word": "repose",
+      "ipa": "[ɹɪpˈoʊz]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "休息；安寧"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "休息；安放"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "rest",
+          "ipa": "[ɹˈɛst]",
+          "meaning_zh": "休息",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a place of repose",
+          "meaning_zh": "休憩之處"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The garden offers a place of repose.",
+          "zh": "花園提供了一處休憩之所。"
+        }
+      ]
+    },
+    "suppose": {
+      "word": "suppose",
+      "ipa": "[sʌpˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "假設；猜想"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "supposition",
+          "ipa": "[sˌʌpəzˈɪʃən]",
+          "meaning_zh": "假設",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be supposed to",
+          "meaning_zh": "應該"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Suppose the server becomes unavailable.",
+          "zh": "假設伺服器變得無法使用。"
+        }
+      ]
+    },
+    "transpose": {
+      "word": "transpose",
+      "ipa": "[tɹænspˈoʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "調換位置；轉置"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transposition",
+          "ipa": "[tɹænspəzˈɪʃən]",
+          "meaning_zh": "轉置；調換",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "transpose a matrix",
+          "meaning_zh": "轉置矩陣"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The function transposes the matrix.",
+          "zh": "此函式將矩陣轉置。"
+        }
+      ]
+    },
+    "purpose": {
+      "word": "purpose",
+      "ipa": "[pˈɜːpəs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "目的；意圖"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "purposeful",
+          "ipa": "[pˈɜːpəsfəl]",
+          "meaning_zh": "有目的的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "on purpose",
+          "meaning_zh": "故意地"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "What is the purpose of this test?",
+          "zh": "這項測試的目的是什麼？"
+        }
+      ]
+    },
+    "deposit": {
+      "word": "deposit",
+      "ipa": "[dɪpˈɑːsɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "存款；押金；沉積物"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "存入；沉積"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "depositor",
+          "ipa": "[dɪpˈɑːsɪɾɚ]",
+          "meaning_zh": "存款人",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "security deposit",
+          "meaning_zh": "保證金"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We paid a security deposit.",
+          "zh": "我們支付了保證金。"
+        }
+      ]
+    },
+    "position": {
+      "word": "position",
+      "ipa": "[pəzˈɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "位置；立場；職位"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "放置；定位"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "positioning",
+          "ipa": "[pəzˈɪʃənɪŋ]",
+          "meaning_zh": "定位",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "apply for a position",
+          "meaning_zh": "申請職位"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She applied for a backend engineering position.",
+          "zh": "她申請了後端工程師職位。"
+        }
+      ]
+    },
+    "postpone": {
+      "word": "postpone",
+      "ipa": "[poʊstpˈoʊn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "延期；推遲"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "postponement",
+          "ipa": "[poʊstpˈoʊnmənt]",
+          "meaning_zh": "延期",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "postpone a meeting",
+          "meaning_zh": "延後會議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We postponed the meeting until Friday.",
+          "zh": "我們將會議延至星期五。"
+        }
+      ]
+    }
+  }
+}

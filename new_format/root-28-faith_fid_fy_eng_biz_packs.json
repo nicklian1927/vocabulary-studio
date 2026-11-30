@@ -1,0 +1,337 @@
+{
+  "title": "字根單字 第 28 組（faith / fid / fy）",
+  "active_pack_id": "root_sec_28_faith_fid_fy",
+  "description": "",
+  "words": {
+    "faith": {
+      "word": "faith",
+      "ipa": "[fˈeɪθ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "信念；信任；信仰"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "faithful",
+          "ipa": "[fˈeɪθfəl]",
+          "meaning_zh": "忠誠的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have faith in",
+          "meaning_zh": "對…有信心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I have faith in our team.",
+          "zh": "我對我們的團隊有信心。"
+        }
+      ]
+    },
+    "confident": {
+      "word": "confident",
+      "ipa": "[kˈɑːnfɪdənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有自信的；確信的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "confidence",
+          "ipa": "[kˈɑːnfɪdəns]",
+          "meaning_zh": "信心",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "confident about",
+          "meaning_zh": "對…有信心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She is confident about the interview.",
+          "zh": "她對面試有信心。"
+        }
+      ]
+    },
+    "confidence": {
+      "word": "confidence",
+      "ipa": "[kˈɑːnfɪdəns]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "信心；信任；秘密"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "confident",
+          "ipa": "[kˈɑːnfɪdənt]",
+          "meaning_zh": "有自信的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "gain confidence",
+          "meaning_zh": "建立信心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Regular practice helps you gain confidence.",
+          "zh": "定期練習有助於建立信心。"
+        }
+      ]
+    },
+    "confide": {
+      "word": "confide",
+      "ipa": "[kənfˈaɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "吐露；向…傾訴"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "confidant",
+          "ipa": "[kˈɑːnfɪdˌɑːnt]",
+          "meaning_zh": "知己",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "confide in someone",
+          "meaning_zh": "向某人傾訴"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She confided in a trusted colleague.",
+          "zh": "她向一位信任的同事傾訴。"
+        }
+      ]
+    },
+    "confidant": {
+      "word": "confidant",
+      "ipa": "[kˈɑːnfɪdˌɑːnt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "知己；密友"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "confide",
+          "ipa": "[kənfˈaɪd]",
+          "meaning_zh": "傾訴",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "trusted confidant",
+          "meaning_zh": "值得信賴的知己"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He became her closest confidant.",
+          "zh": "他成為她最親近的知己。"
+        }
+      ]
+    },
+    "confidential": {
+      "word": "confidential",
+      "ipa": "[kˌɑːnfɪdˈɛnʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "機密的；保密的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "confidentiality",
+          "ipa": "[kˌɑːnfɪdˈɛnʃɪˈælɪɾi]",
+          "meaning_zh": "保密性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "confidential information",
+          "meaning_zh": "機密資訊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Keep all client information confidential.",
+          "zh": "請將所有客戶資訊保密。"
+        }
+      ]
+    },
+    "fidelity": {
+      "word": "fidelity",
+      "ipa": "[fɪdˈɛlɪɾi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "忠誠；精確度；保真度"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "faithfulness",
+          "ipa": "[fˈeɪθfəlnəs]",
+          "meaning_zh": "忠誠；忠實",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "high fidelity",
+          "meaning_zh": "高保真度"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The simulation reproduces the behavior with high fidelity.",
+          "zh": "模擬以高保真度重現該行為。"
+        }
+      ]
+    },
+    "defy": {
+      "word": "defy",
+      "ipa": "[dɪfˈaɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "違抗；藐視；使…難以做到"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "defiance",
+          "ipa": "[dɪfˈaɪəns]",
+          "meaning_zh": "違抗",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "defy expectations",
+          "meaning_zh": "超乎預期"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The results defied our expectations.",
+          "zh": "結果超乎我們的預期。"
+        }
+      ]
+    },
+    "diffident": {
+      "word": "diffident",
+      "ipa": "[dˈɪfɪdənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "缺乏自信的；羞怯的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "diffidence",
+          "ipa": "[dˈɪfɪdəns]",
+          "meaning_zh": "缺乏自信",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "diffident manner",
+          "meaning_zh": "羞怯的態度"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He seemed diffident during the interview.",
+          "zh": "他在面試中顯得缺乏自信。"
+        }
+      ]
+    },
+    "infidel": {
+      "word": "infidel",
+      "ipa": "[ˈɪnfɪdəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "異教徒；不信奉某宗教者（常含貶義）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "unbeliever",
+          "ipa": "[ʌnbɪlˈiːvɚ]",
+          "meaning_zh": "不信教者",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "label someone an infidel",
+          "meaning_zh": "稱某人為異教徒"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The historical text refers to outsiders as infidels.",
+          "zh": "這份歷史文獻將外來者稱為異教徒。"
+        }
+      ]
+    },
+    "perfidy": {
+      "word": "perfidy",
+      "ipa": "[pˈɜːfɪdi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "背信；不忠；背叛"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "perfidious",
+          "ipa": "[pɜːfˈɪdɪəs]",
+          "meaning_zh": "背信的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an act of perfidy",
+          "meaning_zh": "背信行為"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The betrayal was regarded as an act of perfidy.",
+          "zh": "這次背叛被視為背信行為。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "title": "字根單字 第 31 組（spect / spic）",
+  "active_pack_id": "root_sec_31_spect_spic",
+  "description": "",
+  "words": {
+    "spectator": {
+      "word": "spectator",
+      "ipa": "[spɛktˈeɪɾɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "觀眾；旁觀者"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "audience",
+          "ipa": "[ˈɔːdiəns]",
+          "meaning_zh": "觀眾",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "sports spectators",
+          "meaning_zh": "體育賽事觀眾"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Spectators cheered for the team.",
+          "zh": "觀眾為球隊歡呼。"
+        }
+      ]
+    },
+    "aspect": {
+      "word": "aspect",
+      "ipa": "[ˈæspɛkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "方面；外觀"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "feature",
+          "ipa": "[fˈiːtʃɚ]",
+          "meaning_zh": "特徵",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "key aspect",
+          "meaning_zh": "關鍵面向"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We examined every aspect of the plan.",
+          "zh": "我們檢視了計畫的每個面向。"
+        }
+      ]
+    },
+    "expect": {
+      "word": "expect",
+      "ipa": "[ɛkspˈɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "期待；預期"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "expectation",
+          "ipa": "[ɛkspɪktˈeɪʃən]",
+          "meaning_zh": "期望",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "expect delays",
+          "meaning_zh": "預期延誤"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We expect traffic to increase.",
+          "zh": "我們預期流量會增加。"
+        }
+      ]
+    },
+    "inspect": {
+      "word": "inspect",
+      "ipa": "[ɪnspˈɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "檢查；視察"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inspection",
+          "ipa": "[ɪnspˈɛkʃən]",
+          "meaning_zh": "檢查",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "inspect equipment",
+          "meaning_zh": "檢查設備"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Engineers inspect the equipment regularly.",
+          "zh": "工程師定期檢查設備。"
+        }
+      ]
+    },
+    "prospect": {
+      "word": "prospect",
+      "ipa": "[pɹˈɑːspɛkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "前景；展望；潛在客戶"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prospective",
+          "ipa": "[pɹəspˈɛktɪv]",
+          "meaning_zh": "潛在的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "career prospects",
+          "meaning_zh": "職涯前景"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The job offers excellent career prospects.",
+          "zh": "這份工作提供良好的職涯前景。"
+        }
+      ]
+    },
+    "respect": {
+      "word": "respect",
+      "ipa": "[ɹɪspˈɛkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "尊敬；尊重"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "尊重；遵守"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "respectful",
+          "ipa": "[ɹɪspˈɛktfəl]",
+          "meaning_zh": "恭敬的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "mutual respect",
+          "meaning_zh": "相互尊重"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We respect different opinions.",
+          "zh": "我們尊重不同意見。"
+        }
+      ]
+    },
+    "suspect": {
+      "word": "suspect",
+      "ipa": "[səˈspɛkt] (verb); [ˈsʌspɛkt] (noun/adjective)",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "懷疑"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "嫌疑人"
+        },
+        {
+          "pos": "adjective",
+          "meaning_zh": "可疑的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "suspicion",
+          "ipa": "[səspˈɪʃən]",
+          "meaning_zh": "懷疑",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "suspect a fault",
+          "meaning_zh": "懷疑有故障"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I suspect a database connection issue.",
+          "zh": "我懷疑資料庫連線有問題。"
+        }
+      ]
+    },
+    "circumspect": {
+      "word": "circumspect",
+      "ipa": "[sˈɜːkəmspˌɛkt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "謹慎的；審慎的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "circumspection",
+          "ipa": "[sˌɜːkəmspˈɛkʃən]",
+          "meaning_zh": "審慎",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "circumspect approach",
+          "meaning_zh": "審慎的做法"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Be circumspect when sharing sensitive data.",
+          "zh": "分享敏感資料時要謹慎。"
+        }
+      ]
+    },
+    "perspective": {
+      "word": "perspective",
+      "ipa": "[pɚspˈɛktɪv]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "觀點；透視法"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "viewpoint",
+          "ipa": "[vjˈuːpɔɪnt]",
+          "meaning_zh": "觀點",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "from a different perspective",
+          "meaning_zh": "從不同角度"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Consider the problem from a different perspective.",
+          "zh": "從不同角度思考這個問題。"
+        }
+      ]
+    },
+    "retrospect": {
+      "word": "retrospect",
+      "ipa": "[ɹˈɛtɹəspˌɛkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "回顧；追溯"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "retrospective",
+          "ipa": "[ɹˌɛtɹoʊspˈɛktɪv]",
+          "meaning_zh": "回顧性的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "in retrospect",
+          "meaning_zh": "回想起來"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "In retrospect, we should have tested earlier.",
+          "zh": "回想起來，我們本應更早測試。"
+        }
+      ]
+    },
+    "conspicuous": {
+      "word": "conspicuous",
+      "ipa": "[kənspˈɪkjuːəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "顯眼的；引人注目的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inconspicuous",
+          "ipa": "[ɪnkənspˈɪkjuːəs]",
+          "meaning_zh": "不顯眼的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "conspicuous absence",
+          "meaning_zh": "明顯的缺席"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "His absence was conspicuous.",
+          "zh": "他的缺席十分引人注意。"
+        }
+      ]
+    },
+    "despicable": {
+      "word": "despicable",
+      "ipa": "[dɪspˈɪkəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "卑劣的；可鄙的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "despise",
+          "ipa": "[dɪspˈaɪz]",
+          "meaning_zh": "鄙視",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "despicable behavior",
+          "meaning_zh": "卑劣的行為"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Cheating customers is despicable behavior.",
+          "zh": "欺騙客戶是卑劣的行為。"
+        }
+      ]
+    }
+  }
+}

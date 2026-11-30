@@ -1,0 +1,255 @@
+{
+  "title": "字根單字 第 06 組（cycl）",
+  "active_pack_id": "root_sec_06_cycl",
+  "description": "",
+  "words": {
+    "cycle": {
+      "word": "cycle",
+      "ipa": "[sˈaɪkəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "循環；週期"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "循環；騎自行車"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cyclical",
+          "ipa": "[sˈaɪklɪkəl]",
+          "meaning_zh": "週期性的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "development cycle",
+          "meaning_zh": "開發週期"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We shortened the development cycle.",
+          "zh": "我們縮短了開發週期。"
+        }
+      ]
+    },
+    "bicycle": {
+      "word": "bicycle",
+      "ipa": "[ˈbaɪsɪkəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "自行車"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "騎自行車"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cyclist",
+          "ipa": "[sˈaɪklɪst]",
+          "meaning_zh": "自行車騎士",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "ride a bicycle",
+          "meaning_zh": "騎自行車"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She rides a bicycle to work.",
+          "zh": "她騎自行車上班。"
+        }
+      ]
+    },
+    "cyclical": {
+      "word": "cyclical",
+      "ipa": "[sˈaɪklɪkəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "週期性的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "periodic",
+          "ipa": "[pˌiərɪˈɑːdɪk]",
+          "meaning_zh": "週期性的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "cyclical demand",
+          "meaning_zh": "週期性需求"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Demand follows a cyclical pattern.",
+          "zh": "需求呈現週期性的模式。"
+        }
+      ]
+    },
+    "cyclone": {
+      "word": "cyclone",
+      "ipa": "[sˈaɪkloʊn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "氣旋；旋風"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "storm",
+          "ipa": "[stˈoːrm]",
+          "meaning_zh": "暴風雨",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "tropical cyclone",
+          "meaning_zh": "熱帶氣旋"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A tropical cyclone approached the coast.",
+          "zh": "一個熱帶氣旋接近海岸。"
+        }
+      ]
+    },
+    "encyclopedia": {
+      "word": "encyclopedia",
+      "ipa": "[ɛnsˌaɪkloʊpˈiːdiə]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "百科全書"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "encyclopedic",
+          "ipa": "[ɛnsˌaɪkloʊpˈiːdɪk]",
+          "meaning_zh": "百科全書式的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "online encyclopedia",
+          "meaning_zh": "線上百科全書"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I checked an online encyclopedia.",
+          "zh": "我查閱了線上百科全書。"
+        }
+      ]
+    },
+    "motorcycle": {
+      "word": "motorcycle",
+      "ipa": "[mˈoʊɾɚsˌaɪkəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "摩托車"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "motorcyclist",
+          "ipa": "[mˈoʊɾɚsˌaɪklɪst]",
+          "meaning_zh": "摩托車騎士",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "ride a motorcycle",
+          "meaning_zh": "騎摩托車"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He rides a motorcycle to work.",
+          "zh": "他騎摩托車上班。"
+        }
+      ]
+    },
+    "recycle": {
+      "word": "recycle",
+      "ipa": "[rɪsˈaɪkəl]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "回收；再利用"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recycling",
+          "ipa": "[rɪsˈaɪklɪŋ]",
+          "meaning_zh": "回收利用",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "recycle plastic",
+          "meaning_zh": "回收塑膠"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our office recycles paper and plastic.",
+          "zh": "我們的辦公室回收紙張和塑膠。"
+        }
+      ]
+    },
+    "tricycle": {
+      "word": "tricycle",
+      "ipa": "[trˈaɪsɪkəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "三輪車"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "bicycle",
+          "ipa": "[ˈbaɪsɪkəl]",
+          "meaning_zh": "自行車",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "ride a tricycle",
+          "meaning_zh": "騎三輪車"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The child learned to ride a tricycle.",
+          "zh": "孩子學會了騎三輪車。"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "title": "字根單字 第 25 組（rupt）",
+  "active_pack_id": "root_sec_25_rupt",
+  "description": "",
+  "words": {
+    "rupture": {
+      "word": "rupture",
+      "ipa": "[ɹˈʌptʃɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "破裂；斷裂"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "使破裂"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "tear",
+          "ipa": "[tˈɪɹ]",
+          "meaning_zh": "裂口",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "rupture a pipe",
+          "meaning_zh": "使管線破裂"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Excessive pressure ruptured the pipe.",
+          "zh": "過高的壓力使管線破裂。"
+        }
+      ]
+    },
+    "abrupt": {
+      "word": "abrupt",
+      "ipa": "[ɐbɹˈʌpt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "突然的；唐突的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "abruptly",
+          "ipa": "[ɐbɹˈʌptli]",
+          "meaning_zh": "突然地",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "abrupt change",
+          "meaning_zh": "突然的變化"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The abrupt change surprised everyone.",
+          "zh": "這個突然的變化讓大家驚訝。"
+        }
+      ]
+    },
+    "bankrupt": {
+      "word": "bankrupt",
+      "ipa": "[bˈæŋkɹʌpt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "破產的"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "使破產"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "破產者"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "bankruptcy",
+          "ipa": "[bˈæŋkɹʌptsi]",
+          "meaning_zh": "破產",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "go bankrupt",
+          "meaning_zh": "破產"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company went bankrupt last year.",
+          "zh": "公司去年破產了。"
+        }
+      ]
+    },
+    "corrupt": {
+      "word": "corrupt",
+      "ipa": "[kɚɹˈʌpt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "腐敗的；損壞的"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "使腐敗；損壞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "corruption",
+          "ipa": "[kɚɹˈʌpʃən]",
+          "meaning_zh": "貪腐；資料損壞",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "corrupt data",
+          "meaning_zh": "損壞的資料"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The failure corrupted several files.",
+          "zh": "這次故障損壞了數個檔案。"
+        }
+      ]
+    },
+    "disrupt": {
+      "word": "disrupt",
+      "ipa": "[dɪsɹˈʌpt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "擾亂；中斷"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disruption",
+          "ipa": "[dɪsɹˈʌpʃən]",
+          "meaning_zh": "中斷；擾亂",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "disrupt services",
+          "meaning_zh": "擾亂服務"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The outage disrupted online services.",
+          "zh": "停機事件中斷了線上服務。"
+        }
+      ]
+    },
+    "erupt": {
+      "word": "erupt",
+      "ipa": "[ɪɹˈʌpt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "爆發；噴發"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "eruption",
+          "ipa": "[ɪɹˈʌpʃən]",
+          "meaning_zh": "爆發；噴發",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "erupt into applause",
+          "meaning_zh": "爆發出掌聲"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The audience erupted into applause.",
+          "zh": "觀眾爆發出熱烈掌聲。"
+        }
+      ]
+    },
+    "interrupt": {
+      "word": "interrupt",
+      "ipa": "[ˈɪntɚɹˌʌpt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "打斷；中斷"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "interruption",
+          "ipa": "[ˌɪntɚɹˈʌpʃən]",
+          "meaning_zh": "中斷",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "interrupt a process",
+          "meaning_zh": "中斷程序"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Do not interrupt the update process.",
+          "zh": "不要中斷更新程序。"
+        }
+      ]
+    }
+  }
+}

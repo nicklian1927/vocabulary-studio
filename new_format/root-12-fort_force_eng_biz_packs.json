@@ -1,0 +1,285 @@
+{
+  "title": "字根單字 第 12 組（fort / force）",
+  "active_pack_id": "root_sec_12_fort_force",
+  "description": "",
+  "words": {
+    "fort": {
+      "word": "fort",
+      "ipa": "[fˈɔːɹt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "堡壘；要塞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fortress",
+          "ipa": "[fˈɔːɹtɹəs]",
+          "meaning_zh": "大型要塞",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "build a fort",
+          "meaning_zh": "建造堡壘"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "They visited an old fort.",
+          "zh": "他們參觀了一座古老的堡壘。"
+        }
+      ]
+    },
+    "comfort": {
+      "word": "comfort",
+      "ipa": "[kˈʌmfɚt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "舒適；安慰"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "安慰"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "comfortable",
+          "ipa": "[kˈʌmftəbəl]",
+          "meaning_zh": "舒適的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "provide comfort",
+          "meaning_zh": "提供安慰"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Her words comforted him.",
+          "zh": "她的話安慰了他。"
+        }
+      ]
+    },
+    "effort": {
+      "word": "effort",
+      "ipa": "[ˈɛfɚt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "努力；力氣"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "endeavor",
+          "ipa": "[ɛndˈɛvɚ]",
+          "meaning_zh": "努力；嘗試",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "make an effort",
+          "meaning_zh": "付出努力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We made an effort to improve.",
+          "zh": "我們努力尋求改善。"
+        }
+      ]
+    },
+    "fortify": {
+      "word": "fortify",
+      "ipa": "[fˈɔːɹɾᵻfˌaɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "加固；強化"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fortification",
+          "ipa": "[fˌɔːɹɾɪfɪkˈeɪʃən]",
+          "meaning_zh": "防禦工事；強化",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "fortify defenses",
+          "meaning_zh": "強化防禦"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The team fortified its defenses.",
+          "zh": "團隊強化了防禦。"
+        }
+      ]
+    },
+    "fortitude": {
+      "word": "fortitude",
+      "ipa": "[fˈɔːɹɾɪtˌuːd]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "堅韌；剛毅"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "resilience",
+          "ipa": "[ɹɪsˈɪliəns]",
+          "meaning_zh": "韌性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "show great fortitude",
+          "meaning_zh": "展現極大的堅毅"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She showed great fortitude during the crisis.",
+          "zh": "她在危機中展現極大的堅毅。"
+        }
+      ]
+    },
+    "fortress": {
+      "word": "fortress",
+      "ipa": "[fˈɔːɹtɹəs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "大型要塞；堡壘"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fort",
+          "ipa": "[fˈɔːɹt]",
+          "meaning_zh": "堡壘",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "ancient fortress",
+          "meaning_zh": "古老的要塞"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The fortress overlooks the city.",
+          "zh": "這座要塞俯瞰城市。"
+        }
+      ]
+    },
+    "force": {
+      "word": "force",
+      "ipa": "[fˈoːɹs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "力量；武力"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "強迫"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "forceful",
+          "ipa": "[fˈoːɹsfəl]",
+          "meaning_zh": "強而有力的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "force someone to act",
+          "meaning_zh": "迫使某人採取行動"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The error forced us to restart.",
+          "zh": "這個錯誤迫使我們重新啟動。"
+        }
+      ]
+    },
+    "enforce": {
+      "word": "enforce",
+      "ipa": "[ɛnfˈoːɹs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "執行；強制實施"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "enforcement",
+          "ipa": "[ɛnfˈoːɹsmənt]",
+          "meaning_zh": "執行；執法",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "enforce a policy",
+          "meaning_zh": "執行政策"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We enforce strict security policies.",
+          "zh": "我們嚴格執行安全政策。"
+        }
+      ]
+    },
+    "reinforce": {
+      "word": "reinforce",
+      "ipa": "[ɹˌiːɪnfˈoːɹs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "加強；增援"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reinforcement",
+          "ipa": "[ɹˌiːɪnfˈoːɹsmənt]",
+          "meaning_zh": "強化；增援",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "reinforce security",
+          "meaning_zh": "加強安全性"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "These tests reinforce system reliability.",
+          "zh": "這些測試強化系統可靠性。"
+        }
+      ]
+    }
+  }
+}

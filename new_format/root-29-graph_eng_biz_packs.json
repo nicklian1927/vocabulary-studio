@@ -1,0 +1,259 @@
+{
+  "title": "字根單字 第 29 組（graph）",
+  "active_pack_id": "root_sec_29_graph",
+  "description": "",
+  "words": {
+    "graph": {
+      "word": "graph",
+      "ipa": "[ɡɹˈæf]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "圖表；圖形"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "以圖表呈現"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "graphic",
+          "ipa": "[ɡɹˈæfɪk]",
+          "meaning_zh": "圖像的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "line graph",
+          "meaning_zh": "折線圖"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The graph shows changes in CPU usage.",
+          "zh": "這張圖表顯示 CPU 使用率的變化。"
+        }
+      ]
+    },
+    "autograph": {
+      "word": "autograph",
+      "ipa": "[ˈɔːɾəɡɹˌæf]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "親筆簽名"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "親筆簽名"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "signature",
+          "ipa": "[sˈɪɡnɪtʃɚ]",
+          "meaning_zh": "簽名",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "sign an autograph",
+          "meaning_zh": "親筆簽名"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The actor signed autographs for fans.",
+          "zh": "演員為粉絲簽名。"
+        }
+      ]
+    },
+    "bibliography": {
+      "word": "bibliography",
+      "ipa": "[bˌɪblɪˈɑːɡɹəfi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "參考書目；文獻目錄"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "bibliographic",
+          "ipa": "[bˌɪblɪəɡɹˈæfɪk]",
+          "meaning_zh": "書目資料的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "annotated bibliography",
+          "meaning_zh": "附註書目"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Include a bibliography in your report.",
+          "zh": "請在報告中加入參考書目。"
+        }
+      ]
+    },
+    "biography": {
+      "word": "biography",
+      "ipa": "[baɪˈɑːɡɹəfi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "人物傳記"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "biographer",
+          "ipa": "[baɪˈɑːɡɹəfɚ]",
+          "meaning_zh": "傳記作家",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "write a biography",
+          "meaning_zh": "撰寫傳記"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She wrote a biography of the scientist.",
+          "zh": "她撰寫了這位科學家的傳記。"
+        }
+      ]
+    },
+    "calligraphy": {
+      "word": "calligraphy",
+      "ipa": "[kælˈɪɡɹəfi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "書法；書法藝術"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "calligrapher",
+          "ipa": "[kælˈɪɡɹəfɚ]",
+          "meaning_zh": "書法家",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "practice calligraphy",
+          "meaning_zh": "練習書法"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He practices calligraphy every morning.",
+          "zh": "他每天早上練習書法。"
+        }
+      ]
+    },
+    "geography": {
+      "word": "geography",
+      "ipa": "[dʒɪˈɑːɡɹəfi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "地理學；地理環境"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "geographical",
+          "ipa": "[dʒˌɪəɡɹˈæfɪkəl]",
+          "meaning_zh": "地理的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "physical geography",
+          "meaning_zh": "自然地理學"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She studied geography at university.",
+          "zh": "她在大學修讀地理學。"
+        }
+      ]
+    },
+    "paragraph": {
+      "word": "paragraph",
+      "ipa": "[pˈæɹəɡɹˌæf]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "段落"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sentence",
+          "ipa": "[sˈɛntəns]",
+          "meaning_zh": "句子",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "opening paragraph",
+          "meaning_zh": "開頭段落"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Summarize the main idea in one paragraph.",
+          "zh": "用一個段落概述主要觀點。"
+        }
+      ]
+    },
+    "photograph": {
+      "word": "photograph",
+      "ipa": "[fˈoʊɾəɡɹˌæf]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "照片"
+        },
+        {
+          "pos": "verb",
+          "meaning_zh": "拍攝"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "photography",
+          "ipa": "[fətˈɑːɡɹəfi]",
+          "meaning_zh": "攝影",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "take a photograph",
+          "meaning_zh": "拍照"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She took a photograph of the building.",
+          "zh": "她拍了一張這棟建築的照片。"
+        }
+      ]
+    }
+  }
+}

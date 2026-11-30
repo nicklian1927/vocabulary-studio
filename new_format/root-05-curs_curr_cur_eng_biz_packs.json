@@ -1,0 +1,311 @@
+{
+  "title": "字根單字 第 05 組（curs / curr / cur）",
+  "active_pack_id": "root_sec_05_curs_curr_cur",
+  "description": "",
+  "words": {
+    "cursor": {
+      "word": "cursor",
+      "ipa": "[kˈɜːsɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "游標；光標"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pointer",
+          "ipa": "[pˈɔɪntɚ]",
+          "meaning_zh": "指標",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "move the cursor",
+          "meaning_zh": "移動游標"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Move the cursor to the search box.",
+          "zh": "將游標移至搜尋框。"
+        }
+      ]
+    },
+    "cursory": {
+      "word": "cursory",
+      "ipa": "[kˈɜːsɚri]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "草率的；粗略的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "superficial",
+          "ipa": "[sˈuːpɚfˈɪʃəl]",
+          "meaning_zh": "表面的；不深入的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a cursory review",
+          "meaning_zh": "粗略審查"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A cursory review missed several errors.",
+          "zh": "粗略的審查漏掉了幾個錯誤。"
+        }
+      ]
+    },
+    "excursion": {
+      "word": "excursion",
+      "ipa": "[ɛkskˈɜːʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "遠足；短途旅行"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "outing",
+          "ipa": "[ˈaʊɾɪŋ]",
+          "meaning_zh": "出遊",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "go on an excursion",
+          "meaning_zh": "去遠足"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We went on a short excursion.",
+          "zh": "我們進行了一趟短途旅行。"
+        }
+      ]
+    },
+    "incursion": {
+      "word": "incursion",
+      "ipa": "[ɪnkˈɜːʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "入侵；侵入"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "invasion",
+          "ipa": "[ɪnvˈeɪʒən]",
+          "meaning_zh": "入侵",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "military incursion",
+          "meaning_zh": "軍事入侵"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The report described a military incursion.",
+          "zh": "報告描述了一次軍事入侵。"
+        }
+      ]
+    },
+    "precursor": {
+      "word": "precursor",
+      "ipa": "[prɪkˈɜːsɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "先驅；前兆"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "forerunner",
+          "ipa": "[fˈɔːrʌnɚ]",
+          "meaning_zh": "先驅",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a precursor to change",
+          "meaning_zh": "改變的前兆"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The prototype was a precursor to the final product.",
+          "zh": "原型是最終產品的前身。"
+        }
+      ]
+    },
+    "current": {
+      "word": "current",
+      "ipa": "[kˈɜːrənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "目前的；現行的"
+        },
+        {
+          "pos": "noun",
+          "meaning_zh": "水流；氣流；電流"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "currently",
+          "ipa": "[kˈɜːrəntli]",
+          "meaning_zh": "目前",
+          "pos": "adverb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "current version",
+          "meaning_zh": "目前版本"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The current version supports encryption.",
+          "zh": "目前版本支援加密。"
+        }
+      ]
+    },
+    "concurrent": {
+      "word": "concurrent",
+      "ipa": "[kənkˈɜːrənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "同時發生的；並行的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "concurrency",
+          "ipa": "[kənkˈɜːrənsi]",
+          "meaning_zh": "並行；併發",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "concurrent requests",
+          "meaning_zh": "並行請求"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The server handles concurrent requests.",
+          "zh": "伺服器處理並行請求。"
+        }
+      ]
+    },
+    "currency": {
+      "word": "currency",
+      "ipa": "[kˈɜːrənsi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "貨幣；流通"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "money",
+          "ipa": "[mˈʌni]",
+          "meaning_zh": "金錢",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "foreign currency",
+          "meaning_zh": "外幣"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The invoice is issued in local currency.",
+          "zh": "發票以當地貨幣開立。"
+        }
+      ]
+    },
+    "occur": {
+      "word": "occur",
+      "ipa": "[əkˈɜː]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "發生；浮現"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "occurrence",
+          "ipa": "[əkˈɜːrəns]",
+          "meaning_zh": "發生；事件",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an error occurs",
+          "meaning_zh": "發生錯誤"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "An error occurred during deployment.",
+          "zh": "部署期間發生了錯誤。"
+        }
+      ]
+    },
+    "recur": {
+      "word": "recur",
+      "ipa": "[rɪkˈɜː]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "重現；復發"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recurrence",
+          "ipa": "[rɪkˈɜːrəns]",
+          "meaning_zh": "再次發生",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a problem recurs",
+          "meaning_zh": "問題再次發生"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The same issue may recur under load.",
+          "zh": "同樣的問題可能在負載下再次發生。"
+        }
+      ]
+    }
+  }
+}

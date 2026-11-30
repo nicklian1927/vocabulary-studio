@@ -1,0 +1,247 @@
+{
+  "title": "字根單字 第 20 組（path）",
+  "active_pack_id": "root_sec_20_path",
+  "description": "",
+  "words": {
+    "pathetic": {
+      "word": "pathetic",
+      "ipa": "[pɐθˈɛɾɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "可憐的；差勁的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pitiful",
+          "ipa": "[pˈɪɾɪfəl]",
+          "meaning_zh": "可憐的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pathetic excuse",
+          "meaning_zh": "差勁的藉口"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "That was a pathetic excuse.",
+          "zh": "那是個差勁的藉口。"
+        }
+      ]
+    },
+    "pathology": {
+      "word": "pathology",
+      "ipa": "[pæθˈɑːlədʒi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "病理學；病變"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pathological",
+          "ipa": "[pˌæθəlˈɑːdʒɪkəl]",
+          "meaning_zh": "病理的；病態的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "clinical pathology",
+          "meaning_zh": "臨床病理學"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She specializes in clinical pathology.",
+          "zh": "她專精於臨床病理學。"
+        }
+      ]
+    },
+    "antipathy": {
+      "word": "antipathy",
+      "ipa": "[æntˈɪpəθi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "反感；厭惡"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "aversion",
+          "ipa": "[ɐvˈɜːʒən]",
+          "meaning_zh": "厭惡；反感",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "antipathy toward something",
+          "meaning_zh": "對某事的反感"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He expressed antipathy toward the proposal.",
+          "zh": "他表達了對該提案的反感。"
+        }
+      ]
+    },
+    "apathy": {
+      "word": "apathy",
+      "ipa": "[ˈæpəθi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "漠不關心；冷漠"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "apathetic",
+          "ipa": "[ˌæpɐθˈɛɾɪk]",
+          "meaning_zh": "冷漠的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "public apathy",
+          "meaning_zh": "公眾冷漠"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Public apathy concerned the organizers.",
+          "zh": "公眾的冷漠讓主辦方感到擔憂。"
+        }
+      ]
+    },
+    "empathy": {
+      "word": "empathy",
+      "ipa": "[ˈɛmpəθi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "同理心；感同身受"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "empathetic",
+          "ipa": "[ˌɛmpɐθˈɛɾɪk]",
+          "meaning_zh": "有同理心的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "show empathy",
+          "meaning_zh": "展現同理心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Good leaders show empathy.",
+          "zh": "優秀的領導者展現同理心。"
+        }
+      ]
+    },
+    "psychopath": {
+      "word": "psychopath",
+      "ipa": "[sˈaɪkoʊpˌæθ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "具有精神病態特徵的人"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "psychopathy",
+          "ipa": "[saɪkˈoʊpəθi]",
+          "meaning_zh": "精神病態",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "portray a psychopath",
+          "meaning_zh": "描繪具有精神病態特徵的人"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The novel portrays a fictional psychopath.",
+          "zh": "這部小說描繪一位虛構的精神病態人物。"
+        }
+      ]
+    },
+    "sympathy": {
+      "word": "sympathy",
+      "ipa": "[sˈɪmpəθi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "同情；共鳴；支持"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sympathetic",
+          "ipa": "[sˌɪmpəθˈɛɾɪk]",
+          "meaning_zh": "有同情心的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "express sympathy",
+          "meaning_zh": "表達同情"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She expressed sympathy for the family.",
+          "zh": "她向這個家庭表達同情。"
+        }
+      ]
+    },
+    "telepathy": {
+      "word": "telepathy",
+      "ipa": "[təlˈɛpəθi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "心靈感應；讀心術"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "telepathic",
+          "ipa": "[tˌɛlɪpˈæθɪk]",
+          "meaning_zh": "心靈感應的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "believe in telepathy",
+          "meaning_zh": "相信心靈感應"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "There is no reliable evidence for telepathy.",
+          "zh": "沒有可靠證據支持心靈感應。"
+        }
+      ]
+    }
+  }
+}
