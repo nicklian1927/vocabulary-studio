@@ -1,0 +1,111 @@
+{
+  "schema_version": 1,
+  "cycle_state": {
+    "active_strategy_id": "FORGETTING_CURVE",
+    "pending_strategy_id": null,
+    "scoring_strategy_id": "FORGETTING_CURVE",
+    "cycle_size": 20,
+    "remaining_quotas": {
+      "1": 1,
+      "2": 1,
+      "3": 1,
+      "4": 0,
+      "5": 0
+    },
+    "last_decay_sweep_at": "2026-12-03T15:31:26+08:00"
+  },
+  "tiers": {
+    "tier-1": {
+      "tier": 1,
+      "freq_min": 0,
+      "freq_max": 0,
+      "words": {}
+    },
+    "tier-2": {
+      "tier": 2,
+      "freq_min": 0,
+      "freq_max": 0,
+      "words": {}
+    },
+    "tier-3": {
+      "tier": 3,
+      "freq_min": 0,
+      "freq_max": 0,
+      "words": {}
+    },
+    "tier-4": {
+      "tier": 4,
+      "freq_min": 0,
+      "freq_max": 0,
+      "words": {}
+    },
+    "tier-5": {
+      "tier": 5,
+      "freq_min": 0,
+      "freq_max": 1,
+      "words": {}
+    }
+  },
+  "words": {
+    "vocal": {
+      "word_key": "vocal",
+      "tier": 5,
+      "score": 89,
+      "freq_times": 0
+    },
+    "vocabulary": {
+      "word_key": "vocabulary",
+      "tier": 5,
+      "score": 89,
+      "freq_times": 0
+    },
+    "vocation": {
+      "word_key": "vocation",
+      "tier": 5,
+      "score": 89,
+      "freq_times": 0
+    },
+    "advocate": {
+      "word_key": "advocate",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    },
+    "equivocate": {
+      "word_key": "equivocate",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    },
+    "convoke": {
+      "word_key": "convoke",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    },
+    "evoke": {
+      "word_key": "evoke",
+      "tier": 5,
+      "score": 89,
+      "freq_times": 0
+    },
+    "invoke": {
+      "word_key": "invoke",
+      "tier": 5,
+      "score": 89,
+      "freq_times": 0
+    },
+    "provoke": {
+      "word_key": "provoke",
+      "tier": 5,
+      "score": 89,
+      "freq_times": 0
+    },
+    "revoke": {
+      "word_key": "revoke",
+      "tier": 5,
+      "score": 89,
+      "freq_times": 0
+    }
+  }
+}

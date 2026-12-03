@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "cycle_state": {
+    "active_strategy_id": "FORGETTING_CURVE",
+    "pending_strategy_id": null,
+    "scoring_strategy_id": "FORGETTING_CURVE",
+    "cycle_size": 20,
+    "remaining_quotas": {
+      "1": 6,
+      "2": 5,
+      "3": 5,
+      "4": 2,
+      "5": 1
+    },
+    "last_decay_sweep_at": "2026-12-03T06:50:52+08:00"
+  },
+  "tiers": {
+    "tier-1": {
+      "tier": 1,
+      "freq_min": 0,
+      "freq_max": 0,
+      "words": {}
+    },
+    "tier-2": {
+      "tier": 2,
+      "freq_min": 0,
+      "freq_max": 0,
+      "words": {}
+    },
+    "tier-3": {
+      "tier": 3,
+      "freq_min": 0,
+      "freq_max": 0,
+      "words": {}
+    },
+    "tier-4": {
+      "tier": 4,
+      "freq_min": 0,
+      "freq_max": 0,
+      "words": {}
+    },
+    "tier-5": {
+      "tier": 5,
+      "freq_min": 1,
+      "freq_max": 2,
+      "words": {}
+    }
+  },
+  "words": {
+    "divide": {
+      "word_key": "divide",
+      "tier": 5,
+      "score": 99,
+      "freq_times": 2
+    },
+    "dividend": {
+      "word_key": "dividend",
+      "tier": 5,
+      "score": 97,
+      "freq_times": 2
+    },
+    "individual": {
+      "word_key": "individual",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    },
+    "subdivide": {
+      "word_key": "subdivide",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    },
+    "division": {
+      "word_key": "division",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    },
+    "divisible": {
+      "word_key": "divisible",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    },
+    "indivisible": {
+      "word_key": "indivisible",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    },
+    "divisive": {
+      "word_key": "divisive",
+      "tier": 5,
+      "score": 94,
+      "freq_times": 1
+    }
+  }
+}
