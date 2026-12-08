@@ -1,0 +1,1141 @@
+{
+  "title": "V-ing 動名詞與固定句型－生活英文",
+  "active_pack_id": "gerund_v_ing_daily_01",
+  "description": "16 個常接 V-ing 的動詞與 11 個固定句型。每項含生活短句、完整例句、常用搭配及相關詞彙；短句優先簡短自然。",
+  "words": {
+    "avoid": {
+      "word": "avoid",
+      "ipa": "[əˈvɔɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "避免做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prevent",
+          "ipa": "[prɪˈvɛnt]",
+          "meaning_zh": "防止",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "avoid + V-ing",
+          "meaning_zh": "避免做……"
+        },
+        {
+          "phrase": "avoid eating out",
+          "meaning_zh": "避免外食"
+        },
+        {
+          "phrase": "avoid making mistakes",
+          "meaning_zh": "避免犯錯"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Avoid eating too late.",
+          "zh": "避免太晚吃東西。"
+        },
+        {
+          "en": "I avoid drinking coffee after dinner because it keeps me awake.",
+          "zh": "我避免晚餐後喝咖啡，因為那會讓我睡不著。"
+        }
+      ]
+    },
+    "mind": {
+      "word": "mind",
+      "ipa": "[maɪnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "介意做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "object to",
+          "ipa": "[əbˈdʒɛkt tu]",
+          "meaning_zh": "反對",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "mind + V-ing",
+          "meaning_zh": "介意做……"
+        },
+        {
+          "phrase": "mind waiting",
+          "meaning_zh": "介意等待"
+        },
+        {
+          "phrase": "mind opening the window",
+          "meaning_zh": "介意打開窗戶"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Do you mind waiting?",
+          "zh": "你介意等一下嗎？"
+        },
+        {
+          "en": "Would you mind turning down the music while I study?",
+          "zh": "我讀書時，你介意把音樂轉小聲一點嗎？"
+        }
+      ]
+    },
+    "postpone": {
+      "word": "postpone",
+      "ipa": "[poʊstˈpoʊn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "延後做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "put off",
+          "ipa": "[pʊt ɔf]",
+          "meaning_zh": "延後",
+          "pos": "phrasal verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "postpone + V-ing",
+          "meaning_zh": "延後做……"
+        },
+        {
+          "phrase": "postpone moving house",
+          "meaning_zh": "延後搬家"
+        },
+        {
+          "phrase": "postpone making a decision",
+          "meaning_zh": "延後做決定"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Let’s postpone going out.",
+          "zh": "我們晚點再出門吧。"
+        },
+        {
+          "en": "We postponed visiting the zoo because of the heavy rain.",
+          "zh": "因為下大雨，我們延後了去動物園的計畫。"
+        }
+      ]
+    },
+    "delay": {
+      "word": "delay",
+      "ipa": "[dɪˈleɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "延遲做……、延後做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "postpone",
+          "ipa": "[poʊstˈpoʊn]",
+          "meaning_zh": "延後",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "delay + V-ing",
+          "meaning_zh": "延遲做……、延後做……"
+        },
+        {
+          "phrase": "delay leaving home",
+          "meaning_zh": "延後離家"
+        },
+        {
+          "phrase": "delay paying the bill",
+          "meaning_zh": "延後支付帳單"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Don’t delay getting help.",
+          "zh": "不要拖延尋求幫助。"
+        },
+        {
+          "en": "We delayed leaving the house until the rain stopped.",
+          "zh": "我們等到雨停才出門。"
+        }
+      ]
+    },
+    "consider": {
+      "word": "consider",
+      "ipa": "[kənˈsɪdər]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "考慮做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "think about",
+          "ipa": "[θɪŋk əˈbaʊt]",
+          "meaning_zh": "考慮",
+          "pos": "phrasal verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "consider + V-ing",
+          "meaning_zh": "考慮做……"
+        },
+        {
+          "phrase": "consider buying a bike",
+          "meaning_zh": "考慮買腳踏車"
+        },
+        {
+          "phrase": "consider moving abroad",
+          "meaning_zh": "考慮搬到國外"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Consider taking the bus.",
+          "zh": "考慮搭公車吧。"
+        },
+        {
+          "en": "I’m considering joining a gym near my home.",
+          "zh": "我正在考慮加入住家附近的健身房。"
+        }
+      ]
+    },
+    "suggest": {
+      "word": "suggest",
+      "ipa": "[səˈdʒɛst]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "建議做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recommend",
+          "ipa": "[ˌrɛkəˈmɛnd]",
+          "meaning_zh": "推薦；建議",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "suggest + V-ing",
+          "meaning_zh": "建議做……"
+        },
+        {
+          "phrase": "suggest eating at home",
+          "meaning_zh": "建議在家吃飯"
+        },
+        {
+          "phrase": "suggest taking a break",
+          "meaning_zh": "建議休息一下"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I suggest leaving early.",
+          "zh": "我建議早點出發。"
+        },
+        {
+          "en": "My friend suggested taking the train instead of driving.",
+          "zh": "我的朋友建議搭火車，而不是開車。"
+        }
+      ]
+    },
+    "finish": {
+      "word": "finish",
+      "ipa": "[ˈfɪnɪʃ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "完成做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "complete",
+          "ipa": "[kəmˈpliːt]",
+          "meaning_zh": "完成",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "finish + V-ing",
+          "meaning_zh": "完成做……"
+        },
+        {
+          "phrase": "finish washing the dishes",
+          "meaning_zh": "洗完碗"
+        },
+        {
+          "phrase": "finish reading a book",
+          "meaning_zh": "讀完一本書"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I finished cooking dinner.",
+          "zh": "我煮完晚餐了。"
+        },
+        {
+          "en": "Let’s go for a walk after I finish cleaning the kitchen.",
+          "zh": "等我打掃完廚房，我們就去散步吧。"
+        }
+      ]
+    },
+    "quit": {
+      "word": "quit",
+      "ipa": "[kwɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "停止做……、戒掉……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "give up",
+          "ipa": "[ɡɪv ʌp]",
+          "meaning_zh": "放棄；戒掉",
+          "pos": "phrasal verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "quit + V-ing",
+          "meaning_zh": "停止做……、戒掉……"
+        },
+        {
+          "phrase": "quit smoking",
+          "meaning_zh": "戒菸"
+        },
+        {
+          "phrase": "quit drinking soda",
+          "meaning_zh": "戒喝汽水"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I quit drinking soda.",
+          "zh": "我戒掉喝汽水了。"
+        },
+        {
+          "en": "My brother quit smoking to improve his health.",
+          "zh": "我哥哥為了改善健康而戒菸。"
+        }
+      ]
+    },
+    "appreciate": {
+      "word": "appreciate",
+      "ipa": "[əˈpriːʃieɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "感謝……；珍惜……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "value",
+          "ipa": "[ˈvæljuː]",
+          "meaning_zh": "珍惜；重視",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "appreciate + V-ing",
+          "meaning_zh": "感謝……；珍惜……"
+        },
+        {
+          "phrase": "appreciate being invited",
+          "meaning_zh": "感謝受到邀請"
+        },
+        {
+          "phrase": "appreciate having free time",
+          "meaning_zh": "珍惜有空閒時間"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I appreciate you helping.",
+          "zh": "謝謝你幫忙。"
+        },
+        {
+          "en": "I really appreciate you taking the time to listen to me.",
+          "zh": "我真的很感謝你花時間聽我說話。"
+        }
+      ]
+    },
+    "recommend": {
+      "word": "recommend",
+      "ipa": "[ˌrɛkəˈmɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "推薦做……；建議做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "suggest",
+          "ipa": "[səˈdʒɛst]",
+          "meaning_zh": "建議",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "recommend + V-ing",
+          "meaning_zh": "推薦做……；建議做……"
+        },
+        {
+          "phrase": "recommend booking in advance",
+          "meaning_zh": "建議提前預訂"
+        },
+        {
+          "phrase": "recommend trying local food",
+          "meaning_zh": "推薦品嚐當地美食"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I recommend booking early.",
+          "zh": "我建議提早預訂。"
+        },
+        {
+          "en": "I recommend visiting the night market when you come to town.",
+          "zh": "你來這個城鎮時，我推薦你去逛夜市。"
+        }
+      ]
+    },
+    "keep": {
+      "word": "keep",
+      "ipa": "[kiːp]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "持續做……；一直做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "continue",
+          "ipa": "[kənˈtɪnjuː]",
+          "meaning_zh": "繼續",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "keep + V-ing",
+          "meaning_zh": "持續做……；一直做……"
+        },
+        {
+          "phrase": "keep trying",
+          "meaning_zh": "繼續嘗試"
+        },
+        {
+          "phrase": "keep asking questions",
+          "meaning_zh": "持續提問"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Keep practicing every day.",
+          "zh": "每天持續練習。"
+        },
+        {
+          "en": "If you keep walking straight, you’ll see the station on your left.",
+          "zh": "如果你繼續直走，就會看到車站在你的左邊。"
+        }
+      ]
+    },
+    "practice": {
+      "word": "practice",
+      "ipa": "[ˈpræktɪs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "練習做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "rehearse",
+          "ipa": "[rɪˈhɝːs]",
+          "meaning_zh": "排練；預演",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "practice + V-ing",
+          "meaning_zh": "練習做……"
+        },
+        {
+          "phrase": "practice speaking English",
+          "meaning_zh": "練習說英文"
+        },
+        {
+          "phrase": "practice playing the piano",
+          "meaning_zh": "練習彈鋼琴"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I practice speaking English.",
+          "zh": "我練習說英文。"
+        },
+        {
+          "en": "She practices driving with her father every Sunday morning.",
+          "zh": "她每個星期日早上都和爸爸練習開車。"
+        }
+      ]
+    },
+    "anticipate": {
+      "word": "anticipate",
+      "ipa": "[ænˈtɪsəpeɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "預期會做……；預料……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "expect",
+          "ipa": "[ɪkˈspɛkt]",
+          "meaning_zh": "預期（常接 to V）",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "anticipate + V-ing",
+          "meaning_zh": "預期會做……；預料……"
+        },
+        {
+          "phrase": "anticipate arriving late",
+          "meaning_zh": "預期會晚到"
+        },
+        {
+          "phrase": "anticipate spending more",
+          "meaning_zh": "預期會花更多錢"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I anticipate arriving late.",
+          "zh": "我預計會晚到。"
+        },
+        {
+          "en": "We anticipate spending more time outdoors once the weather gets warmer.",
+          "zh": "我們預期天氣變暖後會花更多時間在戶外。"
+        }
+      ]
+    },
+    "resume": {
+      "word": "resume",
+      "ipa": "[rɪˈzuːm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "恢復做……；重新開始做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "restart",
+          "ipa": "[ˌriːˈstɑːrt]",
+          "meaning_zh": "重新開始",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "resume + V-ing",
+          "meaning_zh": "恢復做……；重新開始做……"
+        },
+        {
+          "phrase": "resume exercising",
+          "meaning_zh": "恢復運動"
+        },
+        {
+          "phrase": "resume reading",
+          "meaning_zh": "繼續閱讀"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I resumed exercising today.",
+          "zh": "我今天恢復運動了。"
+        },
+        {
+          "en": "After taking a short break, she resumed studying for her exam.",
+          "zh": "短暫休息後，她繼續為考試讀書。"
+        }
+      ]
+    },
+    "discontinue": {
+      "word": "discontinue",
+      "ipa": "[ˌdɪskənˈtɪnjuː]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "中止做……；停止提供或生產……（較正式）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "stop",
+          "ipa": "[stɑːp]",
+          "meaning_zh": "停止",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "discontinue + V-ing",
+          "meaning_zh": "中止做……；停止提供或生產……（較正式）"
+        },
+        {
+          "phrase": "discontinue using a product",
+          "meaning_zh": "停止使用某產品"
+        },
+        {
+          "phrase": "discontinue selling a product",
+          "meaning_zh": "停止販售某產品"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I discontinued using it.",
+          "zh": "我停止使用它了。"
+        },
+        {
+          "en": "The local shop discontinued selling plastic bags last month.",
+          "zh": "附近的商店上個月停止販售塑膠袋。"
+        }
+      ]
+    },
+    "risk": {
+      "word": "risk",
+      "ipa": "[rɪsk]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "冒著……的風險"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "take a chance",
+          "ipa": "[teɪk ə tʃæns]",
+          "meaning_zh": "冒險試試",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "risk + V-ing",
+          "meaning_zh": "冒著……的風險"
+        },
+        {
+          "phrase": "risk missing the train",
+          "meaning_zh": "冒著錯過火車的風險"
+        },
+        {
+          "phrase": "risk losing your keys",
+          "meaning_zh": "冒著弄丟鑰匙的風險"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Don’t risk getting hurt.",
+          "zh": "別冒著受傷的風險。"
+        },
+        {
+          "en": "If we leave too late, we risk missing the last bus home.",
+          "zh": "如果我們太晚出發，就可能錯過回家的末班公車。"
+        }
+      ]
+    },
+    "have fun": {
+      "word": "have fun",
+      "ipa": "[hæv fʌn]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "做……很愉快"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "have a good time",
+          "ipa": "[hæv ə ɡʊd taɪm]",
+          "meaning_zh": "玩得愉快",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have fun + V-ing",
+          "meaning_zh": "做……很愉快"
+        },
+        {
+          "phrase": "have fun cooking together",
+          "meaning_zh": "一起做飯很開心"
+        },
+        {
+          "phrase": "have fun playing games",
+          "meaning_zh": "玩遊戲玩得開心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Have fun exploring!",
+          "zh": "探索得開心！"
+        },
+        {
+          "en": "We had fun making pizza together at home last night.",
+          "zh": "昨晚我們在家一起做披薩，玩得很開心。"
+        }
+      ]
+    },
+    "have a good time": {
+      "word": "have a good time",
+      "ipa": "[hæv ə ɡʊd taɪm]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "做……很愉快；玩得開心"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "have fun",
+          "ipa": "[hæv fʌn]",
+          "meaning_zh": "玩得愉快",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have a good time + V-ing",
+          "meaning_zh": "做……很愉快；玩得開心"
+        },
+        {
+          "phrase": "have a good time dancing",
+          "meaning_zh": "跳舞跳得很開心"
+        },
+        {
+          "phrase": "have a good time chatting",
+          "meaning_zh": "聊天聊得很開心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Have a good time swimming!",
+          "zh": "游泳游得開心！"
+        },
+        {
+          "en": "We had a good time walking around the old town and taking photos.",
+          "zh": "我們在老城區散步和拍照，玩得很開心。"
+        }
+      ]
+    },
+    "have trouble": {
+      "word": "have trouble",
+      "ipa": "[hæv ˈtrʌbəl]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "做……有困難"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "have difficulty",
+          "ipa": "[hæv ˈdɪfɪkəlti]",
+          "meaning_zh": "有困難",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have trouble + V-ing",
+          "meaning_zh": "做……有困難"
+        },
+        {
+          "phrase": "have trouble falling asleep",
+          "meaning_zh": "難以入睡"
+        },
+        {
+          "phrase": "have trouble finding parking",
+          "meaning_zh": "很難找到停車位"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I have trouble sleeping.",
+          "zh": "我有睡眠困擾。"
+        },
+        {
+          "en": "I had trouble finding my way back to the hotel.",
+          "zh": "我很難找到回飯店的路。"
+        }
+      ]
+    },
+    "have difficulty": {
+      "word": "have difficulty",
+      "ipa": "[hæv ˈdɪfɪkəlti]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "做……有困難"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "have trouble",
+          "ipa": "[hæv ˈtrʌbəl]",
+          "meaning_zh": "有困難",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have difficulty + V-ing",
+          "meaning_zh": "做……有困難"
+        },
+        {
+          "phrase": "have difficulty understanding English",
+          "meaning_zh": "難以理解英文"
+        },
+        {
+          "phrase": "have difficulty hearing clearly",
+          "meaning_zh": "難以聽清楚"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I have difficulty concentrating.",
+          "zh": "我很難專心。"
+        },
+        {
+          "en": "My grandmother has difficulty reading small print without her glasses.",
+          "zh": "我奶奶不戴眼鏡時，很難看清小字。"
+        }
+      ]
+    },
+    "have a hard time": {
+      "word": "have a hard time",
+      "ipa": "[hæv ə hɑːrd taɪm]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "做……很吃力；很難做到……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "have a difficult time",
+          "ipa": "[hæv ə ˈdɪfɪkəlt taɪm]",
+          "meaning_zh": "做某事很吃力",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have a hard time + V-ing",
+          "meaning_zh": "做……很吃力；很難做到……"
+        },
+        {
+          "phrase": "have a hard time sleeping",
+          "meaning_zh": "很難入睡"
+        },
+        {
+          "phrase": "have a hard time focusing",
+          "meaning_zh": "很難專心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I have a hard time sleeping.",
+          "zh": "我很難入睡。"
+        },
+        {
+          "en": "I had a hard time remembering everyone’s name at the party.",
+          "zh": "在派對上，我很難記住每個人的名字。"
+        }
+      ]
+    },
+    "have a difficult time": {
+      "word": "have a difficult time",
+      "ipa": "[hæv ə ˈdɪfɪkəlt taɪm]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "做……很吃力；很難做到……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "have a hard time",
+          "ipa": "[hæv ə hɑːrd taɪm]",
+          "meaning_zh": "做某事很吃力",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have a difficult time + V-ing",
+          "meaning_zh": "做……很吃力；很難做到……"
+        },
+        {
+          "phrase": "have a difficult time adjusting",
+          "meaning_zh": "很難適應"
+        },
+        {
+          "phrase": "have a difficult time sleeping",
+          "meaning_zh": "很難入睡"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I had a difficult time adjusting.",
+          "zh": "我很難適應。"
+        },
+        {
+          "en": "She had a difficult time getting used to living alone.",
+          "zh": "她很難適應獨居生活。"
+        }
+      ]
+    },
+    "be busy": {
+      "word": "be busy",
+      "ipa": "[biː ˈbɪzi]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "忙於做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "be occupied with",
+          "ipa": "[biː ˈɑːkjəpaɪd wɪð]",
+          "meaning_zh": "忙於",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be busy + V-ing",
+          "meaning_zh": "忙於做……"
+        },
+        {
+          "phrase": "be busy cooking dinner",
+          "meaning_zh": "忙著煮晚餐"
+        },
+        {
+          "phrase": "be busy packing",
+          "meaning_zh": "忙著打包行李"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I’m busy cooking dinner.",
+          "zh": "我正忙著煮晚餐。"
+        },
+        {
+          "en": "My parents are busy preparing food for the family gathering.",
+          "zh": "我爸媽正忙著為家庭聚會準備食物。"
+        }
+      ]
+    },
+    "feel like": {
+      "word": "feel like",
+      "ipa": "[fiːl laɪk]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "想要做……；有做……的心情"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "want",
+          "ipa": "[wɑːnt]",
+          "meaning_zh": "想要（常接 to V）",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "feel like + V-ing",
+          "meaning_zh": "想要做……；有做……的心情"
+        },
+        {
+          "phrase": "feel like eating out",
+          "meaning_zh": "想外食"
+        },
+        {
+          "phrase": "feel like staying home",
+          "meaning_zh": "想待在家"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I feel like walking.",
+          "zh": "我想散步。"
+        },
+        {
+          "en": "I don’t feel like cooking tonight, so let’s order some food.",
+          "zh": "我今晚不想煮飯，所以我們叫外送吧。"
+        }
+      ]
+    },
+    "burst out": {
+      "word": "burst out",
+      "ipa": "[bɝːst aʊt]",
+      "class_type": [
+        {
+          "pos": "phrasal verb",
+          "meaning_zh": "突然開始……（常用於笑或哭）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "burst into",
+          "ipa": "[bɝːst ˈɪntuː]",
+          "meaning_zh": "突然開始（接名詞，如 laughter）",
+          "pos": "phrasal verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "burst out + V-ing",
+          "meaning_zh": "突然開始……（常用於笑或哭）"
+        },
+        {
+          "phrase": "burst out laughing",
+          "meaning_zh": "突然大笑"
+        },
+        {
+          "phrase": "burst out crying",
+          "meaning_zh": "突然哭了起來"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She burst out laughing.",
+          "zh": "她突然大笑起來。"
+        },
+        {
+          "en": "The children burst out laughing when their dad told a silly joke.",
+          "zh": "爸爸講了一個搞笑的笑話時，孩子們突然大笑起來。"
+        }
+      ]
+    },
+    "go": {
+      "word": "go",
+      "ipa": "[ɡoʊ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "去從事某項活動（go + V-ing）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "head out",
+          "ipa": "[hɛd aʊt]",
+          "meaning_zh": "出門；出發",
+          "pos": "phrasal verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "go + V-ing",
+          "meaning_zh": "去從事某項活動（go + V-ing）"
+        },
+        {
+          "phrase": "go shopping",
+          "meaning_zh": "去購物"
+        },
+        {
+          "phrase": "go swimming",
+          "meaning_zh": "去游泳"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Let’s go shopping.",
+          "zh": "我們去購物吧。"
+        },
+        {
+          "en": "We usually go hiking in the mountains on weekends.",
+          "zh": "我們通常在週末去山上健行。"
+        }
+      ]
+    },
+    "be worth one's while": {
+      "word": "be worth one's while",
+      "ipa": "[biː wɝːθ wʌnz waɪl]",
+      "class_type": [
+        {
+          "pos": "verb phrase",
+          "meaning_zh": "值得某人花時間或精力做……"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "be worth doing",
+          "ipa": "[biː wɝːθ ˈduːɪŋ]",
+          "meaning_zh": "值得做",
+          "pos": "verb phrase"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be worth one's while + V-ing",
+          "meaning_zh": "值得某人花時間或精力做……"
+        },
+        {
+          "phrase": "be worth your while checking",
+          "meaning_zh": "值得你花時間查看"
+        },
+        {
+          "phrase": "be worth your while asking",
+          "meaning_zh": "值得你花時間詢問"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It’s worth your while asking.",
+          "zh": "值得你去問問看。"
+        },
+        {
+          "en": "It might be worth your while comparing prices before buying a new phone.",
+          "zh": "買新手機前花點時間比較價格，可能對你有幫助。"
+        }
+      ]
+    }
+  }
+}
