@@ -1,0 +1,662 @@
+{
+  "title": "形容詞 Level 2 第 1 組（頁碼 68-69）",
+  "active_pack_id": "adj_level2_sec_01_68_69",
+  "description": "",
+  "range": "1-20",
+  "words": {
+    "inevitable": {
+      "word": "inevitable",
+      "ipa": "[ɪnˈɛvətəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "必然發生的，無可避免的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inescapable",
+          "ipa": "[ˌɪnɪˈskepəbəl]",
+          "meaning_zh": "不可避免的；不可忽視的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The scientist said that a big earthquake in the near future is inevitable.",
+          "zh": "科學家說不久之後必定會發生一場大地震。"
+        }
+      ]
+    },
+    "legitimate": {
+      "word": "legitimate",
+      "ipa": "[ləˈdʒɪtəmət]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "合法的，正當的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "legal",
+          "ipa": "[ˈligəl]",
+          "meaning_zh": "合法的；法律的",
+          "pos": "adjective"
+        },
+        {
+          "word": "lawful",
+          "ipa": "[ˈlɔfəl]",
+          "meaning_zh": "合法的；依法的",
+          "pos": "adjective"
+        },
+        {
+          "word": "legitimacy",
+          "ipa": "[ləˈdʒɪtəməsɪ]",
+          "meaning_zh": "合法性，合理性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The bank insisted that they have been engaging in legitimate business practices.",
+          "zh": "銀行堅稱其一向從事合法的商業活動。"
+        }
+      ]
+    },
+    "superficial": {
+      "word": "superficial",
+      "ipa": "[ˌsupɚˈfɪʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "膚淺的，表面的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "external",
+          "ipa": "[ɪkˈstɝnl]",
+          "meaning_zh": "外面的，外部的",
+          "pos": "adjective"
+        },
+        {
+          "word": "shallow",
+          "ipa": "[ˈʃælo]",
+          "meaning_zh": "膚淺的；淺的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Jane and Jack was not simply a superficial romantic comedy but a heartwarming film.",
+          "zh": "《珍與傑克》並非僅僅是一部膚淺的愛情喜劇，而是一部溫暖人心的電影。"
+        }
+      ]
+    },
+    "humble": {
+      "word": "humble",
+      "ipa": "[ˈhʌmbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "真誠的；謙虛的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "modest",
+          "ipa": "[ˈmɑdɪst]",
+          "meaning_zh": "謙虛的；端莊的",
+          "pos": "adjective"
+        },
+        {
+          "word": "low-key",
+          "ipa": "[ˈloˈki]",
+          "meaning_zh": "低調的，不張揚的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The sales manager made a humble apology to the client for the mistake in the order.",
+          "zh": "銷售經理為訂單出差向客戶真誠致歉。"
+        }
+      ]
+    },
+    "mandatory": {
+      "word": "mandatory",
+      "ipa": "[ˈmændəˌtɔrɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "強制的；法定的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "imperative",
+          "ipa": "[ɪmˈpɛrətɪv]",
+          "meaning_zh": "必要的；命令的",
+          "pos": "adjective"
+        },
+        {
+          "word": "compulsory",
+          "ipa": "[kəmˈpʌlsərɪ]",
+          "meaning_zh": "強制的，有義務的",
+          "pos": "adjective"
+        },
+        {
+          "word": "obligatory",
+          "ipa": "[əˈblɪgəˌtɔrɪ]",
+          "meaning_zh": "強制的，有義務的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The CEO told the employees that it is mandatory to attend the seminar.",
+          "zh": "執行長告知員工必須出席研討會。"
+        }
+      ]
+    },
+    "adjacent": {
+      "word": "adjacent",
+      "ipa": "[əˈdʒesənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "相鄰的，鄰近的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "nearby",
+          "ipa": "[ˈnɪrˌbaɪ]",
+          "meaning_zh": "附近的",
+          "pos": "adjective"
+        },
+        {
+          "word": "adjoining",
+          "ipa": "[əˈdʒɔɪnɪŋ]",
+          "meaning_zh": "相鄰的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adjacent to A",
+          "meaning_zh": "在 A 隔壁"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Meg's office is adjacent to my office.",
+          "zh": "梅格的辦公室在我的辦公室隔壁。"
+        }
+      ]
+    },
+    "confidential": {
+      "word": "confidential",
+      "ipa": "[ˌkɑnfəˈdɛnʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "機密的；表示信任的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "private",
+          "ipa": "[ˈpraɪvɪt]",
+          "meaning_zh": "私人的；私立的",
+          "pos": "adjective"
+        },
+        {
+          "word": "secret",
+          "ipa": "[ˈsikrɪt]",
+          "meaning_zh": "秘密的，不為人知的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Confidential documents must be stored in locked cabinets.",
+          "zh": "機密文件務必存放在上鎖的櫃子裡。"
+        }
+      ]
+    },
+    "courteous": {
+      "word": "courteous",
+      "ipa": "[ˈkɝtɪəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有禮貌的，謙恭的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "polite",
+          "ipa": "[pəˈlaɪt]",
+          "meaning_zh": "禮貌的，文雅的",
+          "pos": "adjective"
+        },
+        {
+          "word": "mannerly",
+          "ipa": "[ˈmænɚlɪ]",
+          "meaning_zh": "有禮貌的，客氣的",
+          "pos": "adjective"
+        },
+        {
+          "word": "courtesy",
+          "ipa": "[ˈkɝtəsɪ]",
+          "meaning_zh": "禮貌，禮節",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "A good salesclerk should greet the customers in a courteous manner.",
+          "zh": "優秀的銷售人員應當禮貌地問候顧客。"
+        }
+      ]
+    },
+    "consecutive": {
+      "word": "consecutive",
+      "ipa": "[kənˈsɛkjʊtɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "連續的，連貫的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "serial",
+          "ipa": "[ˈsɪrɪəl]",
+          "meaning_zh": "連續的，連環的",
+          "pos": "adjective"
+        },
+        {
+          "word": "successive",
+          "ipa": "[səkˈsɛsɪv]",
+          "meaning_zh": "連續的，接踵的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our company has posted profits for six consecutive years.",
+          "zh": "我們公司已經連續盈利六年了。"
+        }
+      ]
+    },
+    "diverse": {
+      "word": "diverse",
+      "ipa": "[daɪˈvɝs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "形形色色的；多樣的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "diversity",
+          "ipa": "[daɪˈvɝsətɪ]",
+          "meaning_zh": "多樣性，多樣化",
+          "pos": "noun"
+        },
+        {
+          "word": "diversify",
+          "ipa": "[daɪˈvɝsəˌfaɪ]",
+          "meaning_zh": "多樣化；多元經營",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The country is made up of many diverse cultures that must be preserved.",
+          "zh": "這個國家由形形色色的文化所組成，這些文化必須保存下來才行。"
+        }
+      ]
+    },
+    "intense": {
+      "word": "intense",
+      "ipa": "[ɪnˈtɛns]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "熱切的；認真的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "keen",
+          "ipa": "[kin]",
+          "meaning_zh": "敏銳的；強烈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "intensify",
+          "ipa": "[ɪnˈtɛnsəˌfaɪ]",
+          "meaning_zh": "加強，強化",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Craig had an intense discussion with the boss about business ethics.",
+          "zh": "克雷格跟老闆就商業倫理議題展開一場熱烈的討論。"
+        }
+      ]
+    },
+    "relevant": {
+      "word": "relevant",
+      "ipa": "[ˈrɛləvənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "相關的；合適的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "related",
+          "ipa": "[rɪˈletɪd]",
+          "meaning_zh": "相關的；有親戚關係的",
+          "pos": "adjective"
+        },
+        {
+          "word": "irrelevant",
+          "ipa": "[ɪˈrɛləvənt]",
+          "meaning_zh": "不相干的；無關緊要的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "He was asked to make his speech relevant to the current project.",
+          "zh": "他的演講內容被要求要和目前的企劃案有關。"
+        }
+      ]
+    },
+    "feasible": {
+      "word": "feasible",
+      "ipa": "[ˈfizəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "可行的；合理的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "viable",
+          "ipa": "[ˈvaɪəbəl]",
+          "meaning_zh": "可行的；養得活的",
+          "pos": "adjective"
+        },
+        {
+          "word": "feasibility",
+          "ipa": "[ˌfizəˈbɪlətɪ]",
+          "meaning_zh": "可行性；可能性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The factory managers decided 10 percent more output was feasible.",
+          "zh": "工廠經理認為產量增加 10% 是可行的。"
+        }
+      ]
+    },
+    "remote": {
+      "word": "remote",
+      "ipa": "[rɪˈmot]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "偏僻的，遙遠的；微乎其微的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "faraway",
+          "ipa": "[ˈfɑrəˌwe]",
+          "meaning_zh": "遙遠的；恍惚的",
+          "pos": "adjective"
+        },
+        {
+          "word": "unlikely",
+          "ipa": "[ʌnˈlaɪklɪ]",
+          "meaning_zh": "不太可能的；不像真的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "remote chance",
+          "meaning_zh": "機會渺茫"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Liz lives in a remote area, far from any town or city.",
+          "zh": "麗茲住在很偏僻的地方，離任何城鎮或都市都很遠。"
+        }
+      ]
+    },
+    "synthetic": {
+      "word": "synthetic",
+      "ipa": "[sɪnˈθɛtɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "人工的；合成的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "artificial",
+          "ipa": "[ˌɑrtəˈfɪʃəl]",
+          "meaning_zh": "人工的；矯揉造作的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "It's bad for your health to consume beverages with synthetic flavoring.",
+          "zh": "飲用含人工香料的飲品有害健康。"
+        }
+      ]
+    },
+    "preceding": {
+      "word": "preceding",
+      "ipa": "[prɪˈsidɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "前一次的；在先的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "precede",
+          "ipa": "[prɪˈsid]",
+          "meaning_zh": "在…之前，先於",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "During the preceding meeting, one of the directors was dismissed.",
+          "zh": "有位董事在上次會議中被解雇了。"
+        }
+      ]
+    },
+    "discreet": {
+      "word": "discreet",
+      "ipa": "[dɪˈskrit]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "考慮周到的；謹慎的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "attentive",
+          "ipa": "[əˈtɛntɪv]",
+          "meaning_zh": "注意的；周到的",
+          "pos": "adjective"
+        },
+        {
+          "word": "considerate",
+          "ipa": "[kənˈsɪdərɪt]",
+          "meaning_zh": "體貼的；考慮周到的",
+          "pos": "adjective"
+        },
+        {
+          "word": "thoughtful",
+          "ipa": "[ˈθɔtfəl]",
+          "meaning_zh": "體貼的；考慮周到的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Scott Consulting is discreet with all client matters.",
+          "zh": "斯科特顧問公司對於客戶的事情向來考慮周到。"
+        }
+      ]
+    },
+    "abundant": {
+      "word": "abundant",
+      "ipa": "[əˈbʌndənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "豐富的，充足的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "plentiful",
+          "ipa": "[ˈplɛntəfəl]",
+          "meaning_zh": "豐富的，充足的",
+          "pos": "adjective"
+        },
+        {
+          "word": "abound",
+          "ipa": "[əˈbaʊnd]",
+          "meaning_zh": "富含；充滿",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The area was found to have abundant supplies of rare metal.",
+          "zh": "人們發現該區域擁有豐富的稀有金屬蘊藏。"
+        }
+      ]
+    },
+    "genuine": {
+      "word": "genuine",
+      "ipa": "[ˈdʒɛnjuɪn]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "真的，非偽造的；真誠的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "authentic",
+          "ipa": "[əˈθɛntɪk]",
+          "meaning_zh": "真實的；可信的",
+          "pos": "adjective"
+        },
+        {
+          "word": "bona fide",
+          "ipa": "[ˈbonəˈfaɪd]",
+          "meaning_zh": "真實的；真誠的",
+          "pos": "adjective"
+        },
+        {
+          "word": "fake",
+          "ipa": "[fek]",
+          "meaning_zh": "假的；冒牌的",
+          "pos": "adjective"
+        },
+        {
+          "word": "phony",
+          "ipa": "[ˈfonɪ]",
+          "meaning_zh": "假的；欺騙的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We looked over the document many times to make sure it was a genuine one.",
+          "zh": "我們反覆檢查很多次以確認這份文件是真的。"
+        }
+      ]
+    },
+    "enormous": {
+      "word": "enormous",
+      "ipa": "[ɪˈnɔrməs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "巨大的，龐大的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "huge",
+          "ipa": "[hjudʒ]",
+          "meaning_zh": "巨大的，龐大的",
+          "pos": "adjective"
+        },
+        {
+          "word": "immense",
+          "ipa": "[ɪˈmɛns]",
+          "meaning_zh": "廣大的；無邊無際的",
+          "pos": "adjective"
+        },
+        {
+          "word": "vast",
+          "ipa": "[væst]",
+          "meaning_zh": "龐大的；廣袤的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Solar energy has enormous potential which is yet to be tapped.",
+          "zh": "太陽能擁有龐大的潛能，尚且有待開發。"
+        }
+      ]
+    }
+  }
+}

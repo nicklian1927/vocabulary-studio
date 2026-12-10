@@ -1,0 +1,625 @@
+{
+  "title": "動詞 Level 2 第 1 組（頁碼 24-25）",
+  "active_pack_id": "verb_level2_sec_01_24_25",
+  "description": "",
+  "range": "61-80",
+  "words": {
+    "impose": {
+      "word": "impose",
+      "ipa": "[ɪmˈpoz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "課（稅）；強制執行"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "levy",
+          "ipa": "[ˈlɛvɪ]",
+          "meaning_zh": "徵稅；徵收額",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "impose A on B",
+          "meaning_zh": "對 B 執行（徵收）A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The government imposed a new tax on goods and services.",
+          "zh": "政府對商品與服務課徵了一項新稅。"
+        }
+      ]
+    },
+    "classify": {
+      "word": "classify",
+      "ipa": "[ˈklæsəˌfaɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "分類；分級"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "classy",
+          "ipa": "[ˈklæsɪ]",
+          "meaning_zh": "時尚的；氣派的",
+          "pos": "adjective"
+        },
+        {
+          "word": "categorize",
+          "ipa": "[ˈkætəgəˌraɪz]",
+          "meaning_zh": "分類，歸類",
+          "pos": "verb"
+        },
+        {
+          "word": "sort",
+          "ipa": "[sɔrt]",
+          "meaning_zh": "分類；整理",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The secretary classified the documents by level of importance.",
+          "zh": "秘書將文件依重要程度分類。"
+        }
+      ]
+    },
+    "resume": {
+      "word": "resume",
+      "ipa": "[rɪˈzjum]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "恢復；（中斷後）重新開始"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "resumption",
+          "ipa": "[rɪˈzʌmpʃən]",
+          "meaning_zh": "（中斷後）重新開始；重返",
+          "pos": "noun"
+        },
+        {
+          "word": "restart",
+          "ipa": "[riˈstɑrt]",
+          "meaning_zh": "重新開始",
+          "pos": "verb"
+        },
+        {
+          "word": "renew",
+          "ipa": "[rɪˈnju]",
+          "meaning_zh": "更新；延長期限",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Assembly line 7 resumed operating in the display factory, after some repairs.",
+          "zh": "經過修理之後，7 號生產線在展示工廠重新恢復運作。"
+        }
+      ]
+    },
+    "retrieve": {
+      "word": "retrieve",
+      "ipa": "[rɪˈtriv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "復原；取回"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "retrieval",
+          "ipa": "[rɪˈtrivəl]",
+          "meaning_zh": "恢復，復原",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Matthew discarded the file and couldn't retrieve it.",
+          "zh": "馬修刪除了檔案，沒辦法復原。"
+        }
+      ]
+    },
+    "conform": {
+      "word": "conform",
+      "ipa": "[kənˈfɔrm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "遵守；符合"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "conform to a rule",
+          "meaning_zh": "遵守規則"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Most of the staff found it difficult to conform to the company's policy.",
+          "zh": "絕大多數的員工認為很難遵守公司的規定。"
+        }
+      ]
+    },
+    "waive": {
+      "word": "waive",
+      "ipa": "[wev]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "免除；撤回"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "waiver",
+          "ipa": "[ˈwevɚ]",
+          "meaning_zh": "免付協議；棄權聲明",
+          "pos": "noun"
+        },
+        {
+          "word": "relinquish",
+          "ipa": "[rɪˈlɪŋkwɪʃ]",
+          "meaning_zh": "放棄；拒絕",
+          "pos": "verb"
+        },
+        {
+          "word": "renounce",
+          "ipa": "[rɪˈnaʊns]",
+          "meaning_zh": "聲明放棄",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The museum waives the admission fees for city residents.",
+          "zh": "博物館免除市民的門票費用。"
+        }
+      ]
+    },
+    "forbid": {
+      "word": "forbid",
+      "ipa": "[fɚˈbɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "禁止；不准"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inhibit",
+          "ipa": "[ɪnˈhɪbɪt]",
+          "meaning_zh": "抑制；拘謹",
+          "pos": "verb"
+        },
+        {
+          "word": "ban",
+          "ipa": "[bæn]",
+          "meaning_zh": "禁止",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "forbid A from + V-ing",
+          "meaning_zh": "禁止 A 做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The rule forbids loitering on the museum grounds.",
+          "zh": "這項規定禁止民眾在博物館內遊蕩。"
+        }
+      ]
+    },
+    "revoke": {
+      "word": "revoke",
+      "ipa": "[rɪˈvok]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "撤銷；廢除"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "revocation",
+          "ipa": "[ˌrɛvəˈkeʃən]",
+          "meaning_zh": "吊銷；廢除",
+          "pos": "noun"
+        },
+        {
+          "word": "repeal",
+          "ipa": "[rɪˈpil]",
+          "meaning_zh": "撤銷；取消",
+          "pos": "verb"
+        },
+        {
+          "word": "abolish",
+          "ipa": "[əˈbɑlɪʃ]",
+          "meaning_zh": "廢止，廢除",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Larry's license was revoked after the traffic accident.",
+          "zh": "賴瑞出車禍之後，駕照被吊銷了。"
+        }
+      ]
+    },
+    "squeeze": {
+      "word": "squeeze",
+      "ipa": "[skwiz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "擠進；擠壓"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "compress",
+          "ipa": "[kəmˈprɛs]",
+          "meaning_zh": "壓縮；精簡",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "squeeze a lemon",
+          "meaning_zh": "擠檸檬"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I can squeeze that appointment in at three tomorrow.",
+          "zh": "我可以吧會面時間擠在明天下午 3 點。"
+        }
+      ]
+    },
+    "compel": {
+      "word": "compel",
+      "ipa": "[kəmˈpɛl]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "迫使，強迫"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "force",
+          "ipa": "[fors]",
+          "meaning_zh": "迫使，強迫",
+          "pos": "verb"
+        },
+        {
+          "word": "coerce",
+          "ipa": "[koˈɝs]",
+          "meaning_zh": "脅迫，威逼",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "compel A to + V",
+          "meaning_zh": "強迫 A 做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "An oil shortage will drive up gas prices and compel fuel conservation.",
+          "zh": "石油短缺將使得油價飆漲，迫使人們節約使用燃料。"
+        }
+      ]
+    },
+    "dismiss": {
+      "word": "dismiss",
+      "ipa": "[dɪsˈmɪs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "駁回；解散；開除"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dismissal",
+          "ipa": "[dɪsˈmɪsəl]",
+          "meaning_zh": "解散；免除",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "dismiss employees",
+          "meaning_zh": "解雇員工"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The public relations spokesperson dismissed rumors that the firm had financial problems.",
+          "zh": "公關部門的發言人駁斥了公司面臨財務問題的傳言。"
+        }
+      ]
+    },
+    "discard": {
+      "word": "discard",
+      "ipa": "[dɪsˈkɑrd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "丟棄，拋棄"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dump",
+          "ipa": "[dʌmp]",
+          "meaning_zh": "拋棄；亂丟",
+          "pos": "verb"
+        },
+        {
+          "word": "abandon",
+          "ipa": "[əˈbændən]",
+          "meaning_zh": "拋棄；放棄",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please discard recyclable trash in the bins provided.",
+          "zh": "請將可回收垃圾丟進所提供的垃圾桶。"
+        }
+      ]
+    },
+    "incorporate": {
+      "word": "incorporate",
+      "ipa": "[ɪnˈkɔrpəˌret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "融入；包括"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "incorporated",
+          "ipa": "[ɪnˈkɔrpəˌretɪd]",
+          "meaning_zh": "法人組織的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "incorporate a business",
+          "meaning_zh": "公司法人化"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our new line of sport shoes incorporates the latest trends.",
+          "zh": "我們的新款運動鞋系列融入了最新潮流。"
+        }
+      ]
+    },
+    "integrate": {
+      "word": "integrate",
+      "ipa": "[ˈɪntəˌgret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "融入群體；成為一體"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "combine",
+          "ipa": "[kəmˈbaɪn]",
+          "meaning_zh": "結合；兼具",
+          "pos": "verb"
+        },
+        {
+          "word": "unite",
+          "ipa": "[juˈnaɪt]",
+          "meaning_zh": "結合，聯合",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "After the merger, the board worked hard to integrate the corporate cultures of both firms.",
+          "zh": "雙方企業合併之後，董事會不遺餘力，欲將雙方的公司文化融為一體。"
+        }
+      ]
+    },
+    "embrace": {
+      "word": "embrace",
+      "ipa": "[ɪmˈbres]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "欣然接受；擁抱"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ms. Flores always embraces a charitable cause and works hard to raise funds.",
+          "zh": "佛羅瑞絲小姐總是熱衷於慈善事業並努力募款。"
+        }
+      ]
+    },
+    "enhance": {
+      "word": "enhance",
+      "ipa": "[ɪnˈhæns]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提高；增強"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "strengthen",
+          "ipa": "[ˈstrɛŋθən]",
+          "meaning_zh": "加強；鞏固",
+          "pos": "verb"
+        },
+        {
+          "word": "reinforce",
+          "ipa": "[ˌriɪnˈfors]",
+          "meaning_zh": "強化；鞏固",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "A series of investments has enhanced our status as a leading biochemical manufacturer.",
+          "zh": "一系列的投資已然提高我們的地位，成為生化產業製造商的領導者。"
+        }
+      ]
+    },
+    "consolidate": {
+      "word": "consolidate",
+      "ipa": "[kənˈsɑləˌdet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "合併；鞏固"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "consolidation",
+          "ipa": "[kənˌsɑləˈdeʃən]",
+          "meaning_zh": "合併；鞏固",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our production facilities across Europe will be consolidated in the new plant in Poland.",
+          "zh": "我們在歐洲各地的生產設施將併入波蘭的新廠房。"
+        }
+      ]
+    },
+    "penetrate": {
+      "word": "penetrate",
+      "ipa": "[ˈpɛnəˌtret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "穿過；滲透"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "penetration",
+          "ipa": "[ˌpɛnəˈtreʃən]",
+          "meaning_zh": "滲透；洞察力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The firm penetrated the computer market with an affordable new model.",
+          "zh": "那間公司以平價的新機型打入電腦市場。"
+        }
+      ]
+    },
+    "accumulate": {
+      "word": "accumulate",
+      "ipa": "[əˈkjumjəˌlet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "累積，積攢"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "accumulative",
+          "ipa": "[əˈkjumjələtɪv]",
+          "meaning_zh": "堆積的；積累而成的",
+          "pos": "adjective"
+        },
+        {
+          "word": "accrue",
+          "ipa": "[əˈkru]",
+          "meaning_zh": "積累；增多",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I've accumulated enough frequent flyer miles to travel from Tokyo to London for free.",
+          "zh": "我已經累積了足夠的飛行里程數，足以從東京免費飛到倫敦。"
+        }
+      ]
+    },
+    "stimulate": {
+      "word": "stimulate",
+      "ipa": "[ˈstɪmjəˌlet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "促進；刺激"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "stimulus",
+          "ipa": "[ˈstɪmjələs]",
+          "meaning_zh": "刺激；促進因素",
+          "pos": "noun"
+        },
+        {
+          "word": "arouse",
+          "ipa": "[əˈraʊz]",
+          "meaning_zh": "引起，喚起",
+          "pos": "verb"
+        },
+        {
+          "word": "excite",
+          "ipa": "[ɪkˈsaɪt]",
+          "meaning_zh": "使激動；激發",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The board approved a plan designed to stimulate employee interactions.",
+          "zh": "董事會核准一項促進員工交流的計畫。"
+        }
+      ]
+    }
+  }
+}

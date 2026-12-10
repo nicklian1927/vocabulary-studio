@@ -1,0 +1,416 @@
+{
+  "title": "形容詞 Level 1 第 1 組（頁碼 46-47）",
+  "active_pack_id": "adj_level1_sec_01_46_47",
+  "description": "",
+  "range": "81-100",
+  "words": {
+    "significant": {
+      "word": "significant",
+      "ipa": "[sɪgˈnɪfəkənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "顯著的；重要的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "significance",
+          "ipa": "[sɪgˈnɪfəkəns]",
+          "meaning_zh": "重要性；特殊含義",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "significant increase",
+          "meaning_zh": "大幅上升"
+        },
+        {
+          "phrase": "significant difference",
+          "meaning_zh": "顯著差異"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The report predicts a significant increase in oil prices.",
+          "zh": "這份報告預測油價將大幅上漲。"
+        }
+      ]
+    },
+    "specific": {
+      "word": "specific",
+      "ipa": "[spɪˈsɪfɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "明確的；特定的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "specify",
+          "ipa": "[ˈspɛsəˌfaɪ]",
+          "meaning_zh": "具體說明，明確指出",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a specific topic",
+          "meaning_zh": "特定的話題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Can you be more specific?",
+          "zh": "你能不能講得再明確一點？"
+        }
+      ]
+    },
+    "elementary": {
+      "word": "elementary",
+      "ipa": "[ˌɛləˈmɛntərɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "初級的，基本的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "basic",
+          "ipa": "[ˈbesɪk]",
+          "meaning_zh": "基礎的，根本的",
+          "pos": "adjective"
+        },
+        {
+          "word": "rudimentary",
+          "ipa": "[ˌrudəˈmɛntərɪ]",
+          "meaning_zh": "基本的，初步的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "These classes take students from elementary to advanced level.",
+          "zh": "這些課程幫助學生從初級學到高級。"
+        }
+      ]
+    },
+    "fairly": {
+      "word": "fairly",
+      "ipa": "[ˈfɛrlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "相當地；一定程度地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This isn't a top brand but is fairly popular among young people.",
+          "zh": "雖然這不是頂級品牌，但是在年輕族群中相當受歡迎。"
+        }
+      ]
+    },
+    "initially": {
+      "word": "initially",
+      "ipa": "[ɪˈnɪʃəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "一開始；最初"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The boss was initially opposed to my proposal.",
+          "zh": "一開始，老闆反對我的提案。"
+        }
+      ]
+    },
+    "immediately": {
+      "word": "immediately",
+      "ipa": "[ɪˈmidɪətlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "立即，馬上"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please contact the manufacturer immediately if there are any defects found in the product.",
+          "zh": "如果發現產品有任何瑕疵，請立即聯絡製造商。"
+        }
+      ]
+    },
+    "certainly": {
+      "word": "certainly",
+      "ipa": "[ˈsɝtnlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "一定，當然"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Jan and Susan are certainly welcome to join us for dinner tonight.",
+          "zh": "非常歡迎珍和蘇珊今晚和我們一起共進晚餐。"
+        }
+      ]
+    },
+    "relatively": {
+      "word": "relatively",
+      "ipa": "[ˈrɛlətɪvlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "比較上；相對來說"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Relatively affluent people tend to buy this product line.",
+          "zh": "往往是比較有錢的人會購買這個產品。"
+        }
+      ]
+    },
+    "hardly": {
+      "word": "hardly",
+      "ipa": "[ˈhɑrdlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "幾乎不；絕不"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We sat in the back row and could hardly hear the speaker.",
+          "zh": "我們坐在後排，幾乎聽不到講者說什麼。"
+        }
+      ]
+    },
+    "actually": {
+      "word": "actually",
+      "ipa": "[ˈæktʃuəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "實際上"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "actual",
+          "ipa": "[ˈæktʃuəl]",
+          "meaning_zh": "實際的，真正的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Actually, I am the manager of the Miami branch, not the Houston one.",
+          "zh": "事實上，我是邁阿密分公司的經理，而非休士頓分公司。"
+        }
+      ]
+    },
+    "eventually": {
+      "word": "eventually",
+      "ipa": "[ɪˈvɛntʃuəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "終於，最終"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "After long negotiations, we eventually reached an agreement.",
+          "zh": "經過漫長的協商後，我們終於達成協議了。"
+        }
+      ]
+    },
+    "otherwise": {
+      "word": "otherwise",
+      "ipa": "[ˈʌðɚˌwaɪz]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "否則，不然"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Don't forget to send your deposit in advance; otherwise, your reservation will not be processed.",
+          "zh": "請記得預先支付訂金，否則將不受理您的預訂。"
+        }
+      ]
+    },
+    "moreover": {
+      "word": "moreover",
+      "ipa": "[mɔrˈovɚ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "而且，此外"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The CEO is hard-working; moreover, he is quite decisive.",
+          "zh": "執行長非常認真，而且行事也很果斷。"
+        }
+      ]
+    },
+    "nevertheless": {
+      "word": "nevertheless",
+      "ipa": "[ˌnɛvɚðəˈlɛs]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "不過，儘管如此"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The climbing was difficult, but fun nevertheless.",
+          "zh": "登山雖然很困難，不過也很有趣。"
+        }
+      ]
+    },
+    "approximately": {
+      "word": "approximately",
+      "ipa": "[əˈprɑksəmətlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "大約，大概"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The flight is scheduled to arrive in approximately ten hours.",
+          "zh": "班機預計約在十個鐘頭後抵達。"
+        }
+      ]
+    },
+    "rarely": {
+      "word": "rarely",
+      "ipa": "[ˈrɛrlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "很少，難得"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We rarely have heavy snow like this in our area.",
+          "zh": "我們這一帶很少會下這麼大的雪。"
+        }
+      ]
+    },
+    "gradually": {
+      "word": "gradually",
+      "ipa": "[ˈgrædʒuəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "逐漸地；平緩地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Why have our sales been decreasing gradually?",
+          "zh": "為什麼我們的銷售額逐漸往下掉了呢？"
+        }
+      ]
+    },
+    "preferably": {
+      "word": "preferably",
+      "ipa": "[ˈprɛfərəblɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "更好地；最好"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I want to meet you tomorrow morning, preferably at ten.",
+          "zh": "我明天早上想見你，最好是約十點碰面。"
+        }
+      ]
+    },
+    "extremely": {
+      "word": "extremely",
+      "ipa": "[ɪkˈstrimlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "非常，極其"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Carl is extremely good at chess and plays it every day.",
+          "zh": "卡爾非常擅長西洋棋，而且他天天天下。"
+        }
+      ]
+    },
+    "understandably": {
+      "word": "understandably",
+      "ipa": "[ˌʌndɚˈstændəblɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "易懂地；可理解地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The colleagues were understandably shocked by her sudden resignation.",
+          "zh": "同事們因她突然辭職而感到震驚是可以理解的。"
+        }
+      ]
+    }
+  }
+}

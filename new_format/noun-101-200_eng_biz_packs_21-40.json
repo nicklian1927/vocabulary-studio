@@ -1,0 +1,608 @@
+{
+  "title": "名詞 Level 2 第 1 組（頁碼 112-113）",
+  "active_pack_id": "noun_level2_sec_01_112_113",
+  "description": "",
+  "range": "21-40",
+  "words": {
+    "certificate": {
+      "word": "certificate",
+      "ipa": "[sɚˈtɪfɪkət]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "證明；證書"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "license",
+          "ipa": "[ˈlaɪsns]",
+          "meaning_zh": "執照；許可證",
+          "pos": "noun"
+        },
+        {
+          "word": "certify",
+          "ipa": "[ˈsɝtəˌfaɪ]",
+          "meaning_zh": "證明，證實",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "In order to receive a Social Security number, you must present your birth certificate.",
+          "zh": "為取得社會安全碼，你必須出示出生證明。"
+        }
+      ]
+    },
+    "reminder": {
+      "word": "reminder",
+      "ipa": "[rɪˈmaɪndɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "提醒；提示"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "remind",
+          "ipa": "[rɪˈmaɪnd]",
+          "meaning_zh": "提醒",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Thank you for your kind reminder.",
+          "zh": "謝謝你的善意提醒。"
+        }
+      ]
+    },
+    "patronage": {
+      "word": "patronage",
+      "ipa": "[ˈpetrənɪdʒ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "贊助；惠顧"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "custom",
+          "ipa": "[ˈkʌstəm]",
+          "meaning_zh": "惠顧；光顧",
+          "pos": "noun"
+        },
+        {
+          "word": "trade",
+          "ipa": "[tred]",
+          "meaning_zh": "顧客；主顧",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The art gallery relies heavily on guest patronage for its operating funds.",
+          "zh": "這間美術館的營運資金極度仰賴訪客的光顧。"
+        }
+      ]
+    },
+    "acquaintance": {
+      "word": "acquaintance",
+      "ipa": "[əˈkwentəns]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "認識的人；熟人"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our CEO prefers to do business with acquaintances and friends.",
+          "zh": "我們執行長比較喜歡跟熟人及朋友做生意。"
+        }
+      ]
+    },
+    "hospitality": {
+      "word": "hospitality",
+      "ipa": "[ˌhɑspɪˈtælətɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "餐旅業；款待"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "hospitable",
+          "ipa": "[hɑˈspɪtəbəl]",
+          "meaning_zh": "好客的；招待周到的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "hospitality industry",
+          "meaning_zh": "餐旅業"
+        },
+        {
+          "phrase": "cordial hospitality",
+          "meaning_zh": "盛情款待"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The resort chain offers exceptional hospitality in over 100 cities worldwide.",
+          "zh": "這座連鎖度假村在世界各地一百多個城市提供優良的餐旅服務。"
+        }
+      ]
+    },
+    "pity": {
+      "word": "pity",
+      "ipa": "[ˈpɪtɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "同情，憐惜"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "compassion",
+          "ipa": "[kəmˈpæʃən]",
+          "meaning_zh": "同情，憐惜",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "It's a pity that...",
+          "meaning_zh": "可惜……"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The CEO had pity for the laid-off workers in the process of downsizing.",
+          "zh": "執行長很同情在組織縮編過程中遭到解雇的員工。"
+        }
+      ]
+    },
+    "enthusiasm": {
+      "word": "enthusiasm",
+      "ipa": "[ɪnˈθjuziˌæzəm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "熱忱；熱心"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "enthusiastic",
+          "ipa": "[ɪnˌθjuziˈæstɪk]",
+          "meaning_zh": "熱心的；熱情的",
+          "pos": "adjective"
+        },
+        {
+          "word": "eagerness",
+          "ipa": "[ˈigɚnɪs]",
+          "meaning_zh": "熱心；熱切",
+          "pos": "noun"
+        },
+        {
+          "word": "zeal",
+          "ipa": "[zil]",
+          "meaning_zh": "熱心；熱誠",
+          "pos": "noun"
+        },
+        {
+          "word": "passion",
+          "ipa": "[ˈpæʃən]",
+          "meaning_zh": "熱情",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Avery performs her job duties with great enthusiasm.",
+          "zh": "艾芙里滿懷熱忱盡忠職守。"
+        }
+      ]
+    },
+    "quest": {
+      "word": "quest",
+      "ipa": "[kwɛst]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "追求；尋求"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "on a quest for A",
+          "meaning_zh": "追求 A；尋求 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The athlete is on a quest for the gold medal at the Olympics.",
+          "zh": "這名運動員想在奧運上得到金牌。"
+        }
+      ]
+    },
+    "endeavor": {
+      "word": "endeavor",
+      "ipa": "[ɪnˈdɛvɚ]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 努力，盡力 / 動 努力，盡力"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "effort",
+          "ipa": "[ˈɛfɚt]",
+          "meaning_zh": "努力，盡力",
+          "pos": "noun"
+        },
+        {
+          "word": "exertion",
+          "ipa": "[ɪgˈzɝʃən]",
+          "meaning_zh": "努力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We must make every endeavor to win back our market share.",
+          "zh": "我們必須竭盡全力奪回市占率。"
+        }
+      ]
+    },
+    "evolution": {
+      "word": "evolution",
+      "ipa": "[ˌɛvəˈluʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "演變；發展"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evolve",
+          "ipa": "[ɪˈvɑlv]",
+          "meaning_zh": "演變；發展",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The successful project was the result of an evolution of many good ideas.",
+          "zh": "這項成功的企劃是改良了許多好點子而有的成果。"
+        }
+      ]
+    },
+    "transition": {
+      "word": "transition",
+      "ipa": "[trænˈzɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "過渡；轉變"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "transitional",
+          "ipa": "[trænˈzɪʃənəl]",
+          "meaning_zh": "過渡的；轉變的",
+          "pos": "adjective"
+        },
+        {
+          "word": "transit",
+          "ipa": "[ˈtrænsɪt]",
+          "meaning_zh": "過渡；轉變；運輸",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Although the office moved to another state, the staff found it easy to adjust to the transition.",
+          "zh": "雖然辦公室遷到了另一州，員工認為適應這段過渡期還算容易。"
+        }
+      ]
+    },
+    "compliance": {
+      "word": "compliance",
+      "ipa": "[kəmˈplaɪəns]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "依照；服從"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "observance",
+          "ipa": "[əbˈzɝvəns]",
+          "meaning_zh": "遵守；奉行",
+          "pos": "noun"
+        },
+        {
+          "word": "conformity",
+          "ipa": "[kənˈfɔrmətɪ]",
+          "meaning_zh": "遵守；順從",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our safety procedures are in compliance with the state regulations.",
+          "zh": "我們的安全程序符合州政府的法規。"
+        }
+      ]
+    },
+    "cluster": {
+      "word": "cluster",
+      "ipa": "[ˈklʌstɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "群；串；束；組"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "bunch",
+          "ipa": "[bʌntʃ]",
+          "meaning_zh": "群；串；束",
+          "pos": "noun"
+        },
+        {
+          "word": "crowd",
+          "ipa": "[kraʊd]",
+          "meaning_zh": "人群；一堆",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "In the provincial city, a cluster of IT companies has formed over the past decade.",
+          "zh": "十年來，許多資訊科技公司群聚在這座省級城市。"
+        }
+      ]
+    },
+    "quota": {
+      "word": "quota",
+      "ipa": "[ˈkwotə]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "配額；定額"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "allocation",
+          "ipa": "[ˌæləˈkeʃən]",
+          "meaning_zh": "分配，分派",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The manager set a new sales quota for salespersons.",
+          "zh": "經理為銷售員制定新的目標銷售額。"
+        }
+      ]
+    },
+    "array": {
+      "word": "array",
+      "ipa": "[əˈre]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "大量；一系列"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "selection",
+          "ipa": "[səˈlɛkʃən]",
+          "meaning_zh": "選擇，挑選",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an array of A",
+          "meaning_zh": "大量的 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "There is a wonderful array of food and drinks on the table.",
+          "zh": "桌上擺滿豐盛的食物和飲料。"
+        }
+      ]
+    },
+    "phase": {
+      "word": "phase",
+      "ipa": "[fez]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "階段；時期"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "stage",
+          "ipa": "[stedʒ]",
+          "meaning_zh": "階段；時期",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The mobile movie player was moved relatively quickly to a prototype phase.",
+          "zh": "那款行動電影播放器很快就進入製作原型的階段。"
+        }
+      ]
+    },
+    "spectrum": {
+      "word": "spectrum",
+      "ipa": "[ˈspɛktrəm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "光譜；範圍"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "range",
+          "ipa": "[rendʒ]",
+          "meaning_zh": "範圍；距離",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a broad/wide spectrum of A",
+          "meaning_zh": "各式各樣的 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our school offers a broad spectrum of classes for foreign language learners.",
+          "zh": "我們學校提供各式各樣的外語學習課程。"
+        }
+      ]
+    },
+    "fraction": {
+      "word": "fraction",
+      "ipa": "[ˈfrækʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "小部分；片段"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fragment",
+          "ipa": "[ˈfrægmənt]",
+          "meaning_zh": "碎片",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a fraction of A",
+          "meaning_zh": "一小部分的 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A growing fraction of store customers are buying from the vegetarian section.",
+          "zh": "在素食區購物的顧客比例逐漸提高。"
+        }
+      ]
+    },
+    "bulk": {
+      "word": "bulk",
+      "ipa": "[bʌlk]",
+      "class_type": [
+        {
+          "pos": "noun / adjective",
+          "meaning_zh": "名 大多數；大量 / 形 大量的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "volume",
+          "ipa": "[ˈvɑljəm]",
+          "meaning_zh": "體積；大量",
+          "pos": "noun"
+        },
+        {
+          "word": "mass",
+          "ipa": "[mæs]",
+          "meaning_zh": "大部分；大量",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "in bulk",
+          "meaning_zh": "大量"
+        },
+        {
+          "phrase": "bulk order",
+          "meaning_zh": "大量訂單"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The bulk of company branches are in Southeast Asia and Europe.",
+          "zh": "公司大多數的分部設在東南亞和歐洲。"
+        }
+      ]
+    },
+    "stake": {
+      "word": "stake",
+      "ipa": "[stek]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "股份；利害關係；賭注；風險"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "interest",
+          "ipa": "[ˈɪntərɪst]",
+          "meaning_zh": "股份；利息；利益",
+          "pos": "noun"
+        },
+        {
+          "word": "share",
+          "ipa": "[ʃɛr]",
+          "meaning_zh": "股份；股票",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "at stake",
+          "meaning_zh": "有風險；危在旦夕"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Pauline invested €11 million into the startup, giving her a 53 percent stake.",
+          "zh": "寶琳對這間新創公司投資 1,100 萬歐元，取得 53% 的股份。"
+        }
+      ]
+    }
+  }
+}

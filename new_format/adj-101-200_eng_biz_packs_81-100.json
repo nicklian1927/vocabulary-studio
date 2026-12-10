@@ -1,0 +1,451 @@
+{
+  "title": "形容詞 Level 2 第 1 組（頁碼 68-69）",
+  "active_pack_id": "adj_level2_sec_01_68_69",
+  "description": "",
+  "range": "81-100",
+  "words": {
+    "stagnant": {
+      "word": "stagnant",
+      "ipa": "[ˈstægnənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "停滯的；混濁的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sluggish",
+          "ipa": "[ˈslʌgɪʃ]",
+          "meaning_zh": "蕭條的；遲緩的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The economy is stagnant partly because people prefer saving to spending.",
+          "zh": "經濟停滯的部分原因是人們偏好儲蓄過於消費。"
+        }
+      ]
+    },
+    "contentious": {
+      "word": "contentious",
+      "ipa": "[kənˈtɛnʃəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "引發爭議的；愛爭論的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "contend",
+          "ipa": "[kənˈtɛnd]",
+          "meaning_zh": "爭論；對付",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The president finally dropped his contentious restructuring plan after facing fierce criticism.",
+          "zh": "在強烈的批評聲浪下，董事長終於放棄了備受爭議的改組計畫。"
+        }
+      ]
+    },
+    "austere": {
+      "word": "austere",
+      "ipa": "[ɔˈstɪr]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "嚴峻的；嚴苛的；樸素的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Under austere financial conditions, the company had to slash 20% of its workforce.",
+          "zh": "在嚴峻的財務情況下，公司必須削減 20% 的勞動力。"
+        }
+      ]
+    },
+    "beforehand": {
+      "word": "beforehand",
+      "ipa": "[bɪˈforˌhænd]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "提前；事先"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please make your reservations beforehand to secure a space at the event.",
+          "zh": "請提前預訂以確保活動座位。"
+        }
+      ]
+    },
+    "literally": {
+      "word": "literally",
+      "ipa": "[ˈlɪtərəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "照字面地；逐字地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "literal",
+          "ipa": "[ˈlɪtərəl]",
+          "meaning_zh": "字面意思的；逐字翻譯的",
+          "pos": "adjective"
+        },
+        {
+          "word": "literary",
+          "ipa": "[ˈlɪtəˌrɛrɪ]",
+          "meaning_zh": "文學的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ms. Jenner misunderstood her boss and took what he said literally.",
+          "zh": "珍娜小姐誤會老闆說的話，把字面意思當真了。"
+        }
+      ]
+    },
+    "regrettably": {
+      "word": "regrettably",
+      "ipa": "[rɪˈgrɛtəblɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "很遺憾地，很可惜地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Regrettably, your application has not been accepted.",
+          "zh": "很遺憾，您的申請未獲受理。"
+        }
+      ]
+    },
+    "virtually": {
+      "word": "virtually",
+      "ipa": "[ˈvɝtʃʊəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "幾乎；虛擬地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The entire city was virtually at a standstill during the blackout.",
+          "zh": "整座城市在停電期間幾乎處於停擺狀態。"
+        }
+      ]
+    },
+    "drastically": {
+      "word": "drastically",
+      "ipa": "[ˈdræstɪklɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "劇烈地；徹底地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "drastic",
+          "ipa": "[ˈdræstɪk]",
+          "meaning_zh": "激烈的；嚴厲的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our company drastically changed after the new CEO came in.",
+          "zh": "新執行長上任後，我們公司起了劇烈的變化。"
+        }
+      ]
+    },
+    "separately": {
+      "word": "separately",
+      "ipa": "[ˈsɛpərɪtlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "各自地，分別地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "separate",
+          "ipa": "[ˈsɛpəˌret]",
+          "meaning_zh": "各自的，分開的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ron and I decided to go to the trade show separately.",
+          "zh": "我和羅恩決定各自前往商展。"
+        }
+      ]
+    },
+    "definitely": {
+      "word": "definitely",
+      "ipa": "[ˈdɛfənɪtlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "一定；明確地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "define",
+          "ipa": "[dɪˈfaɪn]",
+          "meaning_zh": "解釋，說明",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I will definitely go on a trip to Europe this year.",
+          "zh": "我今年一定要去歐洲旅行。"
+        }
+      ]
+    },
+    "hence": {
+      "word": "hence",
+      "ipa": "[hɛns]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "因此；所以"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The company had posted losses for three consecutive years; hence, the CEO resigned.",
+          "zh": "那間公司已經連續虧損三年，執行長也因此辭職。"
+        }
+      ]
+    },
+    "subsequently": {
+      "word": "subsequently",
+      "ipa": "[ˈsʌbsɪˌkwɛntlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "接著，隨後"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "She bought an old house in the suburbs, and subsequently renovated it completely.",
+          "zh": "她在郊區買下一棟老房子，接著進行徹底整修。"
+        }
+      ]
+    },
+    "arguably": {
+      "word": "arguably",
+      "ipa": "[ˈɑrgjʊəblɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "大概，可能"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "argue",
+          "ipa": "[ˈɑrgju]",
+          "meaning_zh": "爭論，吵嘴",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This is arguably the best Madonna painted by Raffaello.",
+          "zh": "這幅畫可說是拉斐爾最好的聖母畫作。"
+        }
+      ]
+    },
+    "clockwise": {
+      "word": "clockwise",
+      "ipa": "[ˈklɑkˌwaɪz]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "順時針地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please state your opinions, going clockwise around the table.",
+          "zh": "請按順時針方向繞桌一圈，輪番陳述意見。"
+        }
+      ]
+    },
+    "eloquently": {
+      "word": "eloquently",
+      "ipa": "[ˈɛləkwəntlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "雄辯地；有說服力地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "eloquent",
+          "ipa": "[ˈɛləkwənt]",
+          "meaning_zh": "雄辯的；有說服力的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The president spoke eloquently on the benefits of the merger deal.",
+          "zh": "董事長滔滔不絕地說著企業合併的好處。"
+        }
+      ]
+    },
+    "legibly": {
+      "word": "legibly",
+      "ipa": "[ˈlɛdʒəblɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "字跡易讀地；清晰地"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This is an important document, so please write legibly in it.",
+          "zh": "這份文件非常重要，請書寫清楚。"
+        }
+      ]
+    },
+    "incidentally": {
+      "word": "incidentally",
+      "ipa": "[ˌɪnsəˈdɛntəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "順帶一提；不經意地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "incident",
+          "ipa": "[ˈɪnsədənt]",
+          "meaning_zh": "事件；插曲",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I know the deadline. Incidentally, is there enough left in the project budget?",
+          "zh": "我知道截止期限。順便問一下，企劃案剩餘的預算還夠用嗎？"
+        }
+      ]
+    },
+    "simultaneously": {
+      "word": "simultaneously",
+      "ipa": "[ˌsaɪməlˈtenɪəslɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "同時"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "A translation of the speech could be simultaneously heard during the broadcast.",
+          "zh": "廣播期間可同步收聽演講的譯文。"
+        }
+      ]
+    },
+    "presumably": {
+      "word": "presumably",
+      "ipa": "[prɪˈzuməblɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "大概；想必"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "presume",
+          "ipa": "[prɪˈzum]",
+          "meaning_zh": "推測；假定",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Jen presumably missed the bus because she is very late.",
+          "zh": "珍想必是錯過了公車，因為她大遲到。"
+        }
+      ]
+    },
+    "exponentially": {
+      "word": "exponentially",
+      "ipa": "[ˌɛkspoˈnɛnʃəlɪ]",
+      "class_type": [
+        {
+          "pos": "adverb",
+          "meaning_zh": "呈現指數成長地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exponential",
+          "ipa": "[ˌɛkspoˈnɛnʃəl]",
+          "meaning_zh": "指數的；呈現指數成長的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Online views of the dance video rose exponentially as word spread about it.",
+          "zh": "隨著舞蹈影片的廣泛流傳，該影片的線上觀看次數呈現指數成長。"
+        }
+      ]
+    }
+  }
+}

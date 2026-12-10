@@ -1,0 +1,961 @@
+{
+  "title": "動詞 Level 1 第 1 組（頁碼 2-3）",
+  "active_pack_id": "verb_level1_sec_01_2_3",
+  "description": "",
+  "range": "61-80",
+  "words": {
+    "recognize": {
+      "word": "recognize",
+      "ipa": "[ˈrɛkəgˌnaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "認可；認出；表揚"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "acknowledge",
+          "ipa": "[əkˈnɑlɪdʒ]",
+          "meaning_zh": "承認；認可",
+          "pos": "verb"
+        },
+        {
+          "word": "distinguish",
+          "ipa": "[dɪˈstɪŋgwɪʃ]",
+          "meaning_zh": "區別；分辨",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "recognize edge cases",
+          "meaning_zh": "辨識邊界情境"
+        },
+        {
+          "phrase": "recognize patterns",
+          "meaning_zh": "辨識異常模式"
+        },
+        {
+          "phrase": "recognize revenue",
+          "meaning_zh": "認列營收"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Experienced engineers recognize subtle concurrency edge cases during the design phase.",
+          "zh": "經驗豐富的工程師在設計階段就能及早辨識出細微的併發邊界情境。"
+        },
+        {
+          "en": "Our anomaly detection model recognizes abnormal latency patterns within seconds.",
+          "zh": "我們的異常偵測模型能在數秒內快速辨識出異常的延遲模式。"
+        }
+      ]
+    },
+    "admire": {
+      "word": "admire",
+      "ipa": "[ədˈmaɪr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "欣賞，欽佩"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "admiration",
+          "ipa": "[ˌædməˈreʃən]",
+          "meaning_zh": "欣賞，欽佩",
+          "pos": "noun"
+        },
+        {
+          "word": "admirer",
+          "ipa": "[ədˈmaɪrɚ]",
+          "meaning_zh": "仰慕者，支持者",
+          "pos": "noun"
+        },
+        {
+          "word": "respect",
+          "ipa": "[rɪˈspɛkt]",
+          "meaning_zh": "尊重，敬重",
+          "pos": "verb"
+        },
+        {
+          "word": "esteem",
+          "ipa": "[ɪsˈtim]",
+          "meaning_zh": "尊重，敬重",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "admire clean design",
+          "meaning_zh": "欣賞簡潔設計"
+        },
+        {
+          "phrase": "admire ownership",
+          "meaning_zh": "欽佩主責擔當"
+        },
+        {
+          "phrase": "admire execution",
+          "meaning_zh": "讚賞執行力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The entire team admired the clean, modular architecture of the new authentication service.",
+          "zh": "整個團隊都非常欣賞新驗證服務那簡潔且模組化的架構設計。"
+        },
+        {
+          "en": "Management admired the strong sense of engineering ownership demonstrated during the outage.",
+          "zh": "管理層非常欽佩團隊在系統中斷期間所展現出的高度工程主責感。"
+        }
+      ]
+    },
+    "fascinate": {
+      "word": "fascinate",
+      "ipa": "[ˈfæsnˌet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "令人著迷；吸引"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fascination",
+          "ipa": "[ˌfæsnˈeʃən]",
+          "meaning_zh": "著迷",
+          "pos": "noun"
+        },
+        {
+          "word": "enchant",
+          "ipa": "[ɪnˈtʃænt]",
+          "meaning_zh": "使陶醉；使入迷",
+          "pos": "verb"
+        },
+        {
+          "word": "attract",
+          "ipa": "[əˈtrækt]",
+          "meaning_zh": "吸引；引起",
+          "pos": "verb"
+        },
+        {
+          "word": "entice",
+          "ipa": "[ɪnˈtaɪs]",
+          "meaning_zh": "引誘；誘使",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "fascinate users",
+          "meaning_zh": "吸引使用者體驗"
+        },
+        {
+          "phrase": "distributed systems fascination",
+          "meaning_zh": "對分散式系統著迷"
+        },
+        {
+          "phrase": "fascinating architecture",
+          "meaning_zh": "引人入勝的架構"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Distributed consensus algorithms like Raft fascinate many backend systems engineers.",
+          "zh": "像 Raft 這類的分散式共識演算法讓許多後端系統工程師著迷。"
+        },
+        {
+          "en": "Low-latency kernel tuning has always fascinated our infrastructure engineering team.",
+          "zh": "低延遲核心調校一直深深吸引著我們的基礎設施工程團隊。"
+        }
+      ]
+    },
+    "boast": {
+      "word": "boast",
+      "ipa": "[bost]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "誇耀；自豪擁有"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "be proud of...",
+          "ipa": "",
+          "meaning_zh": "引以為傲；感到光榮",
+          "pos": "verb"
+        },
+        {
+          "word": "brag",
+          "ipa": "[bræg]",
+          "meaning_zh": "吹牛；自誇",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "boast 99.99% uptime",
+          "meaning_zh": "具備 99.99% 可用性"
+        },
+        {
+          "phrase": "boast sub-millisecond read",
+          "meaning_zh": "擁有亞毫秒級讀取"
+        },
+        {
+          "phrase": "boast strong margins",
+          "meaning_zh": "擁有高毛利率"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our refactored ingestion service boasts a sustained throughput of fifty thousand events per second.",
+          "zh": "我們重構後的資料攝取服務具備每秒處理五萬筆事件的穩定高吞吐量。"
+        },
+        {
+          "en": "The in-memory caching tier boasts sub-millisecond read latency under heavy load.",
+          "zh": "記憶體內快取層在高負載下依然擁有亞毫秒級的讀取延遲。"
+        }
+      ]
+    },
+    "postpone": {
+      "word": "postpone",
+      "ipa": "[postˈpon]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "延期，延緩"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "put off...",
+          "ipa": "",
+          "meaning_zh": "延遲…；拖延…",
+          "pos": "verb"
+        },
+        {
+          "word": "procrastinate",
+          "ipa": "[proˈkræstəˌnet]",
+          "meaning_zh": "耽擱；拖延",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "postpone migration",
+          "meaning_zh": "延後遷移時程"
+        },
+        {
+          "phrase": "postpone release",
+          "meaning_zh": "延後版本發布"
+        },
+        {
+          "phrase": "postpone maintenance",
+          "meaning_zh": "延後維運窗口"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We decided to postpone the database schema migration until traffic drops overnight.",
+          "zh": "我們決定將資料庫結構遷移延後到半夜流量下降時再進行。"
+        },
+        {
+          "en": "The release manager postponed the major version rollout until Monday morning.",
+          "zh": "發布經理將大版本的上線發布延後到了週一早上。"
+        }
+      ]
+    },
+    "participate": {
+      "word": "participate",
+      "ipa": "[pɑrˈtɪsəˌpet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "參與，參加"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "join",
+          "ipa": "[dʒɔɪn]",
+          "meaning_zh": "參加；加入",
+          "pos": "verb"
+        },
+        {
+          "word": "take part in...",
+          "ipa": "",
+          "meaning_zh": "參加…；出席…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "participate in on-call",
+          "meaning_zh": "參與值班輪值"
+        },
+        {
+          "phrase": "participate in sprint review",
+          "meaning_zh": "參與迭代檢視"
+        },
+        {
+          "phrase": "active participation",
+          "meaning_zh": "積極參與"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "All senior backend engineers participate in our weekly primary on-call rotation.",
+          "zh": "所有資深後端工程師都會參與我們每週一次的主要值班輪值。"
+        },
+        {
+          "en": "Several cross-functional architects participated in today's system design review.",
+          "zh": "幾位跨職能架構師今天參加了系統設計審查會議。"
+        }
+      ]
+    },
+    "locate": {
+      "word": "locate",
+      "ipa": "[ˈloket]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "定位；坐落於…"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "location",
+          "ipa": "[loˈkeʃən]",
+          "meaning_zh": "地點；位置",
+          "pos": "noun"
+        },
+        {
+          "word": "spot",
+          "ipa": "[spɑt]",
+          "meaning_zh": "看見；出現",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "locate the bottleneck",
+          "meaning_zh": "定位效能瓶頸"
+        },
+        {
+          "phrase": "locate the leak",
+          "meaning_zh": "定位洩漏源頭"
+        },
+        {
+          "phrase": "locate failing node",
+          "meaning_zh": "定位故障節點"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The profiler helped us locate the exact source of the memory leak in the connection handler.",
+          "zh": "效能分析工具幫助我們在連線處理器中精準定位了記憶體洩漏的來源。"
+        },
+        {
+          "en": "We used the slow query log to locate unindexed SQL queries degrading database performance.",
+          "zh": "我們利用慢查詢日誌找出了拖慢資料庫效能的未索引 SQL 查詢。"
+        }
+      ]
+    },
+    "enclose": {
+      "word": "enclose",
+      "ipa": "[ɪnˈkloz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "隨信附上；包圍"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "enclosure",
+          "ipa": "[ɪnˈkloʒɚ]",
+          "meaning_zh": "信函附件",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "enclose thread dump",
+          "meaning_zh": "附上執行緒傾印"
+        },
+        {
+          "phrase": "enclose the invoice",
+          "meaning_zh": "附上發票"
+        },
+        {
+          "phrase": "enclosed logs",
+          "meaning_zh": "隨附日誌"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The support engineer enclosed the JVM thread dump with the bug report for further analysis.",
+          "zh": "支援工程師隨錯誤報告附上了 JVM 執行緒傾印，以便進行深入分析。"
+        },
+        {
+          "en": "Please find the itemized cloud usage invoice enclosed in this confirmation email.",
+          "zh": "請查收隨附在這封確認信中的雲端用量明細發票。"
+        }
+      ]
+    },
+    "include": {
+      "word": "include",
+      "ipa": "[ɪnˈklud]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "包含"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inclusive",
+          "ipa": "[ɪnˈklusɪv]",
+          "meaning_zh": "包括在內的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "include correlation ID",
+          "meaning_zh": "帶入關聯追蹤 ID"
+        },
+        {
+          "phrase": "include edge cases",
+          "meaning_zh": "涵蓋邊界情境"
+        },
+        {
+          "phrase": "pricing includes support",
+          "meaning_zh": "方案包含技術支援"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Every outgoing HTTP request must include a unique correlation trace ID in its headers.",
+          "zh": "每個發出的 HTTP 請求都必須在標頭中包含一個唯一的關聯追蹤 ID。"
+        },
+        {
+          "en": "Make sure your pull request includes comprehensive unit tests for all boundary conditions.",
+          "zh": "請確保你的 Pull Request 包含了針對所有邊界條件的完整單元測試。"
+        }
+      ]
+    },
+    "consent": {
+      "word": "consent",
+      "ipa": "[kənˈsɛnt]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 同意；許可 / 名 同意；承諾"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "agree",
+          "ipa": "[əˈgri]",
+          "meaning_zh": "達成協議；意見一致",
+          "pos": "verb"
+        },
+        {
+          "word": "assent",
+          "ipa": "[əˈsɛnt]",
+          "meaning_zh": "同意；贊成",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "user consent",
+          "meaning_zh": "使用者同意授權"
+        },
+        {
+          "phrase": "consent to data use",
+          "meaning_zh": "同意資料使用"
+        },
+        {
+          "phrase": "explicit consent",
+          "meaning_zh": "明確同意"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The application must capture explicit user consent before enabling analytics tracking.",
+          "zh": "在啟用分析追蹤功能之前，應用程式必須先取得使用者的明確同意。"
+        },
+        {
+          "en": "Users rarely consent to sharing their personal location data without a clear benefit.",
+          "zh": "如果沒有明確的好處，使用者很少會同意分享他們的個人位置資料。"
+        }
+      ]
+    },
+    "permit": {
+      "word": "permit",
+      "ipa": "[pɚˈmɪt] / [ˈpɝmɪt]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 允許，准許 / 名 許可證"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "permission",
+          "ipa": "[pɚˈmɪʃən]",
+          "meaning_zh": "准許，許可",
+          "pos": "noun"
+        },
+        {
+          "word": "allow",
+          "ipa": "[əˈlaʊ]",
+          "meaning_zh": "允許，准許",
+          "pos": "verb"
+        },
+        {
+          "word": "grant",
+          "ipa": "[grænt]",
+          "meaning_zh": "官方允許；同意",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "permit write access",
+          "meaning_zh": "允許寫入權限"
+        },
+        {
+          "phrase": "CORS permits origin",
+          "meaning_zh": "CORS 允許來源網域"
+        },
+        {
+          "phrase": "access permission",
+          "meaning_zh": "存取權限"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "This restricted database role permits read-only access to the reporting replicas.",
+          "zh": "這個受限的資料庫角色僅允許對報表唯讀副本進行讀取存取。"
+        },
+        {
+          "en": "The firewall allowlist only permits incoming connections from our internal VPC IP ranges.",
+          "zh": "防火牆白名單僅允許來自我們內部 VPC IP 網段的連入連線。"
+        }
+      ]
+    },
+    "wonder": {
+      "word": "wonder",
+      "ipa": "[ˈwʌndɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "想知道；納悶"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "ponder",
+          "ipa": "[ˈpɑndɚ]",
+          "meaning_zh": "仔細考慮，衡量",
+          "pos": "verb"
+        },
+        {
+          "word": "speculate",
+          "ipa": "[ˈspɛkjəˌlet]",
+          "meaning_zh": "沉思；推測",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "wonder why GC paused",
+          "meaning_zh": "納悶為何發生 GC 停頓"
+        },
+        {
+          "phrase": "wonder about impact",
+          "meaning_zh": "思考對業務的影響"
+        },
+        {
+          "phrase": "wonder if retrying",
+          "meaning_zh": "想確認是否適合重試"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The engineers wondered why the garbage collector paused for over two seconds during low traffic.",
+          "zh": "工程師們很納悶為什麼在低流量期間垃圾回收器會停頓超過兩秒。"
+        },
+        {
+          "en": "I wonder whether the rising Kafka consumer lag is affecting downstream billing accuracy.",
+          "zh": "我在想不斷上升的 Kafka 消費延遲是否會影響下游計費的準確性。"
+        }
+      ]
+    },
+    "quit": {
+      "word": "quit",
+      "ipa": "[kwɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "辭職；停止"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cease",
+          "ipa": "[sis]",
+          "meaning_zh": "停止；中止",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "quit gracefully",
+          "meaning_zh": "優雅退出程序"
+        },
+        {
+          "phrase": "quit retrying",
+          "meaning_zh": "停止重試"
+        },
+        {
+          "phrase": "quit early",
+          "meaning_zh": "提前結束"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The worker processes quit cleanly after finishing their in-flight tasks during deployment.",
+          "zh": "工作行程在部署期間完成手頭上的執行中任務後便優雅地停止退出。"
+        },
+        {
+          "en": "Our HTTP client quits retrying a failed request after three consecutive timeout errors.",
+          "zh": "我們的 HTTP 客戶端在連續發生三次逾時錯誤後就會停止重試失敗的請求。"
+        }
+      ]
+    },
+    "avoid": {
+      "word": "avoid",
+      "ipa": "[əˈvɔɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "避免；逃避"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evade",
+          "ipa": "[ɪˈved]",
+          "meaning_zh": "逃避；逃稅",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "avoid N+1 queries",
+          "meaning_zh": "避免 N+1 查詢"
+        },
+        {
+          "phrase": "avoid lock escalation",
+          "meaning_zh": "避免鎖升級"
+        },
+        {
+          "phrase": "avoid scope creep",
+          "meaning_zh": "避免範疇蔓延"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We use eager loading in our ORM queries to avoid expensive N+1 database round-trips.",
+          "zh": "我們在 ORM 查詢中使用預先載入，以避免高成本的 N+1 資料庫往返查詢。"
+        },
+        {
+          "en": "You must avoid unbounded retry loops that can trigger a cascading failure across microservices.",
+          "zh": "你必須避免無上限的重試迴圈，以免在微服務之間引發連鎖故障。"
+        }
+      ]
+    },
+    "miss": {
+      "word": "miss",
+      "ipa": "[mɪs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "錯過；想念"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "miss SLA target",
+          "meaning_zh": "未達 SLA 目標"
+        },
+        {
+          "phrase": "miss a heartbeat",
+          "meaning_zh": "漏收心跳訊號"
+        },
+        {
+          "phrase": "miss the deadline",
+          "meaning_zh": "錯過截止期限"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We strictly monitor queue depth so we don't miss our contractual SLA latency targets.",
+          "zh": "我們嚴格監控佇列深度，以免未能達成合約規定的 SLA 延遲目標。"
+        },
+        {
+          "en": "The coordinator marked the node as unhealthy after it missed three consecutive heartbeat checks.",
+          "zh": "在該節點連續漏掉三次心跳檢查後，協調器將其標記為不健康狀態。"
+        }
+      ]
+    },
+    "affect": {
+      "word": "affect",
+      "ipa": "[əˈfɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "影響；打動"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "affectionate",
+          "ipa": "[əˈfɛkʃənɪt]",
+          "meaning_zh": "深情的；有愛心的",
+          "pos": "adjective"
+        },
+        {
+          "word": "affection",
+          "ipa": "[əˈfɛkʃən]",
+          "meaning_zh": "喜愛；疼愛",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "affect P95 latency",
+          "meaning_zh": "影響 P95 延遲"
+        },
+        {
+          "phrase": "affect active tenants",
+          "meaning_zh": "影響活躍租戶"
+        },
+        {
+          "phrase": "affect billing",
+          "meaning_zh": "影響計費邏輯"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A sudden surge in cache misses directly affects our P99 API response latency.",
+          "zh": "快取未命中率的突然飆升會直接影響我們的 P99 API 回應延遲。"
+        },
+        {
+          "en": "Does this database schema change affect the nightly batch billing reconciliation job?",
+          "zh": "這次的資料庫結構變更會影響每晚的批次計費對帳工作嗎？"
+        }
+      ]
+    },
+    "prevent": {
+      "word": "prevent",
+      "ipa": "[prɪˈvɛnt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "妨礙；預防"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "obstruct",
+          "ipa": "[əbˈstrʌkt]",
+          "meaning_zh": "妨礙；阻止",
+          "pos": "verb"
+        },
+        {
+          "word": "deter",
+          "ipa": "[dɪˈtɝ]",
+          "meaning_zh": "制止；威懾",
+          "pos": "verb"
+        },
+        {
+          "word": "hamper",
+          "ipa": "[ˈhæmpɚ]",
+          "meaning_zh": "妨礙",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "prevent deadlocks",
+          "meaning_zh": "防止死鎖"
+        },
+        {
+          "phrase": "prevent cache stampede",
+          "meaning_zh": "防止快取擊穿"
+        },
+        {
+          "phrase": "prevent churn",
+          "meaning_zh": "降低客戶流失"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Enforcing a consistent lock acquisition order prevents deadlocks in high-concurrency transactions.",
+          "zh": "強制執行一致的加鎖順序可以防止高併發交易中發生死鎖。"
+        },
+        {
+          "en": "We implemented single-flight request coalescing to prevent a cache stampede when keys expire.",
+          "zh": "我們實作了單飛請求合併機制，以防止快取鍵過期時發生快取擊穿。"
+        }
+      ]
+    },
+    "prohibit": {
+      "word": "prohibit",
+      "ipa": "[prəˈhɪbɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "禁止，阻止"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prohibition",
+          "ipa": "[ˌproəˈbɪʃən]",
+          "meaning_zh": "禁止，禁令",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "prohibit force push",
+          "meaning_zh": "禁止強制推送"
+        },
+        {
+          "phrase": "prohibit raw SQL",
+          "meaning_zh": "禁止原始 SQL 拼接"
+        },
+        {
+          "phrase": "prohibited operation",
+          "meaning_zh": "禁止執行的操作"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our Git repository rules strictly prohibit force-pushing directly to the main branch.",
+          "zh": "我們的 Git 儲存庫規則嚴格禁止直接對 main 分支執行強制推送。"
+        },
+        {
+          "en": "The security policy prohibits executing raw, unparameterized SQL strings in application code.",
+          "zh": "資安政策禁止在應用程式碼中執行未經參數化處理的原始 SQL 字串。"
+        }
+      ]
+    },
+    "restrict": {
+      "word": "restrict",
+      "ipa": "[rɪˈstrɪkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "限制；約束"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "confine",
+          "ipa": "[kənˈfaɪn]",
+          "meaning_zh": "限制；侷限",
+          "pos": "verb"
+        },
+        {
+          "word": "limit",
+          "ipa": "[ˈlɪmɪt]",
+          "meaning_zh": "限制；上限",
+          "pos": "verb"
+        },
+        {
+          "word": "curb",
+          "ipa": "[kɝb]",
+          "meaning_zh": "控制；抑制；約束",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "restrict IP allowlist",
+          "meaning_zh": "限制 IP 白名單"
+        },
+        {
+          "phrase": "restrict concurrent jobs",
+          "meaning_zh": "限制並行工作數"
+        },
+        {
+          "phrase": "restrict scope",
+          "meaning_zh": "限制功能範疇"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The API gateway restricts access to administrative endpoints based on role-based permissions.",
+          "zh": "API 閘道器根據基於角色的權限來限制對管理員端點的存取。"
+        },
+        {
+          "en": "We restricted the maximum number of concurrent background workers to protect database CPU.",
+          "zh": "我們限制了並行背景工作執行緒的最大數量，以保護資料庫的 CPU 資源。"
+        }
+      ]
+    },
+    "hesitate": {
+      "word": "hesitate",
+      "ipa": "[ˈhɛzəˌtet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "猶豫，躊躇"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "hesitation",
+          "ipa": "[ˌhɛzəˈteʃən]",
+          "meaning_zh": "猶豫，躊躇",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "hesitate to roll back",
+          "meaning_zh": "猶豫是否回滾"
+        },
+        {
+          "phrase": "hesitate to escalate",
+          "meaning_zh": "猶豫是否升級通報"
+        },
+        {
+          "phrase": "don't hesitate",
+          "meaning_zh": "請勿猶豫"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Never hesitate to roll back a faulty deployment if critical error metrics start climbing.",
+          "zh": "如果關鍵錯誤指標開始攀升，請毫不猶豫地回滾有問題的部署。"
+        },
+        {
+          "en": "The on-call engineer did not hesitate to escalate the P1 outage to the infrastructure lead.",
+          "zh": "值班工程師毫不猶豫地將 P1 服務中斷事件升級通報給基礎設施主管。"
+        }
+      ]
+    }
+  }
+}

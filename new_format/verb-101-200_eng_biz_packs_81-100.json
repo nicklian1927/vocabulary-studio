@@ -1,0 +1,596 @@
+{
+  "title": "動詞 Level 2 第 1 組（頁碼 24-25）",
+  "active_pack_id": "verb_level2_sec_01_24_25",
+  "description": "",
+  "range": "81-100",
+  "words": {
+    "deduct": {
+      "word": "deduct",
+      "ipa": "[dɪˈdʌkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "扣除；減少"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "deductible",
+          "ipa": "[dɪˈdʌktəbəl]",
+          "meaning_zh": "可扣除的；可減免的",
+          "pos": "adjective"
+        },
+        {
+          "word": "subtract",
+          "ipa": "[səbˈtrækt]",
+          "meaning_zh": "（數學）減去",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I don't think we can deduct the cost of this cruise as a business expense.",
+          "zh": "我覺得我們應該無法把乘船遊覽的費用當成商旅費扣除。"
+        }
+      ]
+    },
+    "detect": {
+      "word": "detect",
+      "ipa": "[dɪˈtɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "檢查出；探測"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "detector",
+          "ipa": "[dɪˈtɛktɚ]",
+          "meaning_zh": "探測器；測量器",
+          "pos": "noun"
+        },
+        {
+          "word": "detective",
+          "ipa": "[dɪˈtɛktɪv]",
+          "meaning_zh": "偵探；警探",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The software detected a virus in the computer system.",
+          "zh": "這款軟體檢查出電腦系統裡有病毒。"
+        }
+      ]
+    },
+    "foster": {
+      "word": "foster",
+      "ipa": "[ˈfɑstɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "培養；促進"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "nurture",
+          "ipa": "[ˈnɝtʃɚ]",
+          "meaning_zh": "養育，培育",
+          "pos": "verb"
+        },
+        {
+          "word": "cultivate",
+          "ipa": "[ˈkʌltəˌvet]",
+          "meaning_zh": "培養，陶冶",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The goal of our program is to foster children's interests in science.",
+          "zh": "我們計畫的目標是培養孩子對科學的興趣。"
+        }
+      ]
+    },
+    "assert": {
+      "word": "assert",
+      "ipa": "[əˈsɝt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "堅稱，堅持主張"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "assertive",
+          "ipa": "[əˈsɝtɪv]",
+          "meaning_zh": "肯定的；武斷的",
+          "pos": "adjective"
+        },
+        {
+          "word": "declare",
+          "ipa": "[dɪˈklɛr]",
+          "meaning_zh": "宣布，聲明",
+          "pos": "verb"
+        },
+        {
+          "word": "claim",
+          "ipa": "[klem]",
+          "meaning_zh": "聲稱",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The trader asserted his innocence in the scandal.",
+          "zh": "那名商人堅稱自己在這場醜聞中是清白的。"
+        }
+      ]
+    },
+    "demolish": {
+      "word": "demolish",
+      "ipa": "[dɪˈmɑlɪʃ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "拆除；毀壞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "raze",
+          "ipa": "[rez]",
+          "meaning_zh": "拆毀，夷平",
+          "pos": "verb"
+        },
+        {
+          "word": "dismantle",
+          "ipa": "[dɪsˈmæntl]",
+          "meaning_zh": "拆除，拆卸",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The city plans to demolish some of its older buildings.",
+          "zh": "政府計畫拆除這座城市的某些老舊建築。"
+        }
+      ]
+    },
+    "exhaust": {
+      "word": "exhaust",
+      "ipa": "[ɪgˈzɔst]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "用完，耗盡"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "consume",
+          "ipa": "[kənˈsjum]",
+          "meaning_zh": "消耗，耗盡",
+          "pos": "verb"
+        },
+        {
+          "word": "expend",
+          "ipa": "[ɪkˈspɛnd]",
+          "meaning_zh": "花錢；耗盡",
+          "pos": "verb"
+        },
+        {
+          "word": "deplete",
+          "ipa": "[dɪˈplit]",
+          "meaning_zh": "用盡，耗盡",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The department exhausted its budget before the end of the month.",
+          "zh": "該部門在月底前就花光了預算。"
+        }
+      ]
+    },
+    "deteriorate": {
+      "word": "deteriorate",
+      "ipa": "[dɪˈtɪrɪəˌret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "惡化；墮落"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "worsen",
+          "ipa": "[ˈwɝsn]",
+          "meaning_zh": "惡化，變糟",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "To prevent air quality from deteriorating, the state excludes polluting businesses.",
+          "zh": "為了避免空氣品質惡化，州政府將造成污染的企業趕了出去。"
+        }
+      ]
+    },
+    "distract": {
+      "word": "distract",
+      "ipa": "[dɪˈstrækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "干擾，使分心"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "divert",
+          "ipa": "[daɪˈvɝt]",
+          "meaning_zh": "轉移焦點；改變方向",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I'm afraid you might be distracted by the renovation work this week.",
+          "zh": "我怕這週的裝修工作可能會干擾到你。"
+        }
+      ]
+    },
+    "attribute": {
+      "word": "attribute",
+      "ipa": "[əˈtrɪbjut]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "歸因於；認為是"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "ascribe",
+          "ipa": "[əˈskraɪb]",
+          "meaning_zh": "歸因於；歸屬",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "attribute A to B",
+          "meaning_zh": "將 A 歸因於 B"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The staff attributed the failure of the project to a lack of preparation.",
+          "zh": "員工將企劃的失敗歸因於準備不足。"
+        }
+      ]
+    },
+    "eliminate": {
+      "word": "eliminate",
+      "ipa": "[ɪˈlɪməˌnet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "排除；消滅"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "elimination",
+          "ipa": "[ɪˌlɪməˈneʃən]",
+          "meaning_zh": "排除",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "A fitness center membership eliminates the need to pay daily entrance fees.",
+          "zh": "具備健身房會員資格即免付每日入館費用。"
+        }
+      ]
+    },
+    "alleviate": {
+      "word": "alleviate",
+      "ipa": "[əˈliviˌet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "減輕，緩和"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "relieve",
+          "ipa": "[rɪˈliv]",
+          "meaning_zh": "減輕、緩和",
+          "pos": "verb"
+        },
+        {
+          "word": "assuage",
+          "ipa": "[əˈswedʒ]",
+          "meaning_zh": "減輕，緩和",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This new drug alleviates cold symptoms quickly.",
+          "zh": "這款新藥能迅速減輕感冒症狀。"
+        }
+      ]
+    },
+    "evacuate": {
+      "word": "evacuate",
+      "ipa": "[ɪˈvækjʊˌet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "疏散，撤離"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evacuation",
+          "ipa": "[ɪˌvækjʊˈeʃən]",
+          "meaning_zh": "撤離，疏散",
+          "pos": "noun"
+        },
+        {
+          "word": "take shelter",
+          "ipa": "",
+          "meaning_zh": "避難",
+          "pos": "verb"
+        },
+        {
+          "word": "vacate",
+          "ipa": "[ˈveket]",
+          "meaning_zh": "撤退；空出",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The local residents were evacuated due to the forest fire.",
+          "zh": "由於發生森林大火，有關當局疏散了當地居民。"
+        }
+      ]
+    },
+    "scatter": {
+      "word": "scatter",
+      "ipa": "[ˈskætɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "散布，分散"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disperse",
+          "ipa": "[dɪˈspɝs]",
+          "meaning_zh": "分散，擴散",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Over 300 wind turbines are scattered across the windy area near the ocean.",
+          "zh": "300 多台風力發電機四散在近海的多風地帶。"
+        }
+      ]
+    },
+    "reprimand": {
+      "word": "reprimand",
+      "ipa": "[ˈrɛprəˌmænd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "訓斥，譴責"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "scold",
+          "ipa": "[skold]",
+          "meaning_zh": "責罵，責備",
+          "pos": "verb"
+        },
+        {
+          "word": "criticize",
+          "ipa": "[ˈkrɪtəˌsaɪz]",
+          "meaning_zh": "批評，評論",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Bill was reprimanded by his supervisor for failing to arrive at work on time.",
+          "zh": "比爾因為上班遲到被主管訓斥了一頓。"
+        }
+      ]
+    },
+    "misplace": {
+      "word": "misplace",
+      "ipa": "[mɪsˈples]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "亂放，隨意放置"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "mislay",
+          "ipa": "[mɪsˈle]",
+          "meaning_zh": "忘記放哪裡",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Kirsten had to look hard for a file she misplaced.",
+          "zh": "克絲汀得努力找出之前亂放的一份文件。"
+        }
+      ]
+    },
+    "fluctuate": {
+      "word": "fluctuate",
+      "ipa": "[ˈflʌktʃʊˌet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "波動，起伏"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fluctuation",
+          "ipa": "[ˌflʌktʃʊˈeʃən]",
+          "meaning_zh": "波動，變動",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Although the economy is improving, the exchange rate continues to fluctuate.",
+          "zh": "雖然經濟正在好轉，但匯率依然持續波動。"
+        }
+      ]
+    },
+    "culminate": {
+      "word": "culminate",
+      "ipa": "[ˈkʌlməˌnet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "達到高潮，以…告終"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The festival culminated in live music, a costume parade and sword fighting.",
+          "zh": "這場慶典在現場的音樂演奏、變裝遊行和劍術格鬥中達到最高潮。"
+        }
+      ]
+    },
+    "jeopardize": {
+      "word": "jeopardize",
+      "ipa": "[ˈdʒɛpɚˌdaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "危害，危及"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "jeopardy",
+          "ipa": "[ˈdʒɛpɚdɪ]",
+          "meaning_zh": "危險，危難",
+          "pos": "noun"
+        },
+        {
+          "word": "endanger",
+          "ipa": "[ɪnˈdendʒɚ]",
+          "meaning_zh": "危害，危及",
+          "pos": "verb"
+        },
+        {
+          "word": "imperil",
+          "ipa": "[ɪmˈpɛrəl]",
+          "meaning_zh": "危害，危及",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Pollution and global warming are jeopardizing the agricultural industry.",
+          "zh": "污染和全球暖化正危害著農業。"
+        }
+      ]
+    },
+    "aggravate": {
+      "word": "aggravate",
+      "ipa": "[ˈægrəˌvet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使惡化，加劇"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "make worse",
+          "ipa": "",
+          "meaning_zh": "惡化，變糟",
+          "pos": "verb"
+        },
+        {
+          "word": "exacerbate",
+          "ipa": "[ɪgˈzæsɚˌbet]",
+          "meaning_zh": "惡化，加劇",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The new taxes would aggravate the already bad economic situation in this country.",
+          "zh": "新稅讓該國已經惡劣的經濟狀況雪上加霜。"
+        }
+      ]
+    },
+    "digress": {
+      "word": "digress",
+      "ipa": "[daɪˈgrɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "離題，偏離"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "deviate",
+          "ipa": "[ˈdivɪˌet]",
+          "meaning_zh": "偏離，背離",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We've digressed from the topic, so let's get back on the right track.",
+          "zh": "我們已經離題了，現在回到正題吧。"
+        }
+      ]
+    }
+  }
+}

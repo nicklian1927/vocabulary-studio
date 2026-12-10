@@ -1,0 +1,609 @@
+{
+  "title": "形容詞 Level 2 第 1 組（頁碼 68-69）",
+  "active_pack_id": "adj_level2_sec_01_68_69",
+  "description": "",
+  "range": "21-40",
+  "words": {
+    "terse": {
+      "word": "terse",
+      "ipa": "[tɝs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "精簡的，簡練的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "brief",
+          "ipa": "[brif]",
+          "meaning_zh": "短暫的；簡短的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a terse report",
+          "meaning_zh": "精簡的報告書"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The boss always gives us terse answers to our questions.",
+          "zh": "老闆對於我們問的問題總是給予精簡扼要的答覆。"
+        }
+      ]
+    },
+    "intensive": {
+      "word": "intensive",
+      "ipa": "[ɪnˈtɛnsɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "密集的；加強的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "extensive",
+          "ipa": "[ɪkˈstɛnsɪv]",
+          "meaning_zh": "廣大的；大規模的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "intensive care unit",
+          "meaning_zh": "加護病房，ICU"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "All new recruits must undergo intensive training at our firm.",
+          "zh": "所有的新進人員都必須參與公司的密集培訓。"
+        }
+      ]
+    },
+    "fragile": {
+      "word": "fragile",
+      "ipa": "[ˈfrædʒəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "易碎的；脆弱的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "frail",
+          "ipa": "[frel]",
+          "meaning_zh": "身體虛弱的；不堅固的",
+          "pos": "adjective"
+        },
+        {
+          "word": "flimsy",
+          "ipa": "[ˈflɪmzɪ]",
+          "meaning_zh": "脆弱的；易損壞的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ackien Express takes care with fragile items, placing them in special wrapping.",
+          "zh": "愛琴快遞公司小心處理易碎物品，採用特殊包裝材質加以保護。"
+        }
+      ]
+    },
+    "overwhelming": {
+      "word": "overwhelming",
+      "ipa": "[ˌovɚˈhwɛlmɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "難以忍受的；壓倒性的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "overwhelm",
+          "ipa": "[ˌovɚˈhwɛlm]",
+          "meaning_zh": "壓倒；戰勝",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an overwhelming feeling",
+          "meaning_zh": "非常強烈的感受"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The large workload seemed overwhelming to some staff.",
+          "zh": "龐大的工作量似乎讓一些員工吃不消。"
+        }
+      ]
+    },
+    "obsolete": {
+      "word": "obsolete",
+      "ipa": "[ˌɑbsəˈlit]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "過時的；淘汰的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "out-of-date",
+          "ipa": "[ˌaʊtəvˈdet]",
+          "meaning_zh": "過時的",
+          "pos": "adjective"
+        },
+        {
+          "word": "old-fashioned",
+          "ipa": "[ˌoldˈfæʃənd]",
+          "meaning_zh": "過時的，老派的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "My smartphone is obsolete compared to newer models but adequate for my purposes.",
+          "zh": "雖然我的智慧型手機跟新機型相比已經過時了，但它非常符合我的需求。"
+        }
+      ]
+    },
+    "complimentary": {
+      "word": "complimentary",
+      "ipa": "[ˌkɑmpləˈmɛntərɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "贈送的；讚美的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "free of charge",
+          "ipa": "",
+          "meaning_zh": "免費",
+          "pos": "adjective"
+        },
+        {
+          "word": "courtesy",
+          "ipa": "[ˈkɝtəsɪ]",
+          "meaning_zh": "免費的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Some airlines no longer give out complimentary meals during flights.",
+          "zh": "有些航空公司不再於飛行期間提供免費餐點。"
+        }
+      ]
+    },
+    "splendid": {
+      "word": "splendid",
+      "ipa": "[ˈsplɛndɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "傑出的；輝煌的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "magnificent",
+          "ipa": "[mægˈnɪfəsənt]",
+          "meaning_zh": "壯麗的，宏偉的",
+          "pos": "adjective"
+        },
+        {
+          "word": "spectacular",
+          "ipa": "[spɛkˈtækjʊlɚ]",
+          "meaning_zh": "壯觀的",
+          "pos": "adjective"
+        },
+        {
+          "word": "splendor",
+          "ipa": "[ˈsplɛndɚ]",
+          "meaning_zh": "傑出",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Dr. Cook is known for his splendid achievements in medicine.",
+          "zh": "庫克醫生以傑出的醫術為人所知。"
+        }
+      ]
+    },
+    "cozy": {
+      "word": "cozy",
+      "ipa": "[ˈkozɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "舒適的；愜意的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "comfortable",
+          "ipa": "[ˈkʌmfɚtəbəl]",
+          "meaning_zh": "舒服的，舒適的",
+          "pos": "adjective"
+        },
+        {
+          "word": "snug",
+          "ipa": "[snʌg]",
+          "meaning_zh": "舒適的；溫暖的",
+          "pos": "adjective"
+        },
+        {
+          "word": "restful",
+          "ipa": "[ˈrɛstfəl]",
+          "meaning_zh": "讓人放鬆的；悠閒的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The new restaurant is popular with women because it has a cozy atmosphere.",
+          "zh": "這家新餐廳有著舒適的氛圍，因此廣受女性歡迎。"
+        }
+      ]
+    },
+    "rigid": {
+      "word": "rigid",
+      "ipa": "[ˈrɪdʒɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "嚴格的；死板的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "strict",
+          "ipa": "[strɪkt]",
+          "meaning_zh": "嚴格的；嚴謹的",
+          "pos": "adjective"
+        },
+        {
+          "word": "stringent",
+          "ipa": "[ˈstrɪndʒənt]",
+          "meaning_zh": "嚴謹的；迫切的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "There are many rigid rules we have to follow while working at the factory.",
+          "zh": "我們在工廠工作時要遵守很多嚴格的規定。"
+        }
+      ]
+    },
+    "consistent": {
+      "word": "consistent",
+      "ipa": "[kənˈsɪstənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "一致的，始終如一的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inconsistent",
+          "ipa": "[ˌɪnkənˈsɪstənt]",
+          "meaning_zh": "不一致的，不協調的",
+          "pos": "adjective"
+        },
+        {
+          "word": "consistency",
+          "ipa": "[kənˈsɪstənsɪ]",
+          "meaning_zh": "一致，符合",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We train staff thoroughly in order to provide consistent service levels.",
+          "zh": "我們對員工進行完整的訓練，以提供一致的服務水準。"
+        }
+      ]
+    },
+    "sustainable": {
+      "word": "sustainable",
+      "ipa": "[səˈstenəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "永續的，可長期發展的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sustainability",
+          "ipa": "[səˌstenəˈbɪlətɪ]",
+          "meaning_zh": "永續性，持續性",
+          "pos": "noun"
+        },
+        {
+          "word": "sustain",
+          "ipa": "[səˈsten]",
+          "meaning_zh": "禁得起；維持",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our company helps cities move toward sustainable energy consumption.",
+          "zh": "我們公司幫助城市朝向永續能源消費的目標邁進。"
+        }
+      ]
+    },
+    "impeccable": {
+      "word": "impeccable",
+      "ipa": "[ɪmˈpɛkəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "無懈可擊的，完美的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "flawless",
+          "ipa": "[ˈflɔlɪs]",
+          "meaning_zh": "無瑕的，完美的",
+          "pos": "adjective"
+        },
+        {
+          "word": "pristine",
+          "ipa": "[ˈprɪstin]",
+          "meaning_zh": "嶄新的；未受污染的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Rena had impeccable leadership credentials, so she was often approached by executive recruiters.",
+          "zh": "雷娜擁有無懈可擊的領導資歷，所以高階獵頭常常找上她。"
+        }
+      ]
+    },
+    "versatile": {
+      "word": "versatile",
+      "ipa": "[ˈvɝsətl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "多用途的；多才多藝的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "adaptable",
+          "ipa": "[əˈdæptəbəl]",
+          "meaning_zh": "適應力強的，適合的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a versatile player",
+          "meaning_zh": "多才多藝的選手"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The Super Sponge is a versatile item usable on most home surfaces.",
+          "zh": "超級海綿是一款多用途的商品，適用於絕大部分的屋內表面。"
+        }
+      ]
+    },
+    "spacious": {
+      "word": "spacious",
+      "ipa": "[ˈspesəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "寬敞的，廣闊的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "roomy",
+          "ipa": "[ˈrumɪ]",
+          "meaning_zh": "寬敞的，廣闊的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Rhonda's new house has a spacious kitchen.",
+          "zh": "朗達的新家有個寬敞的廚房。"
+        }
+      ]
+    },
+    "unprecedented": {
+      "word": "unprecedented",
+      "ipa": "[ʌnˈprɛsəˌdɛntɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "空前的，史無前例的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "unparalleled",
+          "ipa": "[ʌnˈpærəˌlɛld]",
+          "meaning_zh": "無比的，前所未有的",
+          "pos": "adjective"
+        },
+        {
+          "word": "groundbreaking",
+          "ipa": "[ˈgraʊndˌbrekɪŋ]",
+          "meaning_zh": "開創的；創新的",
+          "pos": "adjective"
+        },
+        {
+          "word": "monumental",
+          "ipa": "[ˌmɑnjəˈmɛntl]",
+          "meaning_zh": "歷史留名的；紀念性的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The company enjoyed unprecedented success this year.",
+          "zh": "這家公司今年獲得了空前的成功。"
+        }
+      ]
+    },
+    "outstanding": {
+      "word": "outstanding",
+      "ipa": "[aʊtˈstændɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "未付清的；傑出的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "an outstanding achievement",
+          "meaning_zh": "傑出成就"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I have a balance of over $300 outstanding on my account.",
+          "zh": "我還有 300 多美金的欠款未付清。"
+        }
+      ]
+    },
+    "cordial": {
+      "word": "cordial",
+      "ipa": "[ˈkɔrdʒəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "友好的；誠摯的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Shareholders were mostly cordial at the conference, but tension remained over some policies.",
+          "zh": "雖然股東們在大會上態度多半很友善，但談到某些政策時仍是劍拔弩張。"
+        }
+      ]
+    },
+    "in-depth": {
+      "word": "in-depth",
+      "ipa": "[ˈɪnˈdɛpθ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "深入的；全面的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "thorough",
+          "ipa": "[ˈθɝo]",
+          "meaning_zh": "徹底的，周密的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "An in-depth study of the technical problem is necessary.",
+          "zh": "深入探討這個技術問題是必要的。"
+        }
+      ]
+    },
+    "hostile": {
+      "word": "hostile",
+      "ipa": "[ˈhɑstl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "敵對的；有敵意的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "antagonistic",
+          "ipa": "[ænˌtægəˈnɪstɪk]",
+          "meaning_zh": "敵對的，對立的",
+          "pos": "adjective"
+        },
+        {
+          "word": "averse",
+          "ipa": "[əˈvɝs]",
+          "meaning_zh": "反對的；嫌惡的",
+          "pos": "adjective"
+        },
+        {
+          "word": "hostility",
+          "ipa": "[hɑˈstɪlətɪ]",
+          "meaning_zh": "敵意",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The candidate made a hostile campaign against his rival.",
+          "zh": "那位候選人發起一場充滿敵意的競選活動打擊對手。"
+        }
+      ]
+    },
+    "extraordinary": {
+      "word": "extraordinary",
+      "ipa": "[ɪkˈstrɔrdnˌɛrɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "不同凡響的，令人驚奇的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "ordinary",
+          "ipa": "[ˈɔrdnˌɛrɪ]",
+          "meaning_zh": "普通的，平凡的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We must think up something extraordinary to increase sales.",
+          "zh": "我們必須想出不同凡響的策略來提升業績。"
+        }
+      ]
+    }
+  }
+}

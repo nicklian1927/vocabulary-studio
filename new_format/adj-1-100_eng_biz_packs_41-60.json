@@ -1,0 +1,625 @@
+{
+  "title": "形容詞 Level 1 第 1 組（頁碼 46-47）",
+  "active_pack_id": "adj_level1_sec_01_46_47",
+  "description": "",
+  "range": "41-60",
+  "words": {
+    "upcoming": {
+      "word": "upcoming",
+      "ipa": "[ˈʌpˌkʌmɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "即將到來的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "forthcoming",
+          "ipa": "[ˌfɔrθˈkʌmɪŋ]",
+          "meaning_zh": "即將發生的",
+          "pos": "adjective"
+        },
+        {
+          "word": "impending",
+          "ipa": "[ɪmˈpɛndɪŋ]",
+          "meaning_zh": "（不幸）即將來臨的；逼近的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The coach promised to lead his team to a championship in the upcoming season.",
+          "zh": "教練承諾要帶領全隊在下一個賽季中贏得冠軍。"
+        }
+      ]
+    },
+    "alternative": {
+      "word": "alternative",
+      "ipa": "[ɔlˈtɝnətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 替代的，另類的 / 名 替代品；可供選擇的事物"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "alternate",
+          "ipa": "[ˈɔltɚnɪt]",
+          "meaning_zh": "輪流的；交替的",
+          "pos": "adjective"
+        },
+        {
+          "word": "alternate",
+          "ipa": "[ˈɔltɚˌnet]",
+          "meaning_zh": "輪流，交替",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The first sales campaign failed so we must come up with an alternative plan for the next one.",
+          "zh": "由於第一次的促銷活動失敗了，所以我們得為下一場活動想出替代方案。"
+        }
+      ]
+    },
+    "competent": {
+      "word": "competent",
+      "ipa": "[ˈkɑmpətənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "能幹的；稱職的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "qualified",
+          "ipa": "[ˈkwɑləˌfaɪd]",
+          "meaning_zh": "合格的，有資格的",
+          "pos": "adjective"
+        },
+        {
+          "word": "proficient",
+          "ipa": "[prəˈfɪʃənt]",
+          "meaning_zh": "熟練的，精通的",
+          "pos": "adjective"
+        },
+        {
+          "word": "adept",
+          "ipa": "[əˈdɛpt]",
+          "meaning_zh": "遊刃有餘的，熟練的",
+          "pos": "adjective"
+        },
+        {
+          "word": "competence",
+          "ipa": "[ˈkɑmpətəns]",
+          "meaning_zh": "能力，水準",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Jan is a competent employee and deserves a raise.",
+          "zh": "珍是位能幹的員工，理應得到加薪。"
+        }
+      ]
+    },
+    "conventional": {
+      "word": "conventional",
+      "ipa": "[kənˈvɛnʃənəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "傳統的，平凡的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "traditional",
+          "ipa": "[trəˈdɪʃənəl]",
+          "meaning_zh": "傳統的，保守的",
+          "pos": "adjective"
+        },
+        {
+          "word": "conservative",
+          "ipa": "[kənˈsɝvətɪv]",
+          "meaning_zh": "守舊的；傳統的",
+          "pos": "adjective"
+        },
+        {
+          "word": "radical",
+          "ipa": "[ˈrædɪkəl]",
+          "meaning_zh": "激進的；徹底的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The boss likes to wear a conventional navy suit.",
+          "zh": "老闆喜歡穿傳統的藍色西裝。"
+        }
+      ]
+    },
+    "typical": {
+      "word": "typical",
+      "ipa": "[ˈtɪpɪkəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "典型的；特有的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "be typical of A",
+          "meaning_zh": "是 A 的特點"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Harold is a typical businessperson with a 9 to 5 job.",
+          "zh": "哈羅德是個典型的上班族，做著朝九晚五的工作。"
+        }
+      ]
+    },
+    "diligent": {
+      "word": "diligent",
+      "ipa": "[ˈdɪlədʒənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "勤奮的，勤勞的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "industrious",
+          "ipa": "[ɪnˈdʌstrɪəs]",
+          "meaning_zh": "勤奮的，勤勞的",
+          "pos": "adjective"
+        },
+        {
+          "word": "hardworking",
+          "ipa": "[ˌhɑrdˈwɝkɪŋ]",
+          "meaning_zh": "勤奮的；用功的",
+          "pos": "adjective"
+        },
+        {
+          "word": "lazy",
+          "ipa": "[ˈlezɪ]",
+          "meaning_zh": "懶惰的；悠閒的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The diligent manager revived the failing business.",
+          "zh": "那位勤奮的經理讓衰敗的企業重新振作起來。"
+        }
+      ]
+    },
+    "temporary": {
+      "word": "temporary",
+      "ipa": "[ˈtɛmpəˌrɛrɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "臨時的，暫時的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "tentative",
+          "ipa": "[ˈtɛntətɪv]",
+          "meaning_zh": "暫時的；試驗性的",
+          "pos": "adjective"
+        },
+        {
+          "word": "interim",
+          "ipa": "[ˈɪntərɪm]",
+          "meaning_zh": "暫時的；過渡期的",
+          "pos": "adjective"
+        },
+        {
+          "word": "provisional",
+          "ipa": "[prəˈvɪʒənəl]",
+          "meaning_zh": "暫時的，臨時的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ms. Mansfield will be the temporary editor while Mr. Chang is on leave.",
+          "zh": "張先生休假期間，曼斯菲爾德小姐將擔任臨時編輯。"
+        }
+      ]
+    },
+    "reliable": {
+      "word": "reliable",
+      "ipa": "[rɪˈlaɪəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "可靠的，可信的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "trustworthy",
+          "ipa": "[ˈtrʌstˌwɝðɪ]",
+          "meaning_zh": "可靠的；值得信賴的",
+          "pos": "adjective"
+        },
+        {
+          "word": "dependable",
+          "ipa": "[dɪˈpɛndəbəl]",
+          "meaning_zh": "可靠的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Alex is proving to be a hardworking and reliable assistant.",
+          "zh": "事實證明艾力克斯是一位認真工作又可靠的助理。"
+        }
+      ]
+    },
+    "respective": {
+      "word": "respective",
+      "ipa": "[rɪˈspɛktɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "各自的，分別的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The sisters are skilled in their own respective areas of science.",
+          "zh": "這對姊妹精通各自的科學領域。"
+        }
+      ]
+    },
+    "considerable": {
+      "word": "considerable",
+      "ipa": "[kənˈsɪdərəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "相當多的；重要的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "consider",
+          "ipa": "[kənˈsɪdɚ]",
+          "meaning_zh": "考慮，細想",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We spent a considerable amount of money on refurbishing the office.",
+          "zh": "我們花了一大筆錢整修辦公室。"
+        }
+      ]
+    },
+    "promising": {
+      "word": "promising",
+      "ipa": "[ˈprɑmɪsɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "前景看好的，大有可為的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prospective",
+          "ipa": "[prəˈspɛktɪv]",
+          "meaning_zh": "有希望的；潛在的",
+          "pos": "adjective"
+        },
+        {
+          "word": "up-and-coming",
+          "ipa": "[ˌʌpəndˈkʌmɪŋ]",
+          "meaning_zh": "嶄露頭角的；有前途的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Analysts forecast promising stock market gains for next quarter.",
+          "zh": "分析師預測下一季的股市將有不錯的成長。"
+        }
+      ]
+    },
+    "luxury": {
+      "word": "luxury",
+      "ipa": "[ˈlʌkʃərɪ]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 豪華的，奢侈的 / 名 奢華；奢侈品"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "luxurious",
+          "ipa": "[lʌgˈʒʊrɪəs]",
+          "meaning_zh": "豪華的，奢侈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "posh",
+          "ipa": "[pɑʃ]",
+          "meaning_zh": "奢侈的；一流的",
+          "pos": "adjective"
+        },
+        {
+          "word": "plush",
+          "ipa": "[plʌʃ]",
+          "meaning_zh": "豪華的，奢侈的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "When Liz got a raise, she was able to afford a luxury car.",
+          "zh": "莉茲加薪之後就買得起豪華轎車了。"
+        }
+      ]
+    },
+    "lucrative": {
+      "word": "lucrative",
+      "ipa": "[ˈlukrətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "賺大錢的，有利可圖的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "profitable",
+          "ipa": "[ˈprɑfɪtəbəl]",
+          "meaning_zh": "有利可圖的，有收益的",
+          "pos": "adjective"
+        },
+        {
+          "word": "gainful",
+          "ipa": "[ˈgenfəl]",
+          "meaning_zh": "有利可圖的，有報酬的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The sales manager was praised for coming up with a lucrative marketing strategy.",
+          "zh": "銷售經理因為想出一個獲利豐厚的行銷策略而受到讚揚。"
+        }
+      ]
+    },
+    "affluent": {
+      "word": "affluent",
+      "ipa": "[ˈæfluənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "富有的，有錢的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "wealthy",
+          "ipa": "[ˈwɛlθɪ]",
+          "meaning_zh": "富有的，有錢的",
+          "pos": "adjective"
+        },
+        {
+          "word": "prosperous",
+          "ipa": "[ˈprɑspərəs]",
+          "meaning_zh": "富裕的；繁榮的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ms. Han is an affluent investor who is active in the stock market.",
+          "zh": "韓小姐是位富有的投資人，在股市中相當活躍。"
+        }
+      ]
+    },
+    "primary": {
+      "word": "primary",
+      "ipa": "[ˈpraɪˌmɛrɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "首要的，主要的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "secondary",
+          "ipa": "[ˈsɛkənˌdɛrɪ]",
+          "meaning_zh": "次要的；中學的",
+          "pos": "adjective"
+        },
+        {
+          "word": "tertiary",
+          "ipa": "[ˈtɝʃɪˌɛrɪ]",
+          "meaning_zh": "第三級的；高等教育的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Joshua has primary responsibility for guest services at the hotel.",
+          "zh": "約書亞主要負責旅館的顧客服務。"
+        }
+      ]
+    },
+    "inexpensive": {
+      "word": "inexpensive",
+      "ipa": "[ˌɪnɪkˈspɛnsɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "價格不貴的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cheap",
+          "ipa": "[tʃip]",
+          "meaning_zh": "便宜的；廉價的",
+          "pos": "adjective"
+        },
+        {
+          "word": "budget",
+          "ipa": "[ˈbʌdʒɪt]",
+          "meaning_zh": "低廉的",
+          "pos": "adjective"
+        },
+        {
+          "word": "expensive",
+          "ipa": "[ɪkˈspɛnsɪv]",
+          "meaning_zh": "昂貴的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Paul searched for the most inexpensive flight over the internet.",
+          "zh": "保羅在網路上尋找最便宜的機票。"
+        }
+      ]
+    },
+    "affordable": {
+      "word": "affordable",
+      "ipa": "[əˈfɔrdəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "買得起的；付得起的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "economical",
+          "ipa": "[ˌikəˈnɑmɪkəl]",
+          "meaning_zh": "省錢的；節約的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I have been searching for affordable housing for a year now.",
+          "zh": "我尋找買得起的房子已經找了一年了。"
+        }
+      ]
+    },
+    "incredible": {
+      "word": "incredible",
+      "ipa": "[ɪnˈkrɛdəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "難以置信的；極好的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "unbelievable",
+          "ipa": "[ˌʌnbɪˈlivəbəl]",
+          "meaning_zh": "難以置信的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Aaron gave an incredible excuse for why he was late this morning.",
+          "zh": "亞倫為他今天早上遲到找了一個難以置信的理由。"
+        }
+      ]
+    },
+    "flexible": {
+      "word": "flexible",
+      "ipa": "[ˈflɛksəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "彈性的，靈活的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "elastic",
+          "ipa": "[ɪˈlæstɪk]",
+          "meaning_zh": "有彈性的，可伸縮的",
+          "pos": "adjective"
+        },
+        {
+          "word": "flexibility",
+          "ipa": "[ˌflɛksəˈbɪlətɪ]",
+          "meaning_zh": "彈性，靈活性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The firm grants staff flexible work hours, with some of them telecommuting.",
+          "zh": "公司給員工彈性的上下班時間，某些員工甚至可以遠距工作。"
+        }
+      ]
+    },
+    "exclusive": {
+      "word": "exclusive",
+      "ipa": "[ɪkˈsklusɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "高級的；獨家的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exclude",
+          "ipa": "[ɪkˈsklud]",
+          "meaning_zh": "排除在外，不包括",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Mary was finally made a member of the exclusive club.",
+          "zh": "瑪麗終於成為這間高級俱樂部的一員。"
+        }
+      ]
+    }
+  }
+}

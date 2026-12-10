@@ -1,0 +1,919 @@
+{
+  "title": "動詞 Level 1 第 1 組（頁碼 2-3）",
+  "active_pack_id": "verb_level1_sec_01_2_3",
+  "description": "",
+  "range": "21-40",
+  "words": {
+    "file": {
+      "word": "file",
+      "ipa": "[faɪl]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "申請；提出訴訟；歸檔"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "file a bug report",
+          "meaning_zh": "提交錯誤回報"
+        },
+        {
+          "phrase": "file an incident",
+          "meaning_zh": "建立事故紀錄"
+        },
+        {
+          "phrase": "file a claim",
+          "meaning_zh": "提出理賠／索賠"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The support engineer filed a detailed bug ticket after reproducing the checkout issue.",
+          "zh": "支援工程師在重現結帳問題後，提交了一張詳細的錯誤工單。"
+        },
+        {
+          "en": "We must file an official incident report within twenty-four hours of any major outage.",
+          "zh": "在任何重大中斷發生後的二十四小時內，我們都必須提交正式的事故報告。"
+        }
+      ]
+    },
+    "consult": {
+      "word": "consult",
+      "ipa": "[kənˈsʌlt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "諮詢，商量"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "consultant",
+          "ipa": "[kənˈsʌltənt]",
+          "meaning_zh": "顧問",
+          "pos": "noun"
+        },
+        {
+          "word": "consultation",
+          "ipa": "[ˌkɑnsəlˈteʃən]",
+          "meaning_zh": "諮詢，商議",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "consult the DBA",
+          "meaning_zh": "諮詢資料庫工程師"
+        },
+        {
+          "phrase": "consult security",
+          "meaning_zh": "諮詢資安團隊"
+        },
+        {
+          "phrase": "technical consultant",
+          "meaning_zh": "技術顧問"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You should consult the senior DBA before adding new composite indexes to large tables.",
+          "zh": "在對大型資料表新增複合索引之前，你應該先諮詢資深資料庫管理員。"
+        },
+        {
+          "en": "Our backend team consulted the security architects regarding the OAuth token rotation.",
+          "zh": "我們的後端團隊針對 OAuth 權杖輪換機制諮詢了資安架構師。"
+        }
+      ]
+    },
+    "recommend": {
+      "word": "recommend",
+      "ipa": "[ˌrɛkəˈmɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "推薦；建議"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recommendation",
+          "ipa": "[ˌrɛkəmɛnˈdeʃən]",
+          "meaning_zh": "推薦；建議",
+          "pos": "noun"
+        },
+        {
+          "word": "advise",
+          "ipa": "[ədˈvaɪz]",
+          "meaning_zh": "建議，勸告",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "recommend a refactor",
+          "meaning_zh": "建議重構"
+        },
+        {
+          "phrase": "recommend caching",
+          "meaning_zh": "建議導入快取"
+        },
+        {
+          "phrase": "strongly recommend",
+          "meaning_zh": "強烈建議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I strongly recommend adding a distributed Redis cache to offload the primary database.",
+          "zh": "我強烈建議加上分散式 Redis 快取，以減輕主資料庫的負載。"
+        },
+        {
+          "en": "The incident commander recommended rolling back the deployment immediately to restore service.",
+          "zh": "事故指揮官建議立即回滾本次部署以恢復服務。"
+        }
+      ]
+    },
+    "encourage": {
+      "word": "encourage",
+      "ipa": "[ɪnˈkɝɪdʒ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "鼓勵；促進"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "urge",
+          "ipa": "[ɝdʒ]",
+          "meaning_zh": "敦促；力勸",
+          "pos": "verb"
+        },
+        {
+          "word": "prompt",
+          "ipa": "[prɑmpt]",
+          "meaning_zh": "引起；導致",
+          "pos": "verb"
+        },
+        {
+          "word": "discourage",
+          "ipa": "[dɪsˈkɝɪdʒ]",
+          "meaning_zh": "潑冷水；阻撓",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "encourage code reviews",
+          "meaning_zh": "鼓勵程式碼審查"
+        },
+        {
+          "phrase": "encourage early feedback",
+          "meaning_zh": "鼓勵及早回饋"
+        },
+        {
+          "phrase": "encourage adoption",
+          "meaning_zh": "促進採用"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We encourage developers to submit small, focused pull requests for faster code reviews.",
+          "zh": "我們鼓勵開發人員提交小而精準的 Pull Request，以加快程式碼審查速度。"
+        },
+        {
+          "en": "The tech lead encourages early QA involvement during the initial API design phase.",
+          "zh": "技術主管鼓勵在最初的 API 設計階段就讓 QA 團隊及早參與。"
+        }
+      ]
+    },
+    "register": {
+      "word": "register",
+      "ipa": "[ˈrɛdʒɪstɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "註冊；登記"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "registration",
+          "ipa": "[ˌrɛdʒɪˈstreʃən]",
+          "meaning_zh": "註冊；登記",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "register a webhook",
+          "meaning_zh": "註冊 Webhook"
+        },
+        {
+          "phrase": "register a service",
+          "meaning_zh": "註冊服務"
+        },
+        {
+          "phrase": "user registration",
+          "meaning_zh": "使用者註冊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The partner developer registered their callback webhook URL in our developer portal.",
+          "zh": "合作夥伴開發人員在我們的開發者入口網站註冊了他們的回呼 Webhook 網址。"
+        },
+        {
+          "en": "Every newly deployed microservice automatically registers itself with the service registry.",
+          "zh": "每個新部署的微服務都會自動向服務註冊中心完成註冊。"
+        }
+      ]
+    },
+    "enroll": {
+      "word": "enroll",
+      "ipa": "[ɪnˈrol]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "註冊；入學"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "enrollment",
+          "ipa": "[ɪnˈrolmənt]",
+          "meaning_zh": "註冊；入學",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "enroll in MFA",
+          "meaning_zh": "啟用多因素驗證"
+        },
+        {
+          "phrase": "enroll users",
+          "meaning_zh": "納入使用者"
+        },
+        {
+          "phrase": "enrollment flow",
+          "meaning_zh": "註冊加入流程"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "All internal administrator accounts must be enrolled in multi-factor authentication.",
+          "zh": "所有內部管理員帳號都必須納入多因素身分驗證。"
+        },
+        {
+          "en": "We plan to enroll five hundred enterprise users into the beta testing program next week.",
+          "zh": "我們計畫下週將五百名企業使用者納入測試版體驗計畫。"
+        }
+      ]
+    },
+    "search": {
+      "word": "search",
+      "ipa": "[sɝtʃ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "尋找，搜索"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "seek",
+          "ipa": "[sik]",
+          "meaning_zh": "尋找；請求",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "search error logs",
+          "meaning_zh": "搜尋錯誤日誌"
+        },
+        {
+          "phrase": "full-text search",
+          "meaning_zh": "全文檢索"
+        },
+        {
+          "phrase": "search index",
+          "meaning_zh": "搜尋索引"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You can search the centralized ELK logs by the unique trace ID to debug the request.",
+          "zh": "你可以透過唯一的追蹤 ID 搜尋集中的 ELK 日誌來除錯該請求。"
+        },
+        {
+          "en": "The database takes too long to search unindexed text columns across millions of rows.",
+          "zh": "資料庫在數百萬筆資料列中搜尋未建立索引的文字欄位時耗時過久。"
+        }
+      ]
+    },
+    "subscribe": {
+      "word": "subscribe",
+      "ipa": "[səbˈskraɪb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "訂閱；訂購"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "subscription",
+          "ipa": "[səbˈskrɪpʃən]",
+          "meaning_zh": "訂閱費用",
+          "pos": "noun"
+        },
+        {
+          "word": "subscriber",
+          "ipa": "[səbˈskraɪbɚ]",
+          "meaning_zh": "訂閱者，用戶",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "subscribe to a topic",
+          "meaning_zh": "訂閱主題（MQ/PubSub）"
+        },
+        {
+          "phrase": "subscribe to alerts",
+          "meaning_zh": "訂閱告警通知"
+        },
+        {
+          "phrase": "subscription plan",
+          "meaning_zh": "訂閱方案"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The fulfillment service subscribes to the order-created topic on our Kafka cluster.",
+          "zh": "履約服務訂閱了我們 Kafka 叢集上的訂單建立主題。"
+        },
+        {
+          "en": "On-call engineers subscribe to critical alert webhooks in our dedicated Slack channel.",
+          "zh": "值班工程師在專屬的 Slack 頻道中訂閱了重要告警的 Webhook。"
+        }
+      ]
+    },
+    "expire": {
+      "word": "expire",
+      "ipa": "[ɪkˈspaɪr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "到期"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "expiration",
+          "ipa": "[ˌɛkspəˈreʃən]",
+          "meaning_zh": "到期，期滿",
+          "pos": "noun"
+        },
+        {
+          "word": "terminate",
+          "ipa": "[ˈtɝməˌnet]",
+          "meaning_zh": "結束，終止",
+          "pos": "verb"
+        },
+        {
+          "word": "lapse",
+          "ipa": "[læps]",
+          "meaning_zh": "期滿終止",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "token expired",
+          "meaning_zh": "權杖已過期"
+        },
+        {
+          "phrase": "cache entry expires",
+          "meaning_zh": "快取項目到期"
+        },
+        {
+          "phrase": "session expiration",
+          "meaning_zh": "工作階段逾時"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The user's authentication token expired prematurely due to clock drift on the server.",
+          "zh": "由於伺服器時鐘偏移，使用者的驗證權杖提早過期了。"
+        },
+        {
+          "en": "An inactive shopping cart session automatically expires after thirty minutes in Redis.",
+          "zh": "閒置的購物車工作階段在 Redis 中經過三十分鐘後會自動到期。"
+        }
+      ]
+    },
+    "notify": {
+      "word": "notify",
+      "ipa": "[ˈnotəˌfaɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "通知，告知"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inform",
+          "ipa": "[ɪnˈfɔrm]",
+          "meaning_zh": "通知，告知",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "notify on-call",
+          "meaning_zh": "通知值班人員"
+        },
+        {
+          "phrase": "notify stakeholders",
+          "meaning_zh": "通知利害關係人"
+        },
+        {
+          "phrase": "webhook notification",
+          "meaning_zh": "Webhook 通知"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The monitoring system automatically notifies the on-call engineer whenever error rates spike.",
+          "zh": "每當錯誤率飆升時，監控系統都會自動通知值班工程師。"
+        },
+        {
+          "en": "Please notify all key stakeholders as soon as the root cause analysis is complete.",
+          "zh": "一旦根本原因分析完成，請立即通知所有主要利害關係人。"
+        }
+      ]
+    },
+    "calculate": {
+      "word": "calculate",
+      "ipa": "[ˈkælkjəˌlet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "計算；推測"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "compute",
+          "ipa": "[kəmˈpjut]",
+          "meaning_zh": "計算；推算",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "calculate P99 latency",
+          "meaning_zh": "計算 P99 延遲"
+        },
+        {
+          "phrase": "calculate quota",
+          "meaning_zh": "計算配額"
+        },
+        {
+          "phrase": "calculate ROI",
+          "meaning_zh": "計算投資報酬率"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The observability platform calculates the P99 tail latency across all API gateways.",
+          "zh": "可觀測性平台會計算所有 API 閘道器的 P99 長尾延遲。"
+        },
+        {
+          "en": "We need to calculate the projected monthly cloud hosting cost for the new cluster.",
+          "zh": "我們需要計算新叢集預估的每月雲端託管成本。"
+        }
+      ]
+    },
+    "estimate": {
+      "word": "estimate",
+      "ipa": "[ˈɛstəˌmet] / [ˈɛstəmət]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 估計；估價 / 名 估計；估價"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reckon",
+          "ipa": "[ˈrɛkən]",
+          "meaning_zh": "計算；猜想",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "estimate effort",
+          "meaning_zh": "估算開發工時"
+        },
+        {
+          "phrase": "estimate capacity",
+          "meaning_zh": "估算容量"
+        },
+        {
+          "phrase": "cost estimate",
+          "meaning_zh": "成本估算"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The engineering team carefully estimated the story points for the database migration.",
+          "zh": "工程團隊仔細估算了這次資料庫遷移任務的故事點數。"
+        },
+        {
+          "en": "It is difficult to estimate the exact peak traffic load during a flash sale event.",
+          "zh": "在限時搶購活動期間，很難精確估算尖峰流量的負載。"
+        }
+      ]
+    },
+    "earn": {
+      "word": "earn",
+      "ipa": "[ɝn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "賺取金錢；獲得"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "earnings",
+          "ipa": "[ˈɝnɪŋz]",
+          "meaning_zh": "薪水；利潤",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "earn customer trust",
+          "meaning_zh": "贏得客戶信任"
+        },
+        {
+          "phrase": "earn revenue",
+          "meaning_zh": "創造營收"
+        },
+        {
+          "phrase": "earn recurring income",
+          "meaning_zh": "賺取經常性收入"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our platform team earned the trust of product squads through consistent system reliability.",
+          "zh": "我們的平台團隊憑藉持續穩定的系統可靠性贏得了產品團隊的信任。"
+        },
+        {
+          "en": "The company earns predictable recurring revenue from its enterprise SaaS subscriptions.",
+          "zh": "該公司透過企業版 SaaS 訂閱服務賺取穩定的經常性營收。"
+        }
+      ]
+    },
+    "afford": {
+      "word": "afford",
+      "ipa": "[əˈfɔrd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "負擔，買得起"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "affordable",
+          "ipa": "[əˈfɔrdəbəl]",
+          "meaning_zh": "買得起的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "afford downtime",
+          "meaning_zh": "承受得起停機"
+        },
+        {
+          "phrase": "afford extra latency",
+          "meaning_zh": "承受得起額外延遲"
+        },
+        {
+          "phrase": "cost-affordable",
+          "meaning_zh": "成本可負擔的"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our global payment platform cannot afford any unscheduled downtime during peak hours.",
+          "zh": "我們的全球支付平台在尖峰時段承受不起任何非計畫性的停機。"
+        },
+        {
+          "en": "We cannot afford the performance penalty caused by heavy database lock contention.",
+          "zh": "我們承受不起嚴重資料庫鎖競爭所帶來的效能損耗。"
+        }
+      ]
+    },
+    "donate": {
+      "word": "donate",
+      "ipa": "[ˈdonet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "捐贈，捐獻"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "donation",
+          "ipa": "[doˈneʃən]",
+          "meaning_zh": "捐款，捐贈",
+          "pos": "noun"
+        },
+        {
+          "word": "contribute",
+          "ipa": "[kənˈtrɪbjut]",
+          "meaning_zh": "貢獻，捐獻",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "donate to open source",
+          "meaning_zh": "贊助開源專案"
+        },
+        {
+          "phrase": "corporate donation",
+          "meaning_zh": "企業捐贈"
+        },
+        {
+          "phrase": "donate compute",
+          "meaning_zh": "捐贈運算資源"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our company regularly donates funds to support the open-source maintainers we rely on.",
+          "zh": "我們公司定期捐款支持我們所依賴的開源專案維護者。"
+        },
+        {
+          "en": "The cloud vendor donated unused compute credits to local university research labs.",
+          "zh": "這家雲端供應商將未用完的運算額度捐贈給當地大學的研究實驗室。"
+        }
+      ]
+    },
+    "hire": {
+      "word": "hire",
+      "ipa": "[haɪr]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 雇用；租用 / 名 新進員工"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "employ",
+          "ipa": "[ɪmˈplɔɪ]",
+          "meaning_zh": "雇用",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "hire backend engineers",
+          "meaning_zh": "招募後端工程師"
+        },
+        {
+          "phrase": "hire contractors",
+          "meaning_zh": "聘用約聘人員"
+        },
+        {
+          "phrase": "technical hiring",
+          "meaning_zh": "技術招募"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We are actively looking to hire two senior backend engineers with distributed systems experience.",
+          "zh": "我們正積極招募兩位具備分散式系統經驗的資深後端工程師。"
+        },
+        {
+          "en": "Management announced a temporary hiring freeze until the fourth-quarter budget is finalized.",
+          "zh": "管理層宣布在第四季預算定案前暫時凍結招募。"
+        }
+      ]
+    },
+    "launch": {
+      "word": "launch",
+      "ipa": "[lɔntʃ]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 推出；發起 / 名 推出；發行"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "commence",
+          "ipa": "[kəˈmɛns]",
+          "meaning_zh": "開始；著手進行",
+          "pos": "verb"
+        },
+        {
+          "word": "embark on...",
+          "ipa": "",
+          "meaning_zh": "開始，著手進行…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "launch a MVP",
+          "meaning_zh": "推出最小可行性產品"
+        },
+        {
+          "phrase": "launch a campaign",
+          "meaning_zh": "啟動行銷活動"
+        },
+        {
+          "phrase": "product launch",
+          "meaning_zh": "產品發布"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The product team plans to launch the minimum viable product to early adopters next week.",
+          "zh": "產品團隊計畫下週向早期採用者推出最小可行性產品。"
+        },
+        {
+          "en": "We gradually launched the new recommendation engine to ten percent of our active users.",
+          "zh": "我們將新的推薦引擎逐步向百分之十的活躍使用者開放上線。"
+        }
+      ]
+    },
+    "prove": {
+      "word": "prove",
+      "ipa": "[pruv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "證明，證實"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "proof",
+          "ipa": "[pruf]",
+          "meaning_zh": "證據，證物",
+          "pos": "noun"
+        },
+        {
+          "word": "validate",
+          "ipa": "[ˈvæləˌdet]",
+          "meaning_zh": "證實；認可",
+          "pos": "verb"
+        },
+        {
+          "word": "verify",
+          "ipa": "[ˈvɛrəˌfaɪ]",
+          "meaning_zh": "證明，證實",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "prove with benchmarks",
+          "meaning_zh": "用基準測試證明"
+        },
+        {
+          "phrase": "prove the hypothesis",
+          "meaning_zh": "驗證假設成立"
+        },
+        {
+          "phrase": "root-cause proof",
+          "meaning_zh": "根因佐證"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You must prove that the new caching layer reduces latency by running realistic benchmarks.",
+          "zh": "你必須透過執行貼近真實情境的基準測試，來證明新的快取層能降低延遲。"
+        },
+        {
+          "en": "The stress test proved that our auto-scaling configuration handles triple the normal load.",
+          "zh": "壓力測試證明了我們的自動擴展設定能夠承受三倍於平時的負載。"
+        }
+      ]
+    },
+    "display": {
+      "word": "display",
+      "ipa": "[dɪˈsple]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "陳列，展出"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exhibit",
+          "ipa": "[ɪgˈzɪbɪt]",
+          "meaning_zh": "展出，展覽",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "display error states",
+          "meaning_zh": "顯示錯誤狀態"
+        },
+        {
+          "phrase": "display metrics",
+          "meaning_zh": "顯示監控指標"
+        },
+        {
+          "phrase": "display fallback UI",
+          "meaning_zh": "顯示降級備援畫面"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The frontend application displays a clear error banner whenever the network connection drops.",
+          "zh": "每當網路連線中斷時，前端應用程式都會顯示清楚的錯誤提示橫幅。"
+        },
+        {
+          "en": "Our real-time Grafana dashboard displays the request latency for every microservice.",
+          "zh": "我們的即時 Grafana 儀表板會顯示每個微服務的請求延遲。"
+        }
+      ]
+    },
+    "celebrate": {
+      "word": "celebrate",
+      "ipa": "[ˈsɛləˌbret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "慶祝，祝賀"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "celebrated",
+          "ipa": "[ˈsɛləˌbretɪd]",
+          "meaning_zh": "著名的",
+          "pos": "adjective"
+        },
+        {
+          "word": "commemorate",
+          "ipa": "[kəˈmɛməˌret]",
+          "meaning_zh": "紀念，緬懷",
+          "pos": "verb"
+        },
+        {
+          "word": "toast",
+          "ipa": "[tost]",
+          "meaning_zh": "舉杯祝賀",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "celebrate a milestone",
+          "meaning_zh": "慶祝里程碑達成"
+        },
+        {
+          "phrase": "celebrate zero downtime",
+          "meaning_zh": "慶祝零停機發布"
+        },
+        {
+          "phrase": "team celebration",
+          "meaning_zh": "團隊慶功"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The engineering team celebrated a smooth, zero-downtime deployment of the core ledger.",
+          "zh": "工程團隊慶祝核心帳本系統順利完成零停機部署。"
+        },
+        {
+          "en": "We celebrated hitting our ninety-nine-point-nine-nine percent SLA uptime goal this quarter.",
+          "zh": "我們慶祝本季達成了百分之九十九點九九的 SLA 可用性目標。"
+        }
+      ]
+    }
+  }
+}

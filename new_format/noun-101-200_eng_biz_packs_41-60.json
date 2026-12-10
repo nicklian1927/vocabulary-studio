@@ -1,0 +1,553 @@
+{
+  "title": "名詞 Level 2 第 1 組（頁碼 112-113）",
+  "active_pack_id": "noun_level2_sec_01_112_113",
+  "description": "",
+  "range": "41-60",
+  "words": {
+    "venue": {
+      "word": "venue",
+      "ipa": "[ˈvɛnju]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "集合地點；會場"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "location",
+          "ipa": "[loˈkeʃən]",
+          "meaning_zh": "地點；位置",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Midtown Conference Hall is an ideal venue for large business or association gatherings.",
+          "zh": "市中心會議廳是大型企業或協會聚會的理想場所。"
+        }
+      ]
+    },
+    "premise": {
+      "word": "premise",
+      "ipa": "[ˈprɛmɪs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "（經營）場地；前提"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "compound",
+          "ipa": "[ˈkɑmpaʊnd]",
+          "meaning_zh": "（圍起來的）場地；樓群",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Guards patrol the building parking lot, lobby and other premises at night.",
+          "zh": "警衛在晚上巡邏大樓停車場、大廳和其他場所。"
+        }
+      ]
+    },
+    "receptacle": {
+      "word": "receptacle",
+      "ipa": "[rɪˈsɛptəkəl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "容器；儲藏器具"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "bin",
+          "ipa": "[bɪn]",
+          "meaning_zh": "容器；儲藏箱",
+          "pos": "noun"
+        },
+        {
+          "word": "container",
+          "ipa": "[kənˈtenɚ]",
+          "meaning_zh": "容器；貨櫃",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Separate receptacles for discarded glass, paper, and plastic are set up throughout the building.",
+          "zh": "整棟大樓皆設有廢玻璃、紙類和塑膠的回收桶。"
+        }
+      ]
+    },
+    "literature": {
+      "word": "literature",
+      "ipa": "[ˈlɪtərətʃɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "宣傳資料；文獻；文學"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Zoo visitors may pick up attraction literature at the main gate.",
+          "zh": "動物園的訪客可在大門取得景點導覽簡介。"
+        }
+      ]
+    },
+    "framework": {
+      "word": "framework",
+      "ipa": "[ˈfremˌwɝk]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "架構，框架"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "frame",
+          "ipa": "[frem]",
+          "meaning_zh": "框架；骨架",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "steel framework",
+          "meaning_zh": "鋼筋結構"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Negotiators from both firms agreed to a basic contract framework.",
+          "zh": "兩家公司的協商代表在基本的合約架構上達成共識。"
+        }
+      ]
+    },
+    "predecessor": {
+      "word": "predecessor",
+      "ipa": "[ˈprɛdəˌsɛsɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "前輩，前任"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "precursor",
+          "ipa": "[priˈkɝsɚ]",
+          "meaning_zh": "前輩；先驅",
+          "pos": "noun"
+        },
+        {
+          "word": "successor",
+          "ipa": "[səkˈsɛsɚ]",
+          "meaning_zh": "繼任者，繼承人",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We are more technologically advanced than our predecessors.",
+          "zh": "我們的技術比前人更先進。"
+        }
+      ]
+    },
+    "legacy": {
+      "word": "legacy",
+      "ipa": "[ˈlɛgəsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "遺產；遺贈"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "heritage",
+          "ipa": "[ˈhɛrɪtɪdʒ]",
+          "meaning_zh": "（文化）遺產",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The CEO retired, leaving a legacy of corporate success.",
+          "zh": "執行長將他輝煌的企業傳承下去後便功成身退。"
+        }
+      ]
+    },
+    "prerequisite": {
+      "word": "prerequisite",
+      "ipa": "[priˈrɛkwəzɪt]",
+      "class_type": [
+        {
+          "pos": "noun / adjective",
+          "meaning_zh": "名 前提；先決條件 / 形 不可或缺的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "precondition",
+          "ipa": "[ˌprikənˈdɪʃən]",
+          "meaning_zh": "前提，先決條件",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a prerequisite for A",
+          "meaning_zh": "A 的先決條件"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "An MBA degree is a prerequisite for the managerial position.",
+          "zh": "取得企管碩士學位是擔任管理階層的先決條件。"
+        }
+      ]
+    },
+    "tribute": {
+      "word": "tribute",
+      "ipa": "[ˈtrɪbjut]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "禮物；貢獻"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "commendation",
+          "ipa": "[ˌkɑmɛnˈdeʃən]",
+          "meaning_zh": "讚揚，表彰",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pay tribute to A",
+          "meaning_zh": "讚揚 A；向 A 致敬"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The Developer of the Year Award is a tribute to cutting-edge IT firms.",
+          "zh": "年度開發商獎是表揚尖端資訊科技公司的一份榮耀。"
+        }
+      ]
+    },
+    "foundation": {
+      "word": "foundation",
+      "ipa": "[faʊnˈdeʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "根據，基礎；基金會"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "found",
+          "ipa": "[faʊnd]",
+          "meaning_zh": "建立，創辦",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "There was no foundation in the supervisor's objections.",
+          "zh": "主管的反對毫無根據。"
+        }
+      ]
+    },
+    "intuition": {
+      "word": "intuition",
+      "ipa": "[ˌɪntjuˈɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "直覺；直觀"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "intuitive",
+          "ipa": "[ɪnˈtjuɪtɪv]",
+          "meaning_zh": "憑直覺的",
+          "pos": "adjective"
+        },
+        {
+          "word": "insight",
+          "ipa": "[ˈɪnˌsaɪt]",
+          "meaning_zh": "洞察力；眼光",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Martin's intuition told him that he should not accept the job offer.",
+          "zh": "馬丁的直覺告訴他不該接受這份工作。"
+        }
+      ]
+    },
+    "scrutiny": {
+      "word": "scrutiny",
+      "ipa": "[ˈskrutnɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "詳細檢查；監視；監督"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "scrutinize",
+          "ipa": "[ˈskrutnˌaɪz]",
+          "meaning_zh": "詳細檢查；細看",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "All legal agreements require close scrutiny before signing them.",
+          "zh": "所有法律協議都必須在簽署前仔細檢查內容。"
+        }
+      ]
+    },
+    "aptitude": {
+      "word": "aptitude",
+      "ipa": "[ˈæptəˌtjud]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "才能，天賦"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "talent",
+          "ipa": "[ˈtælənt]",
+          "meaning_zh": "才能；天賦",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "It takes a certain amount of skill and aptitude to do the job well.",
+          "zh": "做好這份工作需要一定的技巧和天賦。"
+        }
+      ]
+    },
+    "privilege": {
+      "word": "privilege",
+      "ipa": "[ˈprɪvəlɪdʒ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "特權；優待"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "privileged",
+          "ipa": "[ˈprɪvəlɪdʒd]",
+          "meaning_zh": "享有特權的；幸運的",
+          "pos": "adjective"
+        },
+        {
+          "word": "advantage",
+          "ipa": "[ədˈvæntɪdʒ]",
+          "meaning_zh": "優勢；好處",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Frances had the privilege of going to Europe on her business trip.",
+          "zh": "法蘭西絲享有前往歐洲出差的特權。"
+        }
+      ]
+    },
+    "dignity": {
+      "word": "dignity",
+      "ipa": "[ˈdɪgnətɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "尊嚴；莊嚴"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "dignified",
+          "ipa": "[ˈdɪgnəˌfaɪd]",
+          "meaning_zh": "有尊嚴的；莊嚴的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "retain/lose one's dignity",
+          "meaning_zh": "保有／喪失尊嚴"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The CEO told the staff to have dignity when performing their duties.",
+          "zh": "執行長告訴員工履行職責之際也要保有尊嚴。"
+        }
+      ]
+    },
+    "phenomenon": {
+      "word": "phenomenon",
+      "ipa": "[fəˈnɑməˌnɑn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "現象；奇蹟"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sensation",
+          "ipa": "[sɛnˈseʃən]",
+          "meaning_zh": "轟動",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Her first novel became the literary phenomenon of the decade.",
+          "zh": "她的第一本小說轟動了當代的文壇。"
+        }
+      ]
+    },
+    "contingency": {
+      "word": "contingency",
+      "ipa": "[kənˈtɪndʒənsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "意外事故；偶發事件"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "contingent",
+          "ipa": "[kənˈtɪndʒənt]",
+          "meaning_zh": "偶然的，可能的",
+          "pos": "adjective"
+        },
+        {
+          "word": "emergency",
+          "ipa": "[ɪˈmɝdʒənsɪ]",
+          "meaning_zh": "緊急情況；突發事件",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The production department plans for multiple contingencies, such as raw material shortages.",
+          "zh": "生產部門為原物料短缺等突發事件做好因應計畫。"
+        }
+      ]
+    },
+    "discrepancy": {
+      "word": "discrepancy",
+      "ipa": "[dɪˈskrɛpənsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "不一致，差異"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inconsistency",
+          "ipa": "[ˌɪnkənˈsɪstənsɪ]",
+          "meaning_zh": "不一致，前後矛盾",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please look over the agreement to make sure there isn't a discrepancy in the terms.",
+          "zh": "請詳閱協議，確保條款沒有矛盾之處。"
+        }
+      ]
+    },
+    "flaw": {
+      "word": "flaw",
+      "ipa": "[flɔ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "缺點，瑕疵"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "defect",
+          "ipa": "[ˈdifɛkt]",
+          "meaning_zh": "缺點，缺陷",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our overseas investment plan seemed to have no flaws.",
+          "zh": "我們的海外投資計畫看來沒什麼瑕疵。"
+        }
+      ]
+    },
+    "burden": {
+      "word": "burden",
+      "ipa": "[ˈbɝdn]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 重擔；負擔 / 動 加負擔於…"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a burden of duty",
+          "meaning_zh": "責任的重擔"
+        },
+        {
+          "phrase": "share a burden",
+          "meaning_zh": "分擔責任"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Some men believe that it is a burden to take care of a family.",
+          "zh": "有些男人認為照顧家庭是個重擔。"
+        }
+      ]
+    }
+  }
+}

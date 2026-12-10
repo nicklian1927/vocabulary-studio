@@ -1,0 +1,583 @@
+{
+  "title": "形容詞 Level 2 第 1 組（頁碼 68-69）",
+  "active_pack_id": "adj_level2_sec_01_68_69",
+  "description": "",
+  "range": "41-60",
+  "words": {
+    "tidy": {
+      "word": "tidy",
+      "ipa": "[ˈtaɪdɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "整齊的，整潔的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "neat",
+          "ipa": "[nit]",
+          "meaning_zh": "整齊的，整潔的",
+          "pos": "adjective"
+        },
+        {
+          "word": "orderly",
+          "ipa": "[ˈɔrdɚlɪ]",
+          "meaning_zh": "整齊的；井然有序的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Anna likes to keep a tidy desk, and has her files in alphabetical order.",
+          "zh": "安娜喜歡保持書桌乾淨整齊，並按照字母順序排放文件。"
+        }
+      ]
+    },
+    "preliminary": {
+      "word": "preliminary",
+      "ipa": "[prɪˈlɪməˌnɛrɪ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "初步的；預備的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "preparatory",
+          "ipa": "[prɪˈpɛrəˌtɔrɪ]",
+          "meaning_zh": "準備的，籌備的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "preliminary to A",
+          "meaning_zh": "為 A 準備的；先於 A 的"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The preliminary Quarter 3 report had information that was confirmed later.",
+          "zh": "第三季的初步報告資訊後來得到確認。"
+        }
+      ]
+    },
+    "durable": {
+      "word": "durable",
+      "ipa": "[ˈdʒʊrəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "耐久的，耐用的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sturdy",
+          "ipa": "[ˈstɝdɪ]",
+          "meaning_zh": "耐用的；堅固的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The new jeans are made of a durable fabric that can stand hundreds of washings.",
+          "zh": "這條新牛仔褲以耐用的布料製成，經得起好幾百次的洗滌。"
+        }
+      ]
+    },
+    "acclaimed": {
+      "word": "acclaimed",
+      "ipa": "[əˈklemd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "受到讚揚的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "esteemed",
+          "ipa": "[ɪˈstimd]",
+          "meaning_zh": "備受敬重的",
+          "pos": "adjective"
+        },
+        {
+          "word": "renowned",
+          "ipa": "[rɪˈnaʊnd]",
+          "meaning_zh": "著名的，有名望的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The critically acclaimed movie Knights of the Mist won prizes in 28 countries.",
+          "zh": "廣受好評的電影《迷霧騎士》榮獲 28 個國家的獎項。"
+        }
+      ]
+    },
+    "redundant": {
+      "word": "redundant",
+      "ipa": "[rɪˈdʌndənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "多餘的，累贅的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "surplus",
+          "ipa": "[ˈsɝpləs]",
+          "meaning_zh": "剩餘的，過剩的",
+          "pos": "adjective"
+        },
+        {
+          "word": "superfluous",
+          "ipa": "[sʊˈpɝflʊəs]",
+          "meaning_zh": "過剩的，多餘的",
+          "pos": "adjective"
+        },
+        {
+          "word": "redundancy",
+          "ipa": "[rɪˈdʌndənsɪ]",
+          "meaning_zh": "多餘；贅詞",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I deleted some redundant agenda points.",
+          "zh": "我刪除了某些多餘的議程細項。"
+        }
+      ]
+    },
+    "vulnerable": {
+      "word": "vulnerable",
+      "ipa": "[ˈvʌlnərəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "脆弱的；易受影響的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "susceptible",
+          "ipa": "[səˈsɛptəbəl]",
+          "meaning_zh": "易受影響的；易受感動的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be vulnerable to A",
+          "meaning_zh": "容易受到 A 影響；在 A 面前不堪一擊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The glassware company feels it is vulnerable to some emerging competitors.",
+          "zh": "那家玻璃製品公司認為自己在某些崛起的競爭對手面前顯得地位不保。"
+        }
+      ]
+    },
+    "negligible": {
+      "word": "negligible",
+      "ipa": "[ˈnɛglɪdʒəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "微不足道的；可忽略的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "tiny",
+          "ipa": "[ˈtaɪnɪ]",
+          "meaning_zh": "極小的，微小的",
+          "pos": "adjective"
+        },
+        {
+          "word": "minimal",
+          "ipa": "[ˈmɪnəməl]",
+          "meaning_zh": "最小的，極微的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Interest rates increased only a negligible amount, relieving many borrowers.",
+          "zh": "利率只有調漲一點點，讓借方鬆了一口氣。"
+        }
+      ]
+    },
+    "indispensable": {
+      "word": "indispensable",
+      "ipa": "[ˌɪndɪˈspɛnsəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "不可或缺的，必需的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The R&D department is indispensable to the expansion plans of our company.",
+          "zh": "研發部門對我們公司的擴張計畫來說不可或缺。"
+        }
+      ]
+    },
+    "cutting-edge": {
+      "word": "cutting-edge",
+      "ipa": "[ˈkʌtɪŋˌɛdʒ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "最新的；尖端的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "state-of-the-art",
+          "ipa": "[ˌstetəvðiˈɑrt]",
+          "meaning_zh": "最先進的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The electronics firm is always creating cutting-edge products.",
+          "zh": "這家電子公司總是能創造出最先進的產品。"
+        }
+      ]
+    },
+    "high-profile": {
+      "word": "high-profile",
+      "ipa": "[ˈhaɪˈprofaɪl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "備受關注的，引人注目的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "low-profile",
+          "ipa": "[ˈloˈprofaɪl]",
+          "meaning_zh": "低調的，不張揚的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Francine Patton is a high-profile executive who has often been interviewed by the business media.",
+          "zh": "法蘭辛．派頓是位備受關注的高階主管，常常受到商業媒體的採訪。"
+        }
+      ]
+    },
+    "top-notch": {
+      "word": "top-notch",
+      "ipa": "[ˈtɑpˈnɑtʃ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "一流的，頂尖的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prestigious",
+          "ipa": "[prɛˈstɪdʒəs]",
+          "meaning_zh": "有聲望的；受人尊敬的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Marvin Xia is a top-notch currency trader who earns his firm substantial profits.",
+          "zh": "夏馬文是一位一流的外匯交易員，為公司帶來龐大的收益。"
+        }
+      ]
+    },
+    "commensurate": {
+      "word": "commensurate",
+      "ipa": "[kəˈmɛnsərət]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "相當的，相稱的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "corresponding",
+          "ipa": "[ˌkɔrəˈspɑndɪŋ]",
+          "meaning_zh": "相應的，對等的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be commensurate with A",
+          "meaning_zh": "與 A 相稱"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I was offered a salary commensurate with my experience.",
+          "zh": "我得到與我資歷相稱的薪資。"
+        }
+      ]
+    },
+    "irrevocable": {
+      "word": "irrevocable",
+      "ipa": "[ɪˈrɛvəkəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "無法撤銷的；不可改變的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "revoke",
+          "ipa": "[rɪˈvok]",
+          "meaning_zh": "撤回；取消",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The client was warned that his decision would be irrevocable.",
+          "zh": "客戶被告知他的決定將無法撤銷。"
+        }
+      ]
+    },
+    "assorted": {
+      "word": "assorted",
+      "ipa": "[əˈsɔrtɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "各式各樣的；混雜的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "varied",
+          "ipa": "[ˈvɛrɪd]",
+          "meaning_zh": "各式各樣的，形形色色的",
+          "pos": "adjective"
+        },
+        {
+          "word": "miscellaneous",
+          "ipa": "[ˌmɪsəˈlenɪəs]",
+          "meaning_zh": "各式各樣的；混雜的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We offer assorted chocolates in white, milk, dark and more.",
+          "zh": "我們提供白巧克力、牛奶巧克力、黑巧克力等各色巧克力。"
+        }
+      ]
+    },
+    "ardent": {
+      "word": "ardent",
+      "ipa": "[ˈɑrdnt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "熱情的；強烈的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "passionate",
+          "ipa": "[ˈpæʃənət]",
+          "meaning_zh": "熱情的；熱烈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "avid",
+          "ipa": "[ˈævɪd]",
+          "meaning_zh": "狂熱的；急切的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The mayor is well-known as an ardent supporter of forest preservation.",
+          "zh": "市長是著名的森林保育熱情支持者。"
+        }
+      ]
+    },
+    "pertinent": {
+      "word": "pertinent",
+      "ipa": "[ˈpɝtnənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "直接相關的，有關的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "pertinent to A",
+          "meaning_zh": "跟 A 有關的"
+        },
+        {
+          "phrase": "a pertinent question",
+          "meaning_zh": "切中要害的問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We need more data pertinent to the reliability of the device.",
+          "zh": "我們需要更多跟設備可靠度有關的資料。"
+        }
+      ]
+    },
+    "comprehensive": {
+      "word": "comprehensive",
+      "ipa": "[ˌkɑmprɪˈhɛnsɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "綜合的；詳盡的；全面的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "comprehend",
+          "ipa": "[ˌkɑmprɪˈhɛnd]",
+          "meaning_zh": "充分理解；領悟",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This booklet is a comprehensive guide to the tax returns in the country.",
+          "zh": "這本小冊子是該國報稅的綜合指南。"
+        }
+      ]
+    },
+    "substantial": {
+      "word": "substantial",
+      "ipa": "[səbˈstænʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "可觀的；重大的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "substance",
+          "ipa": "[ˈsʌbstəns]",
+          "meaning_zh": "物質；材料",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "substantial evidence",
+          "meaning_zh": "重要證據"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I booked the 5-star hotel at a substantial discount.",
+          "zh": "我以超優惠的折扣價訂到一間五星級飯店。"
+        }
+      ]
+    },
+    "multiple": {
+      "word": "multiple",
+      "ipa": "[ˈmʌltəpəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "很多的；複合的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "numerous",
+          "ipa": "[ˈnjumərəs]",
+          "meaning_zh": "許多的，為數眾多的",
+          "pos": "adjective"
+        },
+        {
+          "word": "myriad",
+          "ipa": "[ˈmɪrɪəd]",
+          "meaning_zh": "無數的，大量的",
+          "pos": "adjective"
+        },
+        {
+          "word": "innumerable",
+          "ipa": "[ɪˈnjumərəbəl]",
+          "meaning_zh": "無數的，數不清的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We have considered multiple sites for our new factory.",
+          "zh": "我們為新工廠認真考慮了很多設廠地點。"
+        }
+      ]
+    },
+    "mature": {
+      "word": "mature",
+      "ipa": "[məˈtʃʊr]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "成熟的；深思熟慮的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "premature",
+          "ipa": "[ˌpriməˈtʃʊr]",
+          "meaning_zh": "比預期早的；不成熟的",
+          "pos": "adjective"
+        },
+        {
+          "word": "immature",
+          "ipa": "[ˌɪməˈtʃʊr]",
+          "meaning_zh": "尚不夠成熟的；發育未完全的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We must shift from mature car markets such as Japan and the EU.",
+          "zh": "我們必須轉移重心，撤出日本和歐盟等成熟車市。"
+        }
+      ]
+    }
+  }
+}

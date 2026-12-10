@@ -1,0 +1,540 @@
+{
+  "title": "名詞 Level 2 第 1 組（頁碼 112-113）",
+  "active_pack_id": "noun_level2_sec_01_112_113",
+  "description": "",
+  "range": "81-100",
+  "words": {
+    "ingredient": {
+      "word": "ingredient",
+      "ipa": "[ɪnˈgridɪənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "食材；要素"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "constituent",
+          "ipa": "[kənˈstɪtʃuənt]",
+          "meaning_zh": "成分；要素",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our dishes are all made from organic ingredients.",
+          "zh": "本店料理皆使用有機食材製作。"
+        }
+      ]
+    },
+    "appetite": {
+      "word": "appetite",
+      "ipa": "[ˈæpəˌtaɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "渴望；食慾，胃口"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "craving",
+          "ipa": "[ˈkrevɪŋ]",
+          "meaning_zh": "渴望，渴求",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "James is an energetic worker and has an appetite for learning.",
+          "zh": "詹姆斯是個精力充沛的員工，而且求知若渴。"
+        }
+      ]
+    },
+    "showcase": {
+      "word": "showcase",
+      "ipa": "[ˈʃoˌkes]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "展示優點的場合；玻璃陳列櫃"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The convention is a showcase of the latest video games and entertainment software.",
+          "zh": "這場大會是展示最新電玩遊戲和娛樂軟體的絕佳場合。"
+        }
+      ]
+    },
+    "fanfare": {
+      "word": "fanfare",
+      "ipa": "[ˈfænˌfɛr]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "號角齊鳴；大張旗鼓"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Let's celebrate the company's 100th anniversary with great fanfare!",
+          "zh": "讓我們盛大慶祝公司的一百週年紀念日吧！"
+        }
+      ]
+    },
+    "typo": {
+      "word": "typo",
+      "ipa": "[ˈtaɪpo]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "打字錯誤；排印錯誤"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Could you check this document as there may still be some typos?",
+          "zh": "能否請你檢查這份文件，看看有沒有哪裡打錯字？"
+        }
+      ]
+    },
+    "resilience": {
+      "word": "resilience",
+      "ipa": "[rɪˈzɪlɪəns]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "韌性；彈性"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "resilient",
+          "ipa": "[rɪˈzɪlɪənt]",
+          "meaning_zh": "迅速恢復精力的；有彈性的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The theme of today's seminar is resilience in difficult business situations.",
+          "zh": "今天的研討會主題是：如何在艱難的景氣下維持韌性。"
+        }
+      ]
+    },
+    "odds": {
+      "word": "odds",
+      "ipa": "[ɑdz]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "可能性，機會"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "likelihood",
+          "ipa": "[ˈlaɪklɪˌhʊd]",
+          "meaning_zh": "可能，可能性",
+          "pos": "noun"
+        },
+        {
+          "word": "probability",
+          "ipa": "[ˌprɑbəˈbɪlətɪ]",
+          "meaning_zh": "可能性，機率",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "The odds are that...",
+          "meaning_zh": "有可能……"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The odds are that the candidate will decline our offer.",
+          "zh": "這名求職者可能會拒絕我們的錄取通知。"
+        }
+      ]
+    },
+    "proponent": {
+      "word": "proponent",
+      "ipa": "[prəˈponənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "擁護者，倡議者"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "advocate",
+          "ipa": "[ˈædvəkət]",
+          "meaning_zh": "擁護者，倡議者",
+          "pos": "noun"
+        },
+        {
+          "word": "champion",
+          "ipa": "[ˈtʃæmpɪən]",
+          "meaning_zh": "擁護者；冠軍",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The production manager is a strong proponent of on-site employee training.",
+          "zh": "生產經理強烈支持員工在職培訓。"
+        }
+      ]
+    },
+    "proprietor": {
+      "word": "proprietor",
+      "ipa": "[prəˈpraɪətɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "業主；經營者"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "owner",
+          "ipa": "[ˈonɚ]",
+          "meaning_zh": "物主，主人",
+          "pos": "noun"
+        },
+        {
+          "word": "possessor",
+          "ipa": "[pəˈzɛsɚ]",
+          "meaning_zh": "擁有人",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "You can negotiate with the proprietor on the price of his property for sale.",
+          "zh": "你可以跟業主協商房產的售價。"
+        }
+      ]
+    },
+    "intermission": {
+      "word": "intermission",
+      "ipa": "[ˌɪntɚˈmɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "中場休息；中斷"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "intermittent",
+          "ipa": "[ˌɪntɚˈmɪtnt]",
+          "meaning_zh": "間歇的；斷斷續續的",
+          "pos": "adjective"
+        },
+        {
+          "word": "interval",
+          "ipa": "[ˈɪntɚvəl]",
+          "meaning_zh": "中場休息，間隔",
+          "pos": "noun"
+        },
+        {
+          "word": "interlude",
+          "ipa": "[ˈɪntɚˌlud]",
+          "meaning_zh": "間歇；插曲",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The concert will last approximately 4 hours including one 20-minute intermission.",
+          "zh": "音樂會總長約為四小時，包含中場休息 20 分鐘。"
+        }
+      ]
+    },
+    "norm": {
+      "word": "norm",
+      "ipa": "[nɔrm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "水準，基準"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "standard",
+          "ipa": "[ˈstændərd]",
+          "meaning_zh": "標準，水準",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "above/below the norm",
+          "meaning_zh": "高於／低於水準"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The new salesperson's performance in her first month was above the norm.",
+          "zh": "這名新來的銷售員第一個月的表現高於一般水準。"
+        }
+      ]
+    },
+    "outreach": {
+      "word": "outreach",
+      "ipa": "[ˈaʊtˌritʃ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "拓展；延伸"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I'm in charge of the internship's outreach program to college students.",
+          "zh": "我負責大學生實習的外展服務計畫。"
+        }
+      ]
+    },
+    "inception": {
+      "word": "inception",
+      "ipa": "[ɪnˈsɛpʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "起初，開始"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "commencement",
+          "ipa": "[kəˈmɛnsmənt]",
+          "meaning_zh": "開始",
+          "pos": "noun"
+        },
+        {
+          "word": "onset",
+          "ipa": "[ˈɑnˌsɛt]",
+          "meaning_zh": "開始；進攻",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "From its inception, the e-reader gained high market share.",
+          "zh": "電子閱讀器從一開始就獲得相當高的市占率。"
+        }
+      ]
+    },
+    "disruption": {
+      "word": "disruption",
+      "ipa": "[dɪsˈrʌpʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "中斷；擾亂"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "discontinuance",
+          "ipa": "[ˌdɪskənˈtɪnjuəns]",
+          "meaning_zh": "中止，廢止",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Disruption in the power supply sometimes happens in this country.",
+          "zh": "這個國家偶爾會停電。"
+        }
+      ]
+    },
+    "twist": {
+      "word": "twist",
+      "ipa": "[twɪst]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "變化；轉折"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "twists and turns",
+          "meaning_zh": "曲折離奇"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Restaurant Tan Long offers traditional local dishes with modern twists.",
+          "zh": "壇隆餐廳提供融入現代巧思的當地傳統料理。"
+        }
+      ]
+    },
+    "realignment": {
+      "word": "realignment",
+      "ipa": "[ˌriəˈlaɪnmənt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "重新編制；重新結盟"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "restructuring",
+          "ipa": "[riˈstrʌktʃərɪŋ]",
+          "meaning_zh": "重組；調整",
+          "pos": "noun"
+        },
+        {
+          "word": "realign",
+          "ipa": "[ˌriəˈlaɪn]",
+          "meaning_zh": "重新編制；重新結盟",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The board is discussing a realignment of our company's organization.",
+          "zh": "董事會正在討論公司組織重組。"
+        }
+      ]
+    },
+    "stalemate": {
+      "word": "stalemate",
+      "ipa": "[ˈstelˌmet]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "僵局；膠著"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "deadlock",
+          "ipa": "[ˈdɛdˌlɑk]",
+          "meaning_zh": "僵局；停擺",
+          "pos": "noun"
+        },
+        {
+          "word": "impasse",
+          "ipa": "[ˈɪmpæs]",
+          "meaning_zh": "僵局；死路",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The CEO's proposal broke the stalemate and the deal was finalized.",
+          "zh": "執行長的提議打破了僵局，交易終於定案。"
+        }
+      ]
+    },
+    "implication": {
+      "word": "implication",
+      "ipa": "[ˌɪmpləˈkeʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "（有可能的）影響；暗示"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "ramification",
+          "ipa": "[ˌræməfəˈkeʃən]",
+          "meaning_zh": "衍生後果，可能的結果",
+          "pos": "noun"
+        },
+        {
+          "word": "repercussion",
+          "ipa": "[ˌripɚˈkʌʃən]",
+          "meaning_zh": "惡果，負面影響",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The employees are worried about the implications of the planned merger.",
+          "zh": "員工擔心合併計畫所造成的可能影響。"
+        }
+      ]
+    },
+    "extravaganza": {
+      "word": "extravaganza",
+      "ipa": "[ɪkˌstrævəˈgænzə]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "盛大表演，盛會"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "spectacle",
+          "ipa": "[ˈspɛktəkəl]",
+          "meaning_zh": "盛大表演，壯觀場面",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Every year before the final match, over-the-top extravaganzas are staged.",
+          "zh": "每年進行總決賽之前，都會先舉行一場浮誇的盛大表演。"
+        }
+      ]
+    },
+    "juncture": {
+      "word": "juncture",
+      "ipa": "[ˈdʒʌŋktʃɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "重要關頭；接合處"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "at this juncture",
+          "meaning_zh": "此刻"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our company is now at a critical juncture: whether to stay within the domestic market or expand abroad.",
+          "zh": "我們公司正面臨選擇留守國內市場或進軍海外的重要關頭。"
+        }
+      ]
+    }
+  }
+}

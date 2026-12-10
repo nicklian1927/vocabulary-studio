@@ -1,0 +1,920 @@
+{
+  "title": "動詞 Level 1 第 1 組（頁碼 2-3）",
+  "active_pack_id": "verb_level1_sec_01_2_3",
+  "description": "",
+  "range": "41-60",
+  "words": {
+    "replace": {
+      "word": "replace",
+      "ipa": "[rɪˈples]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "取代；更換"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "replacement",
+          "ipa": "[rɪˈplesmənt]",
+          "meaning_zh": "更換；代理",
+          "pos": "noun"
+        },
+        {
+          "word": "substitute",
+          "ipa": "[ˈsʌbstəˌtjut]",
+          "meaning_zh": "替代",
+          "pos": "verb"
+        },
+        {
+          "word": "exchange",
+          "ipa": "[ɪksˈtʃendʒ]",
+          "meaning_zh": "交換；交流",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "replace legacy code",
+          "meaning_zh": "替換老舊程式碼"
+        },
+        {
+          "phrase": "replace synchronous calls",
+          "meaning_zh": "替換同步呼叫"
+        },
+        {
+          "phrase": "replace A with B",
+          "meaning_zh": "用 B 替換 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We plan to replace the fragile legacy cron jobs with a distributed task scheduler.",
+          "zh": "我們計畫用分散式任務排程器來取代脆弱的老舊排程工作。"
+        },
+        {
+          "en": "The architect replaced the blocking synchronous HTTP calls with an event-driven queue.",
+          "zh": "架構師用事件驅動的訊息佇列取代了阻塞式的同步 HTTP 呼叫。"
+        }
+      ]
+    },
+    "adjust": {
+      "word": "adjust",
+      "ipa": "[əˈdʒʌst]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "適應；調整"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "adjustable",
+          "ipa": "[əˈdʒʌstəbəl]",
+          "meaning_zh": "可調整的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adjust thread pool",
+          "meaning_zh": "調整執行緒池"
+        },
+        {
+          "phrase": "adjust timeout",
+          "meaning_zh": "調整逾時設定"
+        },
+        {
+          "phrase": "adjust pricing tier",
+          "meaning_zh": "調整定價級距"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The DBA adjusted the database connection pool limit to prevent connection exhaustion.",
+          "zh": "資料庫管理員調整了資料庫連線池上限，以防止連線耗盡。"
+        },
+        {
+          "en": "We adjusted the exponential retry backoff window to avoid overwhelming downstream services.",
+          "zh": "我們調整了指數重試退避視窗，以避免壓垮下游服務。"
+        }
+      ]
+    },
+    "fix": {
+      "word": "fix",
+      "ipa": "[fɪks]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "修理；固定"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "repair",
+          "ipa": "[rɪˈpɛr]",
+          "meaning_zh": "修理，修補",
+          "pos": "verb"
+        },
+        {
+          "word": "mend",
+          "ipa": "[mɛnd]",
+          "meaning_zh": "修理；縫補",
+          "pos": "verb"
+        },
+        {
+          "word": "restore",
+          "ipa": "[rɪˈstor]",
+          "meaning_zh": "修復，復原",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "fix a race condition",
+          "meaning_zh": "修復競爭條件"
+        },
+        {
+          "phrase": "fix memory leak",
+          "meaning_zh": "修復記憶體洩漏"
+        },
+        {
+          "phrase": "hotfix deployment",
+          "meaning_zh": "緊急修復部署"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The backend developer fixed the race condition in the inventory deduction logic.",
+          "zh": "後端開發人員修復了庫存扣減邏輯中的競爭條件問題。"
+        },
+        {
+          "en": "We need to fix the severe memory leak in the worker container before it crashes again.",
+          "zh": "我們必須在工作容器再次崩潰之前修復其中嚴重的記憶體洩漏。"
+        }
+      ]
+    },
+    "cause": {
+      "word": "cause",
+      "ipa": "[kɔz]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 造成；導致 / 名 原因；理由"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "bring about...",
+          "ipa": "",
+          "meaning_zh": "引起…；導致…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "cause lock contention",
+          "meaning_zh": "造成鎖競爭"
+        },
+        {
+          "phrase": "cause cascading failure",
+          "meaning_zh": "引發連鎖故障"
+        },
+        {
+          "phrase": "root cause",
+          "meaning_zh": "根本原因"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Unindexed table scans caused severe thread starvation across the entire API cluster.",
+          "zh": "未建立索引的整表掃描在整個 API 叢集中造成了嚴重的執行緒飢餓。"
+        },
+        {
+          "en": "The engineering team worked overnight to identify the root cause of the replication lag.",
+          "zh": "工程團隊連夜工作以找出主從複製延遲的根本原因。"
+        }
+      ]
+    },
+    "guarantee": {
+      "word": "guarantee",
+      "ipa": "[ˌgærənˈti]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 保證，擔保 / 名 保證；抵押品"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "warrant",
+          "ipa": "[ˈwɔrənt]",
+          "meaning_zh": "保證，擔保",
+          "pos": "verb"
+        },
+        {
+          "word": "pledge",
+          "ipa": "[plɛdʒ]",
+          "meaning_zh": "保證；發誓",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "guarantee at-least-once",
+          "meaning_zh": "保證至少一次投遞"
+        },
+        {
+          "phrase": "guarantee ordering",
+          "meaning_zh": "保證順序性"
+        },
+        {
+          "phrase": "SLA guarantee",
+          "meaning_zh": "服務等級保證"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our message broker guarantees at-least-once delivery for all financial transaction events.",
+          "zh": "我們的訊息代理器保證所有金融交易事件至少會被投遞一次。"
+        },
+        {
+          "en": "Please review the vendor's SLA guarantees before signing the cloud hosting contract.",
+          "zh": "在簽署雲端託管合約之前，請先確認供應商的 SLA 保證條款。"
+        }
+      ]
+    },
+    "update": {
+      "word": "update",
+      "ipa": "[ʌpˈdet] / [ˈʌpdet]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 更新，升級 / 名 最新消息"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "upgrade",
+          "ipa": "[ˈʌpgred]",
+          "meaning_zh": "升級",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "update dependencies",
+          "meaning_zh": "更新相依套件"
+        },
+        {
+          "phrase": "update API schema",
+          "meaning_zh": "更新 API 規格"
+        },
+        {
+          "phrase": "status update",
+          "meaning_zh": "狀態更新"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Developers must update the OpenAPI specification whenever they modify an endpoint.",
+          "zh": "每當修改端點時，開發人員都必須同步更新 OpenAPI 規格文件。"
+        },
+        {
+          "en": "The operator updated the Nginx configuration and reloaded the service without dropping connections.",
+          "zh": "維運人員更新了 Nginx 設定並在不中斷現有連線的情況下重新載入服務。"
+        }
+      ]
+    },
+    "describe": {
+      "word": "describe",
+      "ipa": "[dɪˈskraɪb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "描述，描寫"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "description",
+          "ipa": "[dɪˈskrɪpʃən]",
+          "meaning_zh": "描述，描寫",
+          "pos": "noun"
+        },
+        {
+          "word": "depict",
+          "ipa": "[dɪˈpɪkt]",
+          "meaning_zh": "描述，描畫",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "describe reproduction steps",
+          "meaning_zh": "描述重現步驟"
+        },
+        {
+          "phrase": "describe architecture",
+          "meaning_zh": "描述系統架構"
+        },
+        {
+          "phrase": "incident description",
+          "meaning_zh": "事故說明"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please describe the exact steps that triggered the unhandled exception in production.",
+          "zh": "請描述在正式環境中觸發該未處理例外的確切步驟。"
+        },
+        {
+          "en": "The architecture proposal clearly describes the trade-offs between consistency and availability.",
+          "zh": "這份架構提案清楚說明了一致性與可用性之間的技術取捨。"
+        }
+      ]
+    },
+    "instruct": {
+      "word": "instruct",
+      "ipa": "[ɪnˈstrʌkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "指示；指導"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "instruction",
+          "ipa": "[ɪnˈstrʌkʃən]",
+          "meaning_zh": "指示；指導",
+          "pos": "noun"
+        },
+        {
+          "word": "instructor",
+          "ipa": "[ɪnˈstrʌktɚ]",
+          "meaning_zh": "教練；教師",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "instruct the client",
+          "meaning_zh": "指示客戶端行為"
+        },
+        {
+          "phrase": "setup instructions",
+          "meaning_zh": "安裝設定說明"
+        },
+        {
+          "phrase": "instruct retries",
+          "meaning_zh": "指示重試策略"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The gateway instructs client applications to retry after a brief delay using a Retry-After header.",
+          "zh": "閘道器透過 Retry-After 標頭指示客戶端應用程式在短暫延遲後重試。"
+        },
+        {
+          "en": "New engineers must follow the local environment setup instructions carefully.",
+          "zh": "新進工程師必須仔細依照本地環境的設定說明進行操作。"
+        }
+      ]
+    },
+    "address": {
+      "word": "address",
+      "ipa": "[əˈdrɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "處理；致詞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "tackle",
+          "ipa": "[ˈtækəl]",
+          "meaning_zh": "處理；交涉",
+          "pos": "verb"
+        },
+        {
+          "word": "deal with...",
+          "ipa": "",
+          "meaning_zh": "處理…；應付…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "address tech debt",
+          "meaning_zh": "處理技術債"
+        },
+        {
+          "phrase": "address latency spikes",
+          "meaning_zh": "處理延遲尖峰"
+        },
+        {
+          "phrase": "address client feedback",
+          "meaning_zh": "回應客戶回饋"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We must address the high CPU utilization on the primary database node before traffic peaks.",
+          "zh": "我們必須在流量達到高峰前先處理主資料庫節點 CPU 使用率過高的問題。"
+        },
+        {
+          "en": "The team allocates twenty percent of every sprint to address accumulated technical debt.",
+          "zh": "團隊在每個衝刺週期中都會分配百分之二十的時間來逐步處理累積的技術債。"
+        }
+      ]
+    },
+    "resolve": {
+      "word": "resolve",
+      "ipa": "[rɪˈzɑlv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "解決；決心"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "resolution",
+          "ipa": "[ˌrɛzəˈluʃən]",
+          "meaning_zh": "決心；決議",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "resolve a conflict",
+          "meaning_zh": "解決衝突"
+        },
+        {
+          "phrase": "resolve DNS",
+          "meaning_zh": "解析 DNS"
+        },
+        {
+          "phrase": "incident resolution",
+          "meaning_zh": "事故解決"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please resolve all merge conflicts in your feature branch before requesting a final review.",
+          "zh": "在請求最終審查之前，請先解決你功能分支中的所有合併衝突。"
+        },
+        {
+          "en": "The on-call team resolved the network routing incident in less than ten minutes.",
+          "zh": "值班團隊在不到十分鐘內就解決了這次網路路由事故。"
+        }
+      ]
+    },
+    "conclude": {
+      "word": "conclude",
+      "ipa": "[kənˈklud]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "作出結論；結束"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conclusion",
+          "ipa": "[kənˈkluʒən]",
+          "meaning_zh": "結論；結果",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "conclude the RCA",
+          "meaning_zh": "完成根因分析結論"
+        },
+        {
+          "phrase": "conclude negotiations",
+          "meaning_zh": "結束商務談判"
+        },
+        {
+          "phrase": "final conclusion",
+          "meaning_zh": "最終結論"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We always conclude every postmortem review with concrete, assigned action items.",
+          "zh": "我們總是以具體且指派好負責人的行動項目來結束每一次事後檢討。"
+        },
+        {
+          "en": "The architecture committee concluded its security review and approved the deployment.",
+          "zh": "架構委員會結束了安全性審查並核准了此次部署。"
+        }
+      ]
+    },
+    "convince": {
+      "word": "convince",
+      "ipa": "[kənˈvɪns]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "說服，使人信服"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "convincing",
+          "ipa": "[kənˈvɪnsɪŋ]",
+          "meaning_zh": "有說服力的，讓人信服的",
+          "pos": "adjective"
+        },
+        {
+          "word": "persuade",
+          "ipa": "[pɚˈswed]",
+          "meaning_zh": "說服；勸服",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "convince stakeholders",
+          "meaning_zh": "說服利害關係人"
+        },
+        {
+          "phrase": "convince with metrics",
+          "meaning_zh": "用數據說服"
+        },
+        {
+          "phrase": "convincing evidence",
+          "meaning_zh": "有說服力的證據"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The performance engineer convinced the team to rewrite the parser using concrete benchmark metrics.",
+          "zh": "效能工程師用具體的基準測試指標說服團隊重寫該解析器。"
+        },
+        {
+          "en": "The load testing data convinced the engineering lead that we needed read replicas.",
+          "zh": "負載測試數據說服了工程主管我們需要建立唯讀副本。"
+        }
+      ]
+    },
+    "determine": {
+      "word": "determine",
+      "ipa": "[dɪˈtɝmɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "決定；下定決心"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "determination",
+          "ipa": "[dɪˌtɝməˈneʃən]",
+          "meaning_zh": "決心；毅力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "determine root cause",
+          "meaning_zh": "判定根本原因"
+        },
+        {
+          "phrase": "determine TTL",
+          "meaning_zh": "決定快取存活時間"
+        },
+        {
+          "phrase": "determine pricing",
+          "meaning_zh": "決定定價策略"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The diagnostic team analyzed the heap dump to determine the exact cause of the out-of-memory error.",
+          "zh": "診斷團隊分析了堆積傾印，以判定記憶體不足錯誤的確切原因。"
+        },
+        {
+          "en": "We need to determine an appropriate cache TTL that balances freshness and database load.",
+          "zh": "我們需要決定一個適當的快取 TTL，以兼顧資料即時性與資料庫負載。"
+        }
+      ]
+    },
+    "insist": {
+      "word": "insist",
+      "ipa": "[ɪnˈsɪst]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "堅持；堅決主張"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "insistent",
+          "ipa": "[ɪnˈsɪstənt]",
+          "meaning_zh": "堅持的；堅決的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "insist on idempotency",
+          "meaning_zh": "堅持冪等性設計"
+        },
+        {
+          "phrase": "insist on unit tests",
+          "meaning_zh": "堅持單元測試"
+        },
+        {
+          "phrase": "insist on contract terms",
+          "meaning_zh": "堅持合約條款"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our principal architect insists on making all payment processing APIs strictly idempotent.",
+          "zh": "我們的首席架構師堅持所有支付處理 API 都必須具備嚴格的冪等性。"
+        },
+        {
+          "en": "The tech lead insists on maintaining at least eighty percent unit test coverage across repositories.",
+          "zh": "技術主管堅持所有程式碼庫都必須維持至少百分之八十的單元測試覆蓋率。"
+        }
+      ]
+    },
+    "ensure": {
+      "word": "ensure",
+      "ipa": "[ɪnˈʃʊr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "確保，保證"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "insure",
+          "ipa": "[ɪnˈʃʊr]",
+          "meaning_zh": "承保；投保",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "ensure data consistency",
+          "meaning_zh": "確保資料一致性"
+        },
+        {
+          "phrase": "ensure high availability",
+          "meaning_zh": "確保高可用性"
+        },
+        {
+          "phrase": "ensure backward compatibility",
+          "meaning_zh": "確保向下相容"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Distributed transactions require careful locking to ensure strong data consistency across shards.",
+          "zh": "分散式交易需要謹慎的鎖定機制，以確保跨分片的強資料一致性。"
+        },
+        {
+          "en": "We run automated contract tests in CI to ensure backward compatibility for older mobile apps.",
+          "zh": "我們在 CI 中執行自動化契約測試，以確保對舊版行動應用程式的向下相容性。"
+        }
+      ]
+    },
+    "quote": {
+      "word": "quote",
+      "ipa": "[kwot]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 引用；報價 / 名 引文；報價"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "quotation",
+          "ipa": "[kwoˈteʃən]",
+          "meaning_zh": "引用；報價單",
+          "pos": "noun"
+        },
+        {
+          "word": "cite",
+          "ipa": "[saɪt]",
+          "meaning_zh": "引用；表揚",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "quote a price",
+          "meaning_zh": "提出報價"
+        },
+        {
+          "phrase": "quote error logs",
+          "meaning_zh": "引用錯誤日誌"
+        },
+        {
+          "phrase": "request a quote",
+          "meaning_zh": "請求報價單"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please quote the exact stack trace lines when you escalate the bug to the platform team.",
+          "zh": "當你將此錯誤升級回報給平台團隊時，請引用確切的堆疊追蹤行數。"
+        },
+        {
+          "en": "The sales director sent a formal pricing quote to the prospective enterprise client.",
+          "zh": "業務總監向潛在的企業客戶寄出了一份正式的報價單。"
+        }
+      ]
+    },
+    "realize": {
+      "word": "realize",
+      "ipa": "[ˈrɪəˌlaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "實現；明白"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "realization",
+          "ipa": "[ˌrɪələˈzeʃən]",
+          "meaning_zh": "實現；明白",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "realize business value",
+          "meaning_zh": "實現商業價值"
+        },
+        {
+          "phrase": "realize bottleneck",
+          "meaning_zh": "察覺瓶頸"
+        },
+        {
+          "phrase": "realize savings",
+          "meaning_zh": "實現成本節省"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "By automating the deployment pipeline, the company realized a significant return on investment.",
+          "zh": "透過自動化部署管線，公司快速實現了顯著的投資報酬率。"
+        },
+        {
+          "en": "We quickly realized that the synchronous logging library was our primary throughput bottleneck.",
+          "zh": "我們很快就察覺到同步日誌函式庫是我們主要的吞吐量瓶頸。"
+        }
+      ]
+    },
+    "achieve": {
+      "word": "achieve",
+      "ipa": "[əˈtʃiv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "達成；實現"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "achievement",
+          "ipa": "[əˈtʃivmənt]",
+          "meaning_zh": "成就；功績",
+          "pos": "noun"
+        },
+        {
+          "word": "accomplish",
+          "ipa": "[əˈkɑmplɪʃ]",
+          "meaning_zh": "完成；實現",
+          "pos": "verb"
+        },
+        {
+          "word": "attain",
+          "ipa": "[əˈten]",
+          "meaning_zh": "實現；獲得",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "achieve target SLA",
+          "meaning_zh": "達成目標 SLA"
+        },
+        {
+          "phrase": "achieve low latency",
+          "meaning_zh": "達成低延遲"
+        },
+        {
+          "phrase": "key achievement",
+          "meaning_zh": "關鍵成果"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our multi-region architecture allows the platform to achieve its 99.99% uptime target.",
+          "zh": "我們的多區域架構使平台能夠達成 99.99% 的可用性目標。"
+        },
+        {
+          "en": "After optimizing the Redis pipeline, the service achieved sub-50ms P99 response latency.",
+          "zh": "在優化 Redis 管線之後，該服務達成了 50 毫秒以內的 P99 回應延遲。"
+        }
+      ]
+    },
+    "fulfill": {
+      "word": "fulfill",
+      "ipa": "[fʊlˈfɪl]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "履行；實現"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "fulfillment",
+          "ipa": "[fʊlˈfɪlmənt]",
+          "meaning_zh": "完成；實現",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "fulfill an order",
+          "meaning_zh": "履行訂單出貨"
+        },
+        {
+          "phrase": "fulfill SLA",
+          "meaning_zh": "履行 SLA 承諾"
+        },
+        {
+          "phrase": "order fulfillment",
+          "meaning_zh": "訂單履約"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The backend system fulfills incoming customer orders asynchronously through a durable queue.",
+          "zh": "後端系統透過持久化訊息佇列以非同步方式處理並履行進來的客戶訂單。"
+        },
+        {
+          "en": "Our operations team works around the clock to fulfill our enterprise SLA commitments.",
+          "zh": "我們的維運團隊全天候運作，以履行對企業客戶的 SLA 承諾。"
+        }
+      ]
+    },
+    "conduct": {
+      "word": "conduct",
+      "ipa": "[kənˈdʌkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "進行；指揮"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conductor",
+          "ipa": "[kənˈdʌktɚ]",
+          "meaning_zh": "管樂團指揮",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "conduct a load test",
+          "meaning_zh": "執行負載測試"
+        },
+        {
+          "phrase": "conduct a postmortem",
+          "meaning_zh": "進行事後檢討"
+        },
+        {
+          "phrase": "conduct due diligence",
+          "meaning_zh": "進行盡職調查"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We always conduct a comprehensive load test before launching any major infrastructure upgrade.",
+          "zh": "在推出任何重大基礎設施升級之前，我們都會進行全面的負載測試。"
+        },
+        {
+          "en": "The engineering organization conducts blameless postmortem reviews after every production incident.",
+          "zh": "工程組織在每次正式環境事故後都會進行無指責的事後檢討。"
+        }
+      ]
+    }
+  }
+}

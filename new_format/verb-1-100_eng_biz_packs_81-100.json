@@ -1,0 +1,986 @@
+{
+  "title": "動詞 Level 1 第 1 組（頁碼 2-3）",
+  "active_pack_id": "verb_level1_sec_01_2_3",
+  "description": "",
+  "range": "81-100",
+  "words": {
+    "disturb": {
+      "word": "disturb",
+      "ipa": "[dɪsˈtɝb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "打斷，干擾"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disturbance",
+          "ipa": "[dɪsˈtɝbəns]",
+          "meaning_zh": "干擾；騷亂",
+          "pos": "noun"
+        },
+        {
+          "word": "interrupt",
+          "ipa": "[ˌɪntəˈrʌpt]",
+          "meaning_zh": "打斷他人說話；暫時停止",
+          "pos": "verb"
+        },
+        {
+          "word": "hinder",
+          "ipa": "[ˈhɪndɚ]",
+          "meaning_zh": "妨礙，阻礙",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "disturb live traffic",
+          "meaning_zh": "干擾線上正式流量"
+        },
+        {
+          "phrase": "disturb batch jobs",
+          "meaning_zh": "干擾批次作業"
+        },
+        {
+          "phrase": "service disturbance",
+          "meaning_zh": "服務干擾"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please do not run heavy ad-hoc analytical queries that might disturb the production database.",
+          "zh": "請勿執行繁重的臨時分析查詢，以免干擾正式環境的資料庫。"
+        },
+        {
+          "en": "An unthrottled data export job disturbed our API latency for nearly fifteen minutes.",
+          "zh": "一個未限流的資料匯出工作干擾了我們的 API 延遲長達將近十五分鐘。"
+        }
+      ]
+    },
+    "neglect": {
+      "word": "neglect",
+      "ipa": "[nɪgˈlɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "忘記；忽視"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "negligent",
+          "ipa": "[ˈnɛglɪdʒənt]",
+          "meaning_zh": "失職的；疏忽的",
+          "pos": "adjective"
+        },
+        {
+          "word": "negligence",
+          "ipa": "[ˈnɛglɪdʒəns]",
+          "meaning_zh": "過失；疏忽",
+          "pos": "noun"
+        },
+        {
+          "word": "ignore",
+          "ipa": "[ɪgˈnor]",
+          "meaning_zh": "忽視；不理會",
+          "pos": "verb"
+        },
+        {
+          "word": "disregard",
+          "ipa": "[ˌdɪsrɪˈgɑrd]",
+          "meaning_zh": "忽視；無視",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "neglect index tuning",
+          "meaning_zh": "忽略索引調校"
+        },
+        {
+          "phrase": "neglect timeout settings",
+          "meaning_zh": "忽略逾時設定"
+        },
+        {
+          "phrase": "neglect edge cases",
+          "meaning_zh": "忽略邊界情境"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Developers must never neglect proper database indexing when adding new search filters.",
+          "zh": "在新增搜尋篩選條件時，開發人員絕不能忽略適當的資料庫索引設計。"
+        },
+        {
+          "en": "Do not neglect configuring strict socket timeouts on every external HTTP client.",
+          "zh": "切勿忽略為每個外部 HTTP 客戶端設定嚴格的 Socket 逾時時間。"
+        }
+      ]
+    },
+    "decline": {
+      "word": "decline",
+      "ipa": "[dɪˈklaɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "拒絕；減少"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "refuse",
+          "ipa": "[rɪˈfjuz]",
+          "meaning_zh": "拒絕，回絕",
+          "pos": "verb"
+        },
+        {
+          "word": "reject",
+          "ipa": "[rɪˈdʒɛkt]",
+          "meaning_zh": "拒絕，駁回",
+          "pos": "verb"
+        },
+        {
+          "word": "turn down...",
+          "ipa": "",
+          "meaning_zh": "拒絕…，駁回…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "decline the transaction",
+          "meaning_zh": "拒絕該筆交易"
+        },
+        {
+          "phrase": "decline out-of-scope work",
+          "meaning_zh": "婉拒範圍外需求"
+        },
+        {
+          "phrase": "error rate declined",
+          "meaning_zh": "錯誤率下降了"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The external payment gateway declined the transaction due to insufficient account funds.",
+          "zh": "由於帳戶餘額不足，外部支付閘道器拒絕了這筆交易。"
+        },
+        {
+          "en": "The product manager politely declined out-of-scope feature requests to protect the release date.",
+          "zh": "產品經理禮貌地婉拒了範圍外的功能需求，以確保如期發布。"
+        }
+      ]
+    },
+    "withdraw": {
+      "word": "withdraw",
+      "ipa": "[wɪðˈdrɔ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "收回；提款"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "withdrawal",
+          "ipa": "[wɪðˈdrɔəl]",
+          "meaning_zh": "收回；提款",
+          "pos": "noun"
+        },
+        {
+          "word": "remove",
+          "ipa": "[rɪˈmuv]",
+          "meaning_zh": "消除；免職",
+          "pos": "verb"
+        },
+        {
+          "word": "extract",
+          "ipa": "[ɪkˈstrækt]",
+          "meaning_zh": "抽出；提取",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "withdraw funds",
+          "meaning_zh": "提領資金"
+        },
+        {
+          "phrase": "withdraw a PR",
+          "meaning_zh": "撤回 Pull Request"
+        },
+        {
+          "phrase": "withdraw the offer",
+          "meaning_zh": "撤回報價"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Merchants can withdraw their settled funds automatically through our payout API.",
+          "zh": "商戶可以透過我們的撥款 API 自動提領已結算的資金。"
+        },
+        {
+          "en": "The author withdrew the draft pull request after discovering a simpler architectural approach.",
+          "zh": "作者在發現更簡單的架構作法後，撤回了那份草稿 Pull Request。"
+        }
+      ]
+    },
+    "recover": {
+      "word": "recover",
+      "ipa": "[rɪˈkʌvɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "復原；復甦"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "recovery",
+          "ipa": "[rɪˈkʌvərɪ]",
+          "meaning_zh": "康復；復甦",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "recover from outage",
+          "meaning_zh": "從當機中恢復"
+        },
+        {
+          "phrase": "recover lost messages",
+          "meaning_zh": "恢復遺失訊息"
+        },
+        {
+          "phrase": "auto-recovery",
+          "meaning_zh": "自動恢復"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The stateless Kubernetes pods recovered automatically within seconds after the node rebooted.",
+          "zh": "無狀態的 Kubernetes Pod 在節點重新啟動後的數秒內便自動恢復運作。"
+        },
+        {
+          "en": "We replayed the Kafka offsets to safely recover the messages dropped during the outage.",
+          "zh": "我們重播了 Kafka 偏移量，以安全恢復中斷期間遺失的訊息。"
+        }
+      ]
+    },
+    "inspect": {
+      "word": "inspect",
+      "ipa": "[ɪnˈspɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "仔細審查；視察"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inspection",
+          "ipa": "[ɪnˈspɛkʃən]",
+          "meaning_zh": "檢查；視察",
+          "pos": "noun"
+        },
+        {
+          "word": "examine",
+          "ipa": "[ɪgˈzæmɪn]",
+          "meaning_zh": "檢查；考核",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "inspect heap dump",
+          "meaning_zh": "檢視堆積傾印"
+        },
+        {
+          "phrase": "inspect execution plan",
+          "meaning_zh": "檢視執行計畫"
+        },
+        {
+          "phrase": "inspect request headers",
+          "meaning_zh": "檢視請求標頭"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The backend team inspected the JVM heap dump to identify which objects were retained.",
+          "zh": "後端團隊檢視了 JVM 堆積傾印，以找出是哪些物件被持續佔用未釋放。"
+        },
+        {
+          "en": "Always inspect the SQL execution plan using EXPLAIN before deploying complex joins.",
+          "zh": "在部署複雜的關聯查詢之前，務必使用 EXPLAIN 檢視 SQL 執行計畫。"
+        }
+      ]
+    },
+    "protect": {
+      "word": "protect",
+      "ipa": "[prəˈtɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "保護，防護"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "protection",
+          "ipa": "[prəˈtɛkʃən]",
+          "meaning_zh": "保護",
+          "pos": "noun"
+        },
+        {
+          "word": "safeguard",
+          "ipa": "[ˈsefˌgɑrd]",
+          "meaning_zh": "保護，捍衛",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "protect downstream APIs",
+          "meaning_zh": "保護下游 API"
+        },
+        {
+          "phrase": "protect PII data",
+          "meaning_zh": "保護個人敏感資料"
+        },
+        {
+          "phrase": "circuit breaker protects",
+          "meaning_zh": "熔斷器提供保護"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We configured circuit breakers to protect downstream microservices from cascading overload.",
+          "zh": "我們設定了斷路器，以保護下游微服務免受連鎖過載的影響。"
+        },
+        {
+          "en": "The storage layer encrypts all personally identifiable information at rest to protect user privacy.",
+          "zh": "儲存層對所有靜態個人敏感資料進行加密，以保護使用者隱私。"
+        }
+      ]
+    },
+    "obey": {
+      "word": "obey",
+      "ipa": "[əˈbe]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "遵守；服從"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "obedient",
+          "ipa": "[əˈbidjənt]",
+          "meaning_zh": "順從的；聽話的",
+          "pos": "adjective"
+        },
+        {
+          "word": "disobey",
+          "ipa": "[ˌdɪsəˈbe]",
+          "meaning_zh": "不服從；違抗",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "obey rate limits",
+          "meaning_zh": "遵守速率限制"
+        },
+        {
+          "phrase": "obey lock order",
+          "meaning_zh": "遵守加鎖順序"
+        },
+        {
+          "phrase": "obey compliance rules",
+          "meaning_zh": "遵守合規規範"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "All third-party integration clients must obey our documented API rate limits.",
+          "zh": "所有第三方整合客戶端都必須遵守我們文件中規定的 API 速率限制。"
+        },
+        {
+          "en": "Every database transaction must obey the strict lock ordering protocol to avoid deadlocks.",
+          "zh": "每筆資料庫交易都必須遵守嚴格的加鎖順序規範，以避免發生死鎖。"
+        }
+      ]
+    },
+    "mention": {
+      "word": "mention",
+      "ipa": "[ˈmɛnʃən]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "說到，提及"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "utter",
+          "ipa": "[ˈʌtɚ]",
+          "meaning_zh": "出聲",
+          "pos": "verb"
+        },
+        {
+          "word": "remark",
+          "ipa": "[rɪˈmɑrk]",
+          "meaning_zh": "談論；提到",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "mention in postmortem",
+          "meaning_zh": "在事後檢討中提及"
+        },
+        {
+          "phrase": "mention breaking API",
+          "meaning_zh": "提及破壞性 API 變更"
+        },
+        {
+          "phrase": "worth mentioning",
+          "meaning_zh": "值得提及"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Be sure to mention the misconfigured connection timeout in the root cause analysis document.",
+          "zh": "務必在根本原因分析文件中提及這個設定錯誤的連線逾時參數。"
+        },
+        {
+          "en": "The release notes explicitly mention all deprecated endpoints and breaking API changes.",
+          "zh": "版本發布說明中明確註明了所有已棄用的端點與破壞性 API 變更。"
+        }
+      ]
+    },
+    "predict": {
+      "word": "predict",
+      "ipa": "[prɪˈdɪkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "預測，預料"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prediction",
+          "ipa": "[prɪˈdɪkʃən]",
+          "meaning_zh": "預測，預言",
+          "pos": "noun"
+        },
+        {
+          "word": "forecast",
+          "ipa": "[ˈforkæst]",
+          "meaning_zh": "預測；天氣預報",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "predict traffic surge",
+          "meaning_zh": "預測流量暴增"
+        },
+        {
+          "phrase": "predict churn",
+          "meaning_zh": "預測客戶流失"
+        },
+        {
+          "phrase": "predictive scaling",
+          "meaning_zh": "預測式擴縮容"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Historical traffic metrics help our capacity planners predict seasonal peak loads accurately.",
+          "zh": "歷史流量指標能幫助我們的容量規劃人員準確預測季節性的尖峰負載。"
+        },
+        {
+          "en": "The data science team built a model to predict monthly enterprise customer churn risk.",
+          "zh": "資料科學團隊建立了一個模型，用來每月預測企業客戶的流失風險。"
+        }
+      ]
+    },
+    "emphasize": {
+      "word": "emphasize",
+      "ipa": "[ˈɛmfəˌsaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "強調；重視"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "emphasis",
+          "ipa": "[ˈɛmfəsɪs]",
+          "meaning_zh": "強調；重視",
+          "pos": "noun"
+        },
+        {
+          "word": "stress",
+          "ipa": "[strɛs]",
+          "meaning_zh": "強調；加重",
+          "pos": "verb"
+        },
+        {
+          "word": "reiterate",
+          "ipa": "[riˈɪtəˌret]",
+          "meaning_zh": "重申",
+          "pos": "verb"
+        },
+        {
+          "word": "underscore",
+          "ipa": "[ˌʌndɚˈskor]",
+          "meaning_zh": "劃線強調",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "emphasize observability",
+          "meaning_zh": "強調可觀測性"
+        },
+        {
+          "phrase": "emphasize backward safety",
+          "meaning_zh": "強調向下相容安全性"
+        },
+        {
+          "phrase": "emphasize ROI",
+          "meaning_zh": "強調投資報酬率"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our engineering culture emphasizes deep observability and actionable metrics in production.",
+          "zh": "我們的工程文化在正式環境中高度強調深度可觀測性與可採取行動的指標。"
+        },
+        {
+          "en": "The API governance guide emphasizes maintaining strict backward compatibility across minor versions.",
+          "zh": "API 治理指南強調在次要版本之間必須維持嚴格的向下相容性。"
+        }
+      ]
+    },
+    "accuse": {
+      "word": "accuse",
+      "ipa": "[əˈkjuz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "譴責；指控"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "blame",
+          "ipa": "[blem]",
+          "meaning_zh": "責怪；歸咎",
+          "pos": "verb"
+        },
+        {
+          "word": "condemn",
+          "ipa": "[kənˈdɛm]",
+          "meaning_zh": "譴責；指責",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "blame the network",
+          "meaning_zh": "歸咎於網路問題"
+        },
+        {
+          "phrase": "accuse of regression",
+          "meaning_zh": "指稱造成功能退化"
+        },
+        {
+          "phrase": "blameless culture",
+          "meaning_zh": "無指責檢討文化"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "In a blameless postmortem, nobody accuses individual engineers when a system fails.",
+          "zh": "在無指責的事後檢討中，當系統發生故障時，沒有人會譴責個別工程師。"
+        },
+        {
+          "en": "Always verify your own application logs before accusing the network team of packet loss.",
+          "zh": "在指控網路團隊發生封包遺失之前，請先驗證你自己的應用程式日誌。"
+        }
+      ]
+    },
+    "comprehend": {
+      "word": "comprehend",
+      "ipa": "[ˌkɑmprɪˈhɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "理解，明白"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "comprehension",
+          "ipa": "[ˌkɑmprɪˈhɛnʃən]",
+          "meaning_zh": "理解力；領悟力",
+          "pos": "noun"
+        },
+        {
+          "word": "grasp",
+          "ipa": "[græsp]",
+          "meaning_zh": "理解",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "comprehend data flow",
+          "meaning_zh": "理解資料流向"
+        },
+        {
+          "phrase": "comprehend business logic",
+          "meaning_zh": "理解商業邏輯"
+        },
+        {
+          "phrase": "system comprehension",
+          "meaning_zh": "系統理解度"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "New engineers need time to comprehend the end-to-end data flow across our microservices.",
+          "zh": "新進工程師需要時間來充分理解跨微服務的端到端資料流向。"
+        },
+        {
+          "en": "You must thoroughly comprehend the core domain rules before modifying the billing engine.",
+          "zh": "在修改計費引擎之前，你必須徹底掌握核心領域的業務規則。"
+        }
+      ]
+    },
+    "settle": {
+      "word": "settle",
+      "ipa": "[ˈsɛtəl]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "解決；安排"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "settlement",
+          "ipa": "[ˈsɛtəlmənt]",
+          "meaning_zh": "庭外和解；定居地點",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "settle payment",
+          "meaning_zh": "結算付款"
+        },
+        {
+          "phrase": "settle on a design",
+          "meaning_zh": "拍板定案設計方案"
+        },
+        {
+          "phrase": "settle disputes",
+          "meaning_zh": "解決爭議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Enterprise customers typically settle their monthly cloud invoices on net-30 payment terms.",
+          "zh": "企業客戶通常依照月結 30 天的付款條件結算他們的每月雲端發票。"
+        },
+        {
+          "en": "The architecture group finally settled on a single event-streaming design after two weeks.",
+          "zh": "架構小組經過兩週的討論後，終於拍板定案採用單一的事件串流設計。"
+        }
+      ]
+    },
+    "exceed": {
+      "word": "exceed",
+      "ipa": "[ɪkˈsid]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "超過，超出"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "surpass",
+          "ipa": "[sɚˈpæs]",
+          "meaning_zh": "超過；勝過",
+          "pos": "verb"
+        },
+        {
+          "word": "top",
+          "ipa": "[tɑp]",
+          "meaning_zh": "超過；高過",
+          "pos": "verb"
+        },
+        {
+          "word": "excel",
+          "ipa": "[ɪkˈsɛl]",
+          "meaning_zh": "勝過，優於",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "exceed rate quota",
+          "meaning_zh": "超過速率配額"
+        },
+        {
+          "phrase": "exceed max connections",
+          "meaning_zh": "超過最大連線數"
+        },
+        {
+          "phrase": "exceed budget",
+          "meaning_zh": "超出預算"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Incoming burst requests exceeded the configured rate limit and received 429 responses.",
+          "zh": "突發的連入請求超出了設定的速率限制，因此收到了 429 狀態碼回應。"
+        },
+        {
+          "en": "The application exceeded the maximum database connections allowed by the RDS instance.",
+          "zh": "應用程式超出了該 RDS 執行個體所允許的最大資料庫連線數。"
+        }
+      ]
+    },
+    "extend": {
+      "word": "extend",
+      "ipa": "[ɪkˈstɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "延長；擴大"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "extension",
+          "ipa": "[ɪkˈstɛnʃən]",
+          "meaning_zh": "伸展；延伸",
+          "pos": "noun"
+        },
+        {
+          "word": "prolong",
+          "ipa": "[prəˈlɔŋ]",
+          "meaning_zh": "延長；拖延",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "extend lease TTL",
+          "meaning_zh": "延長租約存活時間"
+        },
+        {
+          "phrase": "extend trial period",
+          "meaning_zh": "延長試用期"
+        },
+        {
+          "phrase": "extend the API",
+          "meaning_zh": "擴充 API 能力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The background worker periodically extends its distributed lock lease while processing large files.",
+          "zh": "背景工作行程在處理大型檔案時，會定期延長其分散式鎖的租約時間。"
+        },
+        {
+          "en": "Our sales team agreed to extend the enterprise trial period by two more weeks for the client.",
+          "zh": "我們的業務團隊同意為該客戶將企業版試用期再延長兩週。"
+        }
+      ]
+    },
+    "spread": {
+      "word": "spread",
+      "ipa": "[sprɛd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "傳播；蔓延"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "diffuse",
+          "ipa": "[dɪˈfjuz]",
+          "meaning_zh": "傳播；擴散",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "spread across AZs",
+          "meaning_zh": "分散部署於多可用區"
+        },
+        {
+          "phrase": "errors spread fast",
+          "meaning_zh": "錯誤快速擴散"
+        },
+        {
+          "phrase": "spread load evenly",
+          "meaning_zh": "均勻分散負載"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We spread our stateless Kubernetes replicas across three availability zones for high availability.",
+          "zh": "我們將無狀態的 Kubernetes 副本分散部署在三個可用區，以實現高可用性。"
+        },
+        {
+          "en": "Circuit breakers stop transient downstream errors from spreading across the entire platform.",
+          "zh": "斷路器能阻止短暫的下游錯誤蔓延擴散到整個平台。"
+        }
+      ]
+    },
+    "preserve": {
+      "word": "preserve",
+      "ipa": "[prɪˈzɝv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "維護；保存"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "preservation",
+          "ipa": "[ˌprɛzɚˈveʃən]",
+          "meaning_zh": "維護；保養",
+          "pos": "noun"
+        },
+        {
+          "word": "conserve",
+          "ipa": "[kənˈsɝv]",
+          "meaning_zh": "保護，保存",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "preserve transaction ACID",
+          "meaning_zh": "維持交易 ACID 特性"
+        },
+        {
+          "phrase": "preserve audit logs",
+          "meaning_zh": "保留稽核日誌"
+        },
+        {
+          "phrase": "preserve backwards compatibility",
+          "meaning_zh": "維持向下相容性"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The database engine uses write-ahead logging to preserve transaction atomicity during crashes.",
+          "zh": "資料庫引擎使用預寫式日誌，以在系統崩潰期間維持交易的原子性。"
+        },
+        {
+          "en": "Compliance regulations require us to preserve immutable audit log trails for seven years.",
+          "zh": "合規法規要求我們必須將不可篡改的稽核日誌軌跡保存七年。"
+        }
+      ]
+    },
+    "observe": {
+      "word": "observe",
+      "ipa": "[əbˈzɝv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "遵守；監視；觀察"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "observation",
+          "ipa": "[ˌɑbzɚˈveʃən]",
+          "meaning_zh": "觀察力；觀察報告；監視",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "observe queue lag",
+          "meaning_zh": "觀察佇列延遲"
+        },
+        {
+          "phrase": "observe tail latency",
+          "meaning_zh": "觀察長尾延遲"
+        },
+        {
+          "phrase": "system observability",
+          "meaning_zh": "系統可觀測性"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The on-call engineer closely observed the consumer queue lag while scaling up the pods.",
+          "zh": "值班工程師在擴展 Pod 數量時，密切觀察消費端佇列的延遲變化。"
+        },
+        {
+          "en": "We continuously observe P99 tail latency in Grafana to detect subtle performance regressions.",
+          "zh": "我們在 Grafana 中持續觀察 P99 長尾延遲，以偵測細微的效能退化。"
+        }
+      ]
+    },
+    "deserve": {
+      "word": "deserve",
+      "ipa": "[dɪˈzɝv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "應得；值得"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "be worthy of...",
+          "ipa": "",
+          "meaning_zh": "值得…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deserve immediate fix",
+          "meaning_zh": "需要立即修復"
+        },
+        {
+          "phrase": "deserve careful review",
+          "meaning_zh": "值得仔細審查"
+        },
+        {
+          "phrase": "deserve priority",
+          "meaning_zh": "應排入優先處理"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A data corruption bug in the payment ledger deserves immediate top-priority attention.",
+          "zh": "支付帳本中的資料損毀錯誤值得立即獲得最高優先級的處理。"
+        },
+        {
+          "en": "Any major refactoring of the authentication middleware deserves a thorough security review.",
+          "zh": "任何針對驗證中介軟體的重大重構都值得進行徹底的資安審查。"
+        }
+      ]
+    }
+  }
+}

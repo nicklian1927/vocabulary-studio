@@ -1,0 +1,635 @@
+{
+  "title": "形容詞 Level 1 第 1 組（頁碼 46-47）",
+  "active_pack_id": "adj_level1_sec_01_46_47",
+  "description": "",
+  "range": "61-80",
+  "words": {
+    "equivalent": {
+      "word": "equivalent",
+      "ipa": "[ɪˈkwɪvələnt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "相等的，等值的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "similar",
+          "ipa": "[ˈsɪməlɚ]",
+          "meaning_zh": "相似的",
+          "pos": "adjective"
+        },
+        {
+          "word": "identical",
+          "ipa": "[aɪˈdɛntɪkəl]",
+          "meaning_zh": "完全相同的；極相似的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "equivalent to A",
+          "meaning_zh": "與 A 相等"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "After the prototype was destroyed, the engineers couldn't make an equivalent model.",
+          "zh": "原型被破壞之後，工程師無法再做出相同的模型了。"
+        }
+      ]
+    },
+    "valid": {
+      "word": "valid",
+      "ipa": "[ˈvælɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有效的，有法律效力的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "invalid",
+          "ipa": "[ɪnˈvælɪd]",
+          "meaning_zh": "無效的",
+          "pos": "adjective"
+        },
+        {
+          "word": "void",
+          "ipa": "[vɔɪd]",
+          "meaning_zh": "無效的",
+          "pos": "adjective"
+        },
+        {
+          "word": "validity",
+          "ipa": "[vəˈlɪdətɪ]",
+          "meaning_zh": "正當；合法性",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Passengers boarding ES Flight 623 to Bucharest must hold valid passports.",
+          "zh": "乘坐 ES623 航班前往布加勒斯特的旅客必須攜帶有效護照。"
+        }
+      ]
+    },
+    "ambitious": {
+      "word": "ambitious",
+      "ipa": "[æmˈbɪʃəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "雄心壯志的，有野心的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "aspiring",
+          "ipa": "[əˈspaɪrɪŋ]",
+          "meaning_zh": "有志氣的，有抱負的",
+          "pos": "adjective"
+        },
+        {
+          "word": "ambition",
+          "ipa": "[æmˈbɪʃən]",
+          "meaning_zh": "雄心，野心",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be ambitious to + V",
+          "meaning_zh": "滿懷雄心壯志做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Ken is an ambitious man who wants to climb up the corporate ladder.",
+          "zh": "肯懷有雄心壯志，想在公司裡一路往上爬。"
+        }
+      ]
+    },
+    "reluctant": {
+      "word": "reluctant",
+      "ipa": "[rɪˈlʌktənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "不願意的，不情願的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "hesitant",
+          "ipa": "[ˈhɛzətənt]",
+          "meaning_zh": "猶豫的，躊躇的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be reluctant to + V",
+          "meaning_zh": "不願意做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Ms. Zales is reluctant to help with such a risky endeavor.",
+          "zh": "札萊絲小姐不願意協助進行這麼危險的嘗試。"
+        }
+      ]
+    },
+    "indifferent": {
+      "word": "indifferent",
+      "ipa": "[ɪnˈdɪfərənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "無動於衷的；冷淡的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "lukewarm",
+          "ipa": "[ˈlukˌwɔrm]",
+          "meaning_zh": "冷淡的；微熱的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be indifferent to A",
+          "meaning_zh": "對 A 無動於衷"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "No matter how hard we tried to convince him, the client was indifferent to our proposal.",
+          "zh": "無論我們多麼努力地試著說服客戶，他還是對我們的提案無動於衷。"
+        }
+      ]
+    },
+    "current": {
+      "word": "current",
+      "ipa": "[ˈkɝənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "目前的，現在的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "present",
+          "ipa": "[ˈprɛznt]",
+          "meaning_zh": "目前的；在場的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "one's current job",
+          "meaning_zh": "某人的現職"
+        },
+        {
+          "phrase": "one's current address",
+          "meaning_zh": "某人的現址"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It's difficult to penetrate the market with our current product line.",
+          "zh": "我們目前的產品很難打入市場。"
+        }
+      ]
+    },
+    "unanimous": {
+      "word": "unanimous",
+      "ipa": "[juˈnænəməs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "一致通過的，全體一致的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a unanimous decision",
+          "meaning_zh": "意見一致的決定"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The staff made a unanimous decision to set up a break room.",
+          "zh": "員工們一致決定布置一間休息室。"
+        }
+      ]
+    },
+    "terrific": {
+      "word": "terrific",
+      "ipa": "[təˈrɪfɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "非常傑出的；可怕的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "marvelous",
+          "ipa": "[ˈmɑrvələs]",
+          "meaning_zh": "了不起的，非凡的",
+          "pos": "adjective"
+        },
+        {
+          "word": "fabulous",
+          "ipa": "[ˈfæbjələs]",
+          "meaning_zh": "極好的，驚人的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The singer gave a terrific performance and raised a lot of money for charity.",
+          "zh": "那位歌手的表演非常精彩，也為慈善機構募集到許多捐款。"
+        }
+      ]
+    },
+    "vacant": {
+      "word": "vacant",
+      "ipa": "[ˈvekənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "空缺的；心不在焉的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "occupied",
+          "ipa": "[ˈɑkjəˌpaɪd]",
+          "meaning_zh": "已占用的；沒有空間的",
+          "pos": "adjective"
+        },
+        {
+          "word": "vacancy",
+          "ipa": "[ˈvekənsɪ]",
+          "meaning_zh": "空缺；心不在焉",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The firm put a help-wanted ad in the paper to fill the vacant manager position.",
+          "zh": "那間公司在報紙上登了一則招聘廣告，想找人填補經理職缺。"
+        }
+      ]
+    },
+    "embarrassed": {
+      "word": "embarrassed",
+      "ipa": "[ɪmˈbærəst]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "尷尬的，窘迫的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "shy",
+          "ipa": "[ʃaɪ]",
+          "meaning_zh": "害羞的",
+          "pos": "adjective"
+        },
+        {
+          "word": "ashamed",
+          "ipa": "[əˈʃemd]",
+          "meaning_zh": "羞愧的，難為情的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I'm a bit embarrassed by all your praise.",
+          "zh": "您的讚美讓我覺得有點不好意思。"
+        }
+      ]
+    },
+    "delighted": {
+      "word": "delighted",
+      "ipa": "[dɪˈlaɪtɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "讓人愉快的；滿意的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pleased",
+          "ipa": "[plizd]",
+          "meaning_zh": "開心的；滿意的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Customers will be delighted by our virtual try-on services.",
+          "zh": "顧客會很喜歡我們的虛擬試穿服務。"
+        }
+      ]
+    },
+    "nervous": {
+      "word": "nervous",
+      "ipa": "[ˈnɝvəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "緊張的，擔心的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "nerve",
+          "ipa": "[nɝv]",
+          "meaning_zh": "神經；勇氣",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be nervous about A",
+          "meaning_zh": "很擔心 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Some people get very nervous when they board an aircraft.",
+          "zh": "有些人上飛機的時候會變得非常緊張。"
+        }
+      ]
+    },
+    "complicated": {
+      "word": "complicated",
+      "ipa": "[ˈkɑmpləˌketɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "複雜的；麻煩的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "complex",
+          "ipa": "[ˈkɑmplɛks]",
+          "meaning_zh": "複雜的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The dispute between the two companies is a complicated one.",
+          "zh": "那兩家公司之間的糾紛很複雜。"
+        }
+      ]
+    },
+    "sensitive": {
+      "word": "sensitive",
+      "ipa": "[ˈsɛnsətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "機密的；敏感的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sensible",
+          "ipa": "[ˈsɛnsəbəl]",
+          "meaning_zh": "明智的",
+          "pos": "adjective"
+        },
+        {
+          "word": "sense",
+          "ipa": "[sɛns]",
+          "meaning_zh": "感官，感覺",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Only approved employees have access to sensitive internal information.",
+          "zh": "只有經核准的員工才能接觸內部機密消息。"
+        }
+      ]
+    },
+    "patient": {
+      "word": "patient",
+      "ipa": "[ˈpeʃənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有耐心的，忍耐的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "persevering",
+          "ipa": "[ˌpɝsəˈvɪrɪŋ]",
+          "meaning_zh": "堅持不懈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "impatient",
+          "ipa": "[ɪmˈpeʃənt]",
+          "meaning_zh": "不耐煩的，沒有耐心的",
+          "pos": "adjective"
+        },
+        {
+          "word": "patience",
+          "ipa": "[ˈpeʃəns]",
+          "meaning_zh": "忍耐，耐心",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please be patient when waiting for a response to your inquiry.",
+          "zh": "請耐心等候我們回覆您的提問。"
+        }
+      ]
+    },
+    "permanent": {
+      "word": "permanent",
+      "ipa": "[ˈpɝmənənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "固定的，永久的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "long-term",
+          "ipa": "[ˈlɔŋˌtɝm]",
+          "meaning_zh": "長期的",
+          "pos": "adjective"
+        },
+        {
+          "word": "perpetual",
+          "ipa": "[pɚˈpɛtʃuəl]",
+          "meaning_zh": "永久的，終身的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I'm seeking a permanent position, not a temporary one.",
+          "zh": "我想找的是固定的工作，而不是臨時的職務。"
+        }
+      ]
+    },
+    "inferior": {
+      "word": "inferior",
+      "ipa": "[ɪnˈfɪrɪɚ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "低等的；較差的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "superior",
+          "ipa": "[səˈpɪrɪɚ]",
+          "meaning_zh": "高人一等的；優越的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "inferior/superior to A",
+          "meaning_zh": "比不上 A／比 A 優秀"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Mr. Danforth's low rank made him feel inferior.",
+          "zh": "丹佛先生因為地位低微而感到自不如人。"
+        }
+      ]
+    },
+    "overnight": {
+      "word": "overnight",
+      "ipa": "[ˌovɚˈnaɪt]",
+      "class_type": [
+        {
+          "pos": "adjective / adverb",
+          "meaning_zh": "形 一夜的，過夜的 / 副 一夜"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "overnighter",
+          "ipa": "[ˌovɚˈnaɪtɚ]",
+          "meaning_zh": "兩天一夜的旅行；過夜包",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "My wife left this morning for an overnight business trip.",
+          "zh": "我太太今天早上出門出差兩天一夜。"
+        }
+      ]
+    },
+    "clerical": {
+      "word": "clerical",
+      "ipa": "[ˈklɛrɪkəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "文書的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "administrative",
+          "ipa": "[ədˈmɪnəˌstretɪv]",
+          "meaning_zh": "行政的；管理的",
+          "pos": "adjective"
+        },
+        {
+          "word": "secretarial",
+          "ipa": "[ˌsɛkrəˈtɛrɪəl]",
+          "meaning_zh": "秘書的",
+          "pos": "adjective"
+        },
+        {
+          "word": "clerk",
+          "ipa": "[klɝk]",
+          "meaning_zh": "店員，職員",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ms. Kramer got a clerical job at a law firm downtown.",
+          "zh": "克萊默小姐在市中心的一間律師事務所找到一份文書工作。"
+        }
+      ]
+    },
+    "jammed": {
+      "word": "jammed",
+      "ipa": "[dʒæmd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "卡住的，堵塞的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "congested",
+          "ipa": "[kənˈdʒɛstɪd]",
+          "meaning_zh": "堵塞的；擁擠的",
+          "pos": "adjective"
+        },
+        {
+          "word": "stuck",
+          "ipa": "[stʌk]",
+          "meaning_zh": "卡住的；動彈不得的",
+          "pos": "adjective"
+        },
+        {
+          "word": "clogged",
+          "ipa": "[klɑgd]",
+          "meaning_zh": "堵塞的；阻塞的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The paper got jammed in the office copier again this morning.",
+          "zh": "今天早上辦公室的影印機又卡紙了。"
+        }
+      ]
+    }
+  }
+}

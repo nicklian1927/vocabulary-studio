@@ -1,0 +1,637 @@
+{
+  "title": "動詞 Level 2 第 1 組（頁碼 24-25）",
+  "active_pack_id": "verb_level2_sec_01_24_25",
+  "description": "",
+  "range": "21-40",
+  "words": {
+    "assume": {
+      "word": "assume",
+      "ipa": "[əˈsjum]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "認為；假設"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "assumption",
+          "ipa": "[əˈsʌmpʃən]",
+          "meaning_zh": "假定；臆測",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "Assuming (that)...",
+          "meaning_zh": "假設…的話"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Analysts are assuming that inflation will rise over the next quarter.",
+          "zh": "分析師認為下一季的通貨膨脹率將上升。"
+        }
+      ]
+    },
+    "owe": {
+      "word": "owe",
+      "ipa": "[o]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "欠；歸功於"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "owe A B = owe B for/to A",
+          "meaning_zh": "欠 A（人）B（東西）"
+        },
+        {
+          "phrase": "I owe you one.",
+          "meaning_zh": "我欠你一個人情。"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We owe the maintenance company for services rendered.",
+          "zh": "我們還欠維修公司一筆服務費用。"
+        }
+      ]
+    },
+    "investigate": {
+      "word": "investigate",
+      "ipa": "[ɪnˈvɛstəˌget]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "深入調查；審查"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "investigation",
+          "ipa": "[ɪnˌvɛstəˈgeʃən]",
+          "meaning_zh": "調查，偵查",
+          "pos": "noun"
+        },
+        {
+          "word": "investigator",
+          "ipa": "[ɪnˈvɛstəˌgetɚ]",
+          "meaning_zh": "調查人員",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Engineers are now investigating the cause of the system shutdown.",
+          "zh": "工程師正在調查系統停止運作的原因。"
+        }
+      ]
+    },
+    "anticipate": {
+      "word": "anticipate",
+      "ipa": "[ænˈtɪsəˌpet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "預料，預期"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "foresee",
+          "ipa": "[forˈsi]",
+          "meaning_zh": "預知；預料",
+          "pos": "verb"
+        },
+        {
+          "word": "await",
+          "ipa": "[əˈwet]",
+          "meaning_zh": "等待",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The shop owner hadn't anticipated a crowd of people on opening day.",
+          "zh": "店主並未預料到開幕當天會有那麼多人來。"
+        }
+      ]
+    },
+    "assure": {
+      "word": "assure",
+      "ipa": "[əˈʃʊr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "保證；使人確信"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "assurance",
+          "ipa": "[əˈʃʊrəns]",
+          "meaning_zh": "保證；自信",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The station manager assured us that the train would be on time.",
+          "zh": "站長向我們保證火車一定會準點抵達。"
+        }
+      ]
+    },
+    "comprise": {
+      "word": "comprise",
+      "ipa": "[kəmˈpraɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "組成；包含"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "contain",
+          "ipa": "[kənˈten]",
+          "meaning_zh": "包含；容納",
+          "pos": "verb"
+        },
+        {
+          "word": "involve",
+          "ipa": "[ɪnˈvɑlv]",
+          "meaning_zh": "包含；涉及",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The employee's union is comprised of 150 members.",
+          "zh": "該工會由 150 名成員所組成。"
+        }
+      ]
+    },
+    "constitute": {
+      "word": "constitute",
+      "ipa": "[ˈkɑnstəˌtjut]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "組成；占比"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "constitution",
+          "ipa": "[ˌkɑnstəˈtjuʃən]",
+          "meaning_zh": "組成；憲法",
+          "pos": "noun"
+        },
+        {
+          "word": "compose",
+          "ipa": "[kəmˈpoz]",
+          "meaning_zh": "組成；作曲",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Employees from eight different countries constitute the design team.",
+          "zh": "來自 8 個不同國家的員工組成這個設計團隊。"
+        }
+      ]
+    },
+    "institute": {
+      "word": "institute",
+      "ipa": "[ˈɪnstəˌtjut]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 制定，建立 / 名 學會；研究機構"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "institutional",
+          "ipa": "[ˌɪnstəˈtjuʃənəl]",
+          "meaning_zh": "機構的",
+          "pos": "adjective"
+        },
+        {
+          "word": "institution",
+          "ipa": "[ˌɪnstəˈtjuʃən]",
+          "meaning_zh": "機構；制度",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The personnel department will institute a new rule that will cut down on employee tardiness.",
+          "zh": "人事部門將制定一條新規定以減少員工遲到的情形。"
+        }
+      ]
+    },
+    "occur": {
+      "word": "occur",
+      "ipa": "[əˈkɝ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "（事故）發生；存在"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "occurrence",
+          "ipa": "[əˈkɝəns]",
+          "meaning_zh": "事件；存在",
+          "pos": "noun"
+        },
+        {
+          "word": "take place",
+          "ipa": "",
+          "meaning_zh": "發生",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Emergency lights in the building will activate if a power interruption occurs.",
+          "zh": "如果停電的話，大樓裡的緊急照明燈就會亮起來。"
+        }
+      ]
+    },
+    "suspend": {
+      "word": "suspend",
+      "ipa": "[səˈspɛnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "暫停；停學；停職"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "suspension",
+          "ipa": "[səˈspɛnʃən]",
+          "meaning_zh": "暫停；停學；停職",
+          "pos": "noun"
+        },
+        {
+          "word": "halt",
+          "ipa": "[hɔlt]",
+          "meaning_zh": "停止，中止",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The city suspended its bus service during the typhoon.",
+          "zh": "颱風期間，城市暫停提供公車服務。"
+        }
+      ]
+    },
+    "retain": {
+      "word": "retain",
+      "ipa": "[rɪˈten]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "聘請（律師）；保持"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "retention",
+          "ipa": "[rɪˈtɛnʃən]",
+          "meaning_zh": "保留；維持",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "retain a client",
+          "meaning_zh": "留住客戶"
+        },
+        {
+          "phrase": "retain popularity",
+          "meaning_zh": "維持人氣"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Anyone who does business should retain a lawyer.",
+          "zh": "經商人士皆應聘請一位律師。"
+        }
+      ]
+    },
+    "pursue": {
+      "word": "pursue",
+      "ipa": "[pɚˈsu]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "從事；追求；追捕"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pursuit",
+          "ipa": "[pɚˈsut]",
+          "meaning_zh": "從事；追求；追捕",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "pursue a career",
+          "meaning_zh": "從事職業"
+        },
+        {
+          "phrase": "pursue a goal",
+          "meaning_zh": "追求目標"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I decided to pursue a career in information systems after completing my university studies.",
+          "zh": "完成大學學業之後，我決定從事資訊系統相關的工作。"
+        }
+      ]
+    },
+    "absorb": {
+      "word": "absorb",
+      "ipa": "[əbˈsɔrb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "吸收；全神貫注"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "absorbent",
+          "ipa": "[əbˈsɔrbənt]",
+          "meaning_zh": "可吸收液體的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "absorb water",
+          "meaning_zh": "吸收水分"
+        },
+        {
+          "phrase": "be absorbed in A",
+          "meaning_zh": "全神貫注於 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The project has absorbed all of our department's resources.",
+          "zh": "這項企劃吸納了我們部門的所有資源。"
+        }
+      ]
+    },
+    "inherit": {
+      "word": "inherit",
+      "ipa": "[ɪnˈhɛrɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "繼承；接手"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inheritance",
+          "ipa": "[ɪnˈhɛrɪtəns]",
+          "meaning_zh": "繼承遺產；遺傳",
+          "pos": "noun"
+        },
+        {
+          "word": "inheritor",
+          "ipa": "[ɪnˈhɛrɪtɚ]",
+          "meaning_zh": "繼承人",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "inherit A from B",
+          "meaning_zh": "從 B 繼承 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The president has no heir to inherit his business.",
+          "zh": "董事長沒有接班人可繼承他的事業。"
+        }
+      ]
+    },
+    "thrive": {
+      "word": "thrive",
+      "ipa": "[θraɪv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "蓬勃發展，繁榮"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prosper",
+          "ipa": "[ˈprɑspɚ]",
+          "meaning_zh": "繁榮，昌盛",
+          "pos": "verb"
+        },
+        {
+          "word": "flourish",
+          "ipa": "[ˈflɝɪʃ]",
+          "meaning_zh": "繁茂，興旺",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The economy began thriving only after a long period of negative performance.",
+          "zh": "歷經長期的景氣低迷後，經濟開始蓬勃發展。"
+        }
+      ]
+    },
+    "emerge": {
+      "word": "emerge",
+      "ipa": "[ɪˈmɝdʒ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "形成；顯現"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "emerging",
+          "ipa": "[ɪˈmɝdʒɪŋ]",
+          "meaning_zh": "新興的",
+          "pos": "adjective"
+        },
+        {
+          "word": "appear",
+          "ipa": "[əˈpɪr]",
+          "meaning_zh": "出現；似乎",
+          "pos": "verb"
+        },
+        {
+          "word": "come out",
+          "ipa": "",
+          "meaning_zh": "出現；出版",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The company has emerged as our strongest competitor in computer games.",
+          "zh": "這間公司已成為我們在電腦遊戲領域最強大的競爭對手。"
+        }
+      ]
+    },
+    "generate": {
+      "word": "generate",
+      "ipa": "[ˈdʒɛnəˌret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "產生；引起"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "generation",
+          "ipa": "[ˌdʒɛnəˈreʃən]",
+          "meaning_zh": "產生；世代",
+          "pos": "noun"
+        },
+        {
+          "word": "produce",
+          "ipa": "[prəˈdus]",
+          "meaning_zh": "生產，製造",
+          "pos": "verb"
+        },
+        {
+          "word": "bring about...",
+          "ipa": "",
+          "meaning_zh": "引起…；造成…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We hope this new venture will generate a lot of revenue.",
+          "zh": "我們希望這個新事業能產生巨額收益。"
+        }
+      ]
+    },
+    "prescribe": {
+      "word": "prescribe",
+      "ipa": "[prɪˈskraɪb]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "開藥方；給醫囑"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prescription",
+          "ipa": "[prɪˈskrɪpʃən]",
+          "meaning_zh": "藥方；處方",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The doctor prescribed me medication for high blood pressure.",
+          "zh": "醫生給我開了高血壓的藥方。"
+        }
+      ]
+    },
+    "devise": {
+      "word": "devise",
+      "ipa": "[dɪˈvaɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "設計；策畫"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "create",
+          "ipa": "[krɪˈet]",
+          "meaning_zh": "創造；發明",
+          "pos": "verb"
+        },
+        {
+          "word": "invent",
+          "ipa": "[ɪnˈvɛnt]",
+          "meaning_zh": "發明；創造",
+          "pos": "verb"
+        },
+        {
+          "word": "contrive",
+          "ipa": "[kənˈtraɪv]",
+          "meaning_zh": "安排，策劃",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ray's team devised a new method for managing the inventory.",
+          "zh": "雷的團隊設計出一套管理庫存的新方法。"
+        }
+      ]
+    },
+    "tailor": {
+      "word": "tailor",
+      "ipa": "[ˈtelɚ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "客製，專門訂製"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "customize",
+          "ipa": "[ˈkʌstəˌmaɪz]",
+          "meaning_zh": "客製化，依客戶要求訂製",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The IT company tailors its solutions to specific company requirements.",
+          "zh": "那間資訊科技公司依照各公司的特定需求制訂解決方案。"
+        }
+      ]
+    }
+  }
+}

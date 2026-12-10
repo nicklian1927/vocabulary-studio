@@ -1,0 +1,668 @@
+{
+  "title": "形容詞 Level 1 第 1 組（頁碼 46-47）",
+  "active_pack_id": "adj_level1_sec_01_46_47",
+  "description": "",
+  "range": "21-40",
+  "words": {
+    "domestic": {
+      "word": "domestic",
+      "ipa": "[dəˈmɛstɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "家庭的；國內的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "internal",
+          "ipa": "[ɪnˈtɝnəl]",
+          "meaning_zh": "內部的；國內的",
+          "pos": "adjective"
+        },
+        {
+          "word": "indigenous",
+          "ipa": "[ɪnˈdɪdʒənəs]",
+          "meaning_zh": "本土的；土生土長的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Many women are becoming more and more frustrated with domestic chores.",
+          "zh": "許多女性對於做家事感到愈來愈不滿。"
+        }
+      ]
+    },
+    "opposite": {
+      "word": "opposite",
+      "ipa": "[ˈɑpəzɪt]",
+      "class_type": [
+        {
+          "pos": "adjective / adverb",
+          "meaning_zh": "形 完全相反的，迥異的 / 副 與…相對"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "contrary",
+          "ipa": "[ˈkɑntrɛrɪ]",
+          "meaning_zh": "相反的，對立的",
+          "pos": "adjective"
+        },
+        {
+          "word": "reverse",
+          "ipa": "[rɪˈvɝs]",
+          "meaning_zh": "相反的",
+          "pos": "adjective"
+        },
+        {
+          "word": "opposition",
+          "ipa": "[ˌɑpəˈzɪʃən]",
+          "meaning_zh": "反對；反對黨",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "opposite to A",
+          "meaning_zh": "跟 A 相反；在 A 對面"
+        },
+        {
+          "phrase": "opposite sides",
+          "meaning_zh": "兩側；對面"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Bus Route 381 serves opposite sides of the city.",
+          "zh": "381 路公車在城市兩側往返服務。"
+        }
+      ]
+    },
+    "reasonable": {
+      "word": "reasonable",
+      "ipa": "[ˈriznəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "合理的；公平的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "rational",
+          "ipa": "[ˈræʃənəl]",
+          "meaning_zh": "理性的；合理的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a reasonable solution",
+          "meaning_zh": "合理的解決方案"
+        },
+        {
+          "phrase": "a reasonable price",
+          "meaning_zh": "實惠的價格"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The staff had a meeting to find a reasonable solution to the problem.",
+          "zh": "員工開了一場會議，欲尋找解決問題的合理方案。"
+        }
+      ]
+    },
+    "available": {
+      "word": "available",
+      "ipa": "[əˈveləbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有空的；可獲得的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "usable",
+          "ipa": "[ˈjuzəbəl]",
+          "meaning_zh": "可用的，合用的",
+          "pos": "adjective"
+        },
+        {
+          "word": "unavailable",
+          "ipa": "[ˌʌnəˈveləbəl]",
+          "meaning_zh": "無用的；得不到的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Please stay on the line and the next available agent will help you.",
+          "zh": "請不要掛斷電話，下一位有空的接線人員將為您服務。"
+        }
+      ]
+    },
+    "essential": {
+      "word": "essential",
+      "ipa": "[ɪˈsɛnʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "必要的，不可或缺的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "requisite",
+          "ipa": "[ˈrɛkwəzɪt]",
+          "meaning_zh": "必要的，必需的",
+          "pos": "adjective"
+        },
+        {
+          "word": "essence",
+          "ipa": "[ˈɛsns]",
+          "meaning_zh": "本質，要素",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The contract was changed except for its essential terms.",
+          "zh": "合約內容除必要條款以外皆有所更動。"
+        }
+      ]
+    },
+    "due": {
+      "word": "due",
+      "ipa": "[dju]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "預期的；到期的；應支付的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a due date",
+          "meaning_zh": "到期日；預產期"
+        },
+        {
+          "phrase": "with due care",
+          "meaning_zh": "謹慎；小心翼翼"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The accountant neglected to pay the amount due on the bill.",
+          "zh": "會計師一時疏忽，未付清帳單上的應付金額。"
+        }
+      ]
+    },
+    "apparent": {
+      "word": "apparent",
+      "ipa": "[əˈpærənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "顯而易見的；表面上的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evident",
+          "ipa": "[ˈɛvədənt]",
+          "meaning_zh": "顯而易見的，明顯的",
+          "pos": "adjective"
+        },
+        {
+          "word": "outward",
+          "ipa": "[ˈaʊtwɚd]",
+          "meaning_zh": "外表的；向外的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "There is an apparent advantage to hiring a headhunter when making a career change.",
+          "zh": "轉換職場跑道時，聘請獵頭的優勢顯而易見。"
+        }
+      ]
+    },
+    "urgent": {
+      "word": "urgent",
+      "ipa": "[ˈɝdʒənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "緊急的，急迫的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "imminent",
+          "ipa": "[ˈɪmənənt]",
+          "meaning_zh": "即將發生的，迫在眉睫的",
+          "pos": "adjective"
+        },
+        {
+          "word": "pressing",
+          "ipa": "[ˈprɛsɪŋ]",
+          "meaning_zh": "緊迫的，迫切的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We received an urgent message from the boss calling for an emergency meeting.",
+          "zh": "我們收到老闆傳來的緊急訊息，要召開一場緊急會議。"
+        }
+      ]
+    },
+    "stable": {
+      "word": "stable",
+      "ipa": "[ˈstebəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "穩定的，穩固的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "steady",
+          "ipa": "[ˈstɛdɪ]",
+          "meaning_zh": "穩定的，固定不動的",
+          "pos": "adjective"
+        },
+        {
+          "word": "firm",
+          "ipa": "[fɝm]",
+          "meaning_zh": "堅固的；堅決的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The exchange rate remained stable throughout the week.",
+          "zh": "整週下來匯率相當穩定。"
+        }
+      ]
+    },
+    "competitive": {
+      "word": "competitive",
+      "ipa": "[kəmˈpɛtətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "競爭的；好勝的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cutthroat",
+          "ipa": "[ˈkʌtˌθrot]",
+          "meaning_zh": "競爭激烈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "competitor",
+          "ipa": "[kəmˈpɛtətɚ]",
+          "meaning_zh": "競爭者；參賽者",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The retail sector is highly competitive and many shops close after one year in business.",
+          "zh": "零售業的競爭相當激烈，許多店家經營一年後就關門大吉了。"
+        }
+      ]
+    },
+    "remarkable": {
+      "word": "remarkable",
+      "ipa": "[rɪˈmɑrkəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "非凡的，了不起的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "distinguished",
+          "ipa": "[dɪˈstɪŋgwɪʃt]",
+          "meaning_zh": "傑出的，卓越的",
+          "pos": "adjective"
+        },
+        {
+          "word": "conspicuous",
+          "ipa": "[kənˈspɪkjuəs]",
+          "meaning_zh": "顯眼的，醒目的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Those who make remarkable achievements win the Nobel Prize.",
+          "zh": "擁有非凡成就的人才能獲得諾貝爾獎。"
+        }
+      ]
+    },
+    "potential": {
+      "word": "potential",
+      "ipa": "[pəˈtɛnʃəl]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 潛在的；可能的 / 名 潛力，潛能"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "possible",
+          "ipa": "[ˈpɑsəbəl]",
+          "meaning_zh": "可能的",
+          "pos": "adjective"
+        },
+        {
+          "word": "likely",
+          "ipa": "[ˈlaɪklɪ]",
+          "meaning_zh": "可能的",
+          "pos": "adjective"
+        },
+        {
+          "word": "latent",
+          "ipa": "[ˈletnt]",
+          "meaning_zh": "潛在的；潛伏的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Several potential sites were considered for the new call center.",
+          "zh": "新客服中心的位置考量了數個潛在地點。"
+        }
+      ]
+    },
+    "critical": {
+      "word": "critical",
+      "ipa": "[ˈkrɪtɪkəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "重要的；批評的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "crucial",
+          "ipa": "[ˈkruʃəl]",
+          "meaning_zh": "非常重要的，關鍵的",
+          "pos": "adjective"
+        },
+        {
+          "word": "vital",
+          "ipa": "[ˈvaɪtəl]",
+          "meaning_zh": "非常重要的",
+          "pos": "adjective"
+        },
+        {
+          "word": "critic",
+          "ipa": "[ˈkrɪtɪk]",
+          "meaning_zh": "批評者，評論家",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "As the election drew near, the candidate reached a critical point in the campaign.",
+          "zh": "隨著大選將至，那名候選人在競選活動中迎來最重要的一刻。"
+        }
+      ]
+    },
+    "deliberate": {
+      "word": "deliberate",
+      "ipa": "[dɪˈlɪbərɪt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "深思熟慮的；故意的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "discreet",
+          "ipa": "[dɪˈskrit]",
+          "meaning_zh": "謹慎的；小心的",
+          "pos": "adjective"
+        },
+        {
+          "word": "intentional",
+          "ipa": "[ɪnˈtɛnʃənəl]",
+          "meaning_zh": "有意的，故意的",
+          "pos": "adjective"
+        },
+        {
+          "word": "conscious",
+          "ipa": "[ˈkɑnʃəs]",
+          "meaning_zh": "意識到；察覺到",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The section chief is deliberate in her decision-making process.",
+          "zh": "課長做決策時相當深思熟慮。"
+        }
+      ]
+    },
+    "mutual": {
+      "word": "mutual",
+      "ipa": "[ˈmjutʃuəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "互相的，共同的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reciprocal",
+          "ipa": "[rɪˈsɪprəkəl]",
+          "meaning_zh": "相互的；互惠的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The two powerful leaders had mutual respect for each other.",
+          "zh": "兩位強大的領導人互相敬重彼此。"
+        }
+      ]
+    },
+    "liable": {
+      "word": "liable",
+      "ipa": "[ˈlaɪəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "負法律責任的；可能發生的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "responsible",
+          "ipa": "[rɪˈspɑnsəbəl]",
+          "meaning_zh": "有責任的",
+          "pos": "adjective"
+        },
+        {
+          "word": "prone",
+          "ipa": "[pron]",
+          "meaning_zh": "易於…；有一…傾向的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be liable for A",
+          "meaning_zh": "對 A 負有法律責任"
+        },
+        {
+          "phrase": "be liable to + V",
+          "meaning_zh": "很可能費…"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We are not liable for accidents caused by misuse by the user.",
+          "zh": "對於用戶因使用不當而引起的意外事故，我們不負法律責任。"
+        }
+      ]
+    },
+    "generous": {
+      "word": "generous",
+      "ipa": "[ˈdʒɛnərəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "慷慨的，大方的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "benevolent",
+          "ipa": "[bəˈnɛvələnt]",
+          "meaning_zh": "仁慈的，慈善的",
+          "pos": "adjective"
+        },
+        {
+          "word": "generosity",
+          "ipa": "[ˌdʒɛnəˈrɑsətɪ]",
+          "meaning_zh": "慷慨，大方",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The CEO is a generous man and pays his employees well.",
+          "zh": "執行長是個很慷慨的人，給員工的薪資也很優渥。"
+        }
+      ]
+    },
+    "decent": {
+      "word": "decent",
+      "ipa": "[ˈdisnt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "正派的；體面的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "indecent",
+          "ipa": "[ɪnˈdisnt]",
+          "meaning_zh": "不合適的；下流的",
+          "pos": "adjective"
+        },
+        {
+          "word": "decency",
+          "ipa": "[ˈdisnsɪ]",
+          "meaning_zh": "正派，正經",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The president stressed the need to follow decent business practices at all times.",
+          "zh": "董事長強調無論何時都需要遵循正派合宜的商業行為。"
+        }
+      ]
+    },
+    "sufficient": {
+      "word": "sufficient",
+      "ipa": "[səˈfɪʃənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "足夠的，充足的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "ample",
+          "ipa": "[ˈæmpəl]",
+          "meaning_zh": "足夠的，充足的",
+          "pos": "adjective"
+        },
+        {
+          "word": "suffice",
+          "ipa": "[səˈfaɪs]",
+          "meaning_zh": "足夠",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Ann has sufficient savings and can retire early.",
+          "zh": "安擁有充足的存款，可以提早退休。"
+        }
+      ]
+    },
+    "dedicated": {
+      "word": "dedicated",
+      "ipa": "[ˈdɛdəˌketɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "盡心盡力的；專門的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "committed",
+          "ipa": "[kəˈmɪtɪd]",
+          "meaning_zh": "盡忠職守的，忠誠的",
+          "pos": "adjective"
+        },
+        {
+          "word": "devoted",
+          "ipa": "[dɪˈvotɪd]",
+          "meaning_zh": "忠實的；獻身的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be dedicated to A",
+          "meaning_zh": "為 A 盡心盡力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The firm is a dedicated protector of natural resources in the region.",
+          "zh": "這間公司盡心盡力保護當地區域的自然資源。"
+        }
+      ]
+    }
+  }
+}

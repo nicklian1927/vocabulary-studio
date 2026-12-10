@@ -1,0 +1,620 @@
+{
+  "title": "動詞 Level 2 第 1 組（頁碼 24-25）",
+  "active_pack_id": "verb_level2_sec_01_24_25",
+  "description": "",
+  "range": "1-20",
+  "words": {
+    "proceed": {
+      "word": "proceed",
+      "ipa": "[prəˈsid]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "繼續進行；前進"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "go ahead",
+          "ipa": "",
+          "meaning_zh": "著手進行；請便",
+          "pos": "verb"
+        },
+        {
+          "word": "advance",
+          "ipa": "[ədˈvæns]",
+          "meaning_zh": "前進；提升",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "proceed with A",
+          "meaning_zh": "進行 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "After the fire in the building, business proceeded as usual.",
+          "zh": "建築失火之後，業務仍照常進行。"
+        }
+      ]
+    },
+    "accommodate": {
+      "word": "accommodate",
+      "ipa": "[əˈkɑməˌdet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "可容納；供住宿"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "accommodation",
+          "ipa": "[əˌkɑməˈdeʃən]",
+          "meaning_zh": "住處；停留處",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "accommodate customer needs",
+          "meaning_zh": "因應顧客需求"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The largest banquet room of our hotel can accommodate 500 guests.",
+          "zh": "本旅館最大的宴會廳可以容納 500 名賓客。"
+        }
+      ]
+    },
+    "perform": {
+      "word": "perform",
+      "ipa": "[pɚˈfɔrm]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "履行；表演"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "performance",
+          "ipa": "[pɚˈfɔrməns]",
+          "meaning_zh": "表現；表演",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "perform a duty",
+          "meaning_zh": "履行工作職責"
+        },
+        {
+          "phrase": "perform live",
+          "meaning_zh": "現場演出"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It is essential that all employees perform their contractual obligations.",
+          "zh": "所有員工都必須履行合約義務。"
+        }
+      ]
+    },
+    "undergo": {
+      "word": "undergo",
+      "ipa": "[ˌʌndɚˈgo]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "經歷；忍受"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "go through...",
+          "ipa": "",
+          "meaning_zh": "經歷…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Many companies are undergoing great hardships in these difficult economic times.",
+          "zh": "許多公司在這段景氣蕭條時期經歷重重難關。"
+        }
+      ]
+    },
+    "evaluate": {
+      "word": "evaluate",
+      "ipa": "[ɪˈvæljuˌet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "考核；評估"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "evaluation",
+          "ipa": "[ɪˌvæljuˈeʃən]",
+          "meaning_zh": "評價；評估",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "evaluate a value",
+          "meaning_zh": "評估價值"
+        },
+        {
+          "phrase": "evaluate employees",
+          "meaning_zh": "考核員工"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "One of the challenges for managers is to evaluate employees fairly.",
+          "zh": "主管階層的其中一項挑戰就是要公平考核員工。"
+        }
+      ]
+    },
+    "assess": {
+      "word": "assess",
+      "ipa": "[əˈsɛs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "評估；評價"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "assessment",
+          "ipa": "[əˈsɛsmənt]",
+          "meaning_zh": "評估結果；估算",
+          "pos": "noun"
+        },
+        {
+          "word": "appraise",
+          "ipa": "[əˈprez]",
+          "meaning_zh": "評價；（藝術品等）鑑定",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The city officials were asked to assess the damage caused by the earthquake.",
+          "zh": "市府官員被要求評估地震造成的損失。"
+        }
+      ]
+    },
+    "demonstrate": {
+      "word": "demonstrate",
+      "ipa": "[ˈdɛmənˌstret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "展示；示威"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "demonstration",
+          "ipa": "[ˌdɛmənˈstreʃən]",
+          "meaning_zh": "表明；示威",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We plan to demonstrate our new printer at several electronics stores.",
+          "zh": "我們計畫在幾間電器用品店展示我們的新型印表機。"
+        }
+      ]
+    },
+    "collaborate": {
+      "word": "collaborate",
+      "ipa": "[kəˈlæbəˌret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "合作，協作"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "collaboration",
+          "ipa": "[kəˌlæbəˈreʃən]",
+          "meaning_zh": "合作，協作",
+          "pos": "noun"
+        },
+        {
+          "word": "cooperate",
+          "ipa": "[koˈɑpəˌret]",
+          "meaning_zh": "合作，配合",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The rival firms decided to collaborate in order to increase business.",
+          "zh": "兩家競爭公司決定合作以拓展事業。"
+        }
+      ]
+    },
+    "reimburse": {
+      "word": "reimburse",
+      "ipa": "[ˌriɪmˈbɝs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "請款；報帳"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reimbursement",
+          "ipa": "[ˌriɪmˈbɝsmənt]",
+          "meaning_zh": "退款；報銷",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Sam asked his company to reimburse him for travel expenses.",
+          "zh": "山姆向公司請款差旅費用。"
+        }
+      ]
+    },
+    "stack": {
+      "word": "stack",
+      "ipa": "[stæk]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "堆放；（整齊）堆疊"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "pile",
+          "ipa": "[paɪl]",
+          "meaning_zh": "（隨意）堆疊；累積",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The workers stacked products on the warehouse shelves.",
+          "zh": "員工把產品堆放在倉庫的貨架上。"
+        }
+      ]
+    },
+    "facilitate": {
+      "word": "facilitate",
+      "ipa": "[fəˈsɪləˌtet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "促進；促使"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "facilitator",
+          "ipa": "[fəˈsɪləˌtetɚ]",
+          "meaning_zh": "協調人；引導師",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "facilitate growth",
+          "meaning_zh": "促進成長"
+        },
+        {
+          "phrase": "facilitate a meeting",
+          "meaning_zh": "主持或引導會議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The firm facilitated cooperation among its branches through regular meetings.",
+          "zh": "公司透過定期會議促進各分公司之間的合作。"
+        }
+      ]
+    },
+    "renovate": {
+      "word": "renovate",
+      "ipa": "[ˈrɛnəˌvet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "整修，翻新"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "refurbish",
+          "ipa": "[riˈfɝbɪʃ]",
+          "meaning_zh": "裝修；翻新",
+          "pos": "verb"
+        },
+        {
+          "word": "remodel",
+          "ipa": "[riˈmɑdl]",
+          "meaning_zh": "改造；重新塑造",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The office has been more comfortable ever since it was renovated.",
+          "zh": "辦公室經過整修之後變得更加舒適。"
+        }
+      ]
+    },
+    "compile": {
+      "word": "compile",
+      "ipa": "[kəmˈpaɪl]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "彙整；編纂"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "assemble",
+          "ipa": "[əˈsɛmbəl]",
+          "meaning_zh": "集合；收集",
+          "pos": "verb"
+        },
+        {
+          "word": "put ... together",
+          "ipa": "",
+          "meaning_zh": "匯總…；拼湊…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I've compiled data that might be helpful to you.",
+          "zh": "我匯集了可能對你有幫助的數據。"
+        }
+      ]
+    },
+    "browse": {
+      "word": "browse",
+      "ipa": "[braʊz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "瀏覽；隨便看看"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "look around...",
+          "ipa": "",
+          "meaning_zh": "遊覽…；四處逛…",
+          "pos": "verb"
+        },
+        {
+          "word": "scan",
+          "ipa": "[skæn]",
+          "meaning_zh": "瀏覽；掃描",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Elaine browsed the items in several fashion stores.",
+          "zh": "依蓮在時裝店裡四處看看。"
+        }
+      ]
+    },
+    "secure": {
+      "word": "secure",
+      "ipa": "[sɪˈkjʊr]",
+      "class_type": [
+        {
+          "pos": "verb / adjective",
+          "meaning_zh": "動 確保安全；保護 / 形 安全的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "security",
+          "ipa": "[sɪˈkjʊrətɪ]",
+          "meaning_zh": "安全；警衛",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "secure one's belongings",
+          "meaning_zh": "保護好隨身物品"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I've secured Meeting Room C for our brainstorming session.",
+          "zh": "我已經為我們腦力激盪會議訂好 C 會議室了。"
+        }
+      ]
+    },
+    "obtain": {
+      "word": "obtain",
+      "ipa": "[əbˈten]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "取得；獲得"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "acquire",
+          "ipa": "[əˈkwaɪr]",
+          "meaning_zh": "獲得；取得",
+          "pos": "verb"
+        },
+        {
+          "word": "gain",
+          "ipa": "[gen]",
+          "meaning_zh": "獲得；獲利",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Mr. Kim must obtain a visa before coming to work at our firm.",
+          "zh": "金先生來我們公司上班之前必須取得簽證。"
+        }
+      ]
+    },
+    "illustrate": {
+      "word": "illustrate",
+      "ipa": "[ˈɪləˌstret]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "闡明；圖解"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "explain",
+          "ipa": "[ɪkˈsplen]",
+          "meaning_zh": "解釋；說明",
+          "pos": "verb"
+        },
+        {
+          "word": "exemplify",
+          "ipa": "[ɪgˈzɛmpləˌfaɪ]",
+          "meaning_zh": "舉例說明；作為典範",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Rita used historical quotes to illustrate her seminar points.",
+          "zh": "瑞塔引用歷史名言來闡明她的專題討論重點。"
+        }
+      ]
+    },
+    "clarify": {
+      "word": "clarify",
+      "ipa": "[ˈklɛrəˌfaɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "闡明；澄清"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "clarity",
+          "ipa": "[ˈklɛrətɪ]",
+          "meaning_zh": "清楚，明晰",
+          "pos": "noun"
+        },
+        {
+          "word": "clarification",
+          "ipa": "[ˌklɛrəfəˈkeʃən]",
+          "meaning_zh": "澄清；淨化",
+          "pos": "noun"
+        },
+        {
+          "word": "make ... clear",
+          "ipa": "",
+          "meaning_zh": "解釋清楚…；闡明…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Pam clarified her plans for the building project during the meeting.",
+          "zh": "潘在會議上闡明她的建設企劃案。"
+        }
+      ]
+    },
+    "modify": {
+      "word": "modify",
+      "ipa": "[ˈmɑdəˌfaɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "修改；修飾"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "modification",
+          "ipa": "[ˌmɑdəfəˈkeʃən]",
+          "meaning_zh": "修正版本；修飾",
+          "pos": "noun"
+        },
+        {
+          "word": "alter",
+          "ipa": "[ˈɔltɚ]",
+          "meaning_zh": "修改，改變",
+          "pos": "verb"
+        },
+        {
+          "word": "revise",
+          "ipa": "[rɪˈvaɪz]",
+          "meaning_zh": "校訂，修改",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "It is necessary to modify the plan so that all parties agree.",
+          "zh": "必須修改計畫才能取得各方同意。"
+        }
+      ]
+    },
+    "allot": {
+      "word": "allot",
+      "ipa": "[əˈlɑt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "分配；指派"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "allot time",
+          "meaning_zh": "分配時間"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The moderator allotted 30 minutes to each speaker at the conference.",
+          "zh": "會議主持人分配給每位講者 30 分鐘的發言時間。"
+        }
+      ]
+    }
+  }
+}

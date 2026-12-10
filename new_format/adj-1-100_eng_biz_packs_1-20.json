@@ -1,0 +1,647 @@
+{
+  "title": "形容詞 Level 1 第 1 組（頁碼 46-47）",
+  "active_pack_id": "adj_level1_sec_01_46_47",
+  "description": "",
+  "range": "1-20",
+  "words": {
+    "ideal": {
+      "word": "ideal",
+      "ipa": "[aɪˈdiəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "理想的，完美的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "perfect",
+          "ipa": "[ˈpɝfɪkt]",
+          "meaning_zh": "完美的；最適合的",
+          "pos": "adjective"
+        },
+        {
+          "word": "exemplary",
+          "ipa": "[ɪgˈzæmplərɪ]",
+          "meaning_zh": "模範的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The ideal candidate will have a passion for customer service.",
+          "zh": "理想的人選必須對客戶服務滿懷熱忱。"
+        }
+      ]
+    },
+    "annual": {
+      "word": "annual",
+      "ipa": "[ˈænjuəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "每年的，一年一度的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "yearly",
+          "ipa": "[ˈjɪrlɪ]",
+          "meaning_zh": "每年的，一年一度的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "annual leaves",
+          "meaning_zh": "年假"
+        },
+        {
+          "phrase": "an annual conference",
+          "meaning_zh": "年度會議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The company charges an annual membership fee of €55.",
+          "zh": "那間公司每年收取 55 歐元的會費。"
+        }
+      ]
+    },
+    "familiar": {
+      "word": "familiar",
+      "ipa": "[fəˈmɪljɚ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "熟悉的，熟稔的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "well-known",
+          "ipa": "[ˌwɛlˈnon]",
+          "meaning_zh": "有名的，眾所皆知的",
+          "pos": "adjective"
+        },
+        {
+          "word": "acquainted",
+          "ipa": "[əˈkwentɪd]",
+          "meaning_zh": "認識的，通曉的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be familiar to A",
+          "meaning_zh": "為 A 所熟知"
+        },
+        {
+          "phrase": "be familiar with A",
+          "meaning_zh": "熟知 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "This brand of shoes will be familiar to almost all female shoppers.",
+          "zh": "幾乎所有的女性消費者都很熟悉這個品牌的鞋子。"
+        }
+      ]
+    },
+    "convenient": {
+      "word": "convenient",
+      "ipa": "[kənˈvinjənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "方便的，便利的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inconvenient",
+          "ipa": "[ˌɪnkənˈvinjənt]",
+          "meaning_zh": "不便的",
+          "pos": "adjective"
+        },
+        {
+          "word": "convenience",
+          "ipa": "[kənˈvinjəns]",
+          "meaning_zh": "方便；合宜",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Let me know which day is convenient for you.",
+          "zh": "請讓我知道你哪一天比較方便。"
+        }
+      ]
+    },
+    "whole": {
+      "word": "whole",
+      "ipa": "[hol]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 整個的，全部的 / 名 全部"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "entire",
+          "ipa": "[ɪnˈtaɪr]",
+          "meaning_zh": "整個的，全部的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "the whole A",
+          "meaning_zh": "整個 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We spent the whole week inspecting the new software.",
+          "zh": "我們花了整整一週的時間檢測新軟體。"
+        }
+      ]
+    },
+    "previous": {
+      "word": "previous",
+      "ipa": "[ˈprivɪəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "先前的，以前的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "former",
+          "ipa": "[ˈfɔrmɚ]",
+          "meaning_zh": "前任的，前者的",
+          "pos": "adjective"
+        },
+        {
+          "word": "foregoing",
+          "ipa": "[fɔrˈgoɪŋ]",
+          "meaning_zh": "上述的，前面的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The house looks new, as the previous owner remodeled it entirely.",
+          "zh": "這間房子看起來很新，因為前屋主把整棟房子重新改造過了。"
+        }
+      ]
+    },
+    "further": {
+      "word": "further",
+      "ipa": "[ˈfɝðɚ]",
+      "class_type": [
+        {
+          "pos": "adjective / adverb",
+          "meaning_zh": "形 進一步的；更遠的 / 副 而且；再者"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "additional",
+          "ipa": "[əˈdɪʃənəl]",
+          "meaning_zh": "額外的，附加的",
+          "pos": "adjective"
+        },
+        {
+          "word": "extra",
+          "ipa": "[ˈɛkstrə]",
+          "meaning_zh": "額外的，附加的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "further notice",
+          "meaning_zh": "進一步的通知"
+        },
+        {
+          "phrase": "further details",
+          "meaning_zh": "進一步的詳細情況；更多細節"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The park is closed to the public until further notice.",
+          "zh": "在進一步的通知以前，本公園暫不對外開放。"
+        }
+      ]
+    },
+    "informative": {
+      "word": "informative",
+      "ipa": "[ɪnˈfɔrmətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "提供資訊的，增廣見聞的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "instructive",
+          "ipa": "[ɪnˈstrʌktɪv]",
+          "meaning_zh": "增廣見聞的，有教育意義的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The sales seminar was both informative and motivational.",
+          "zh": "這場銷售研討會資訊豐富且激勵人心。"
+        }
+      ]
+    },
+    "brief": {
+      "word": "brief",
+      "ipa": "[brif]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "簡短的；短暫的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "concise",
+          "ipa": "[kənˈsaɪs]",
+          "meaning_zh": "簡潔的，簡明的",
+          "pos": "adjective"
+        },
+        {
+          "word": "succinct",
+          "ipa": "[səkˈsɪŋkt]",
+          "meaning_zh": "簡潔的，言簡意賅的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "brief and to the point",
+          "meaning_zh": "簡明扼要"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We have little time left, so please be brief.",
+          "zh": "我們剩下的時間不多了，請長話短說。"
+        }
+      ]
+    },
+    "obvious": {
+      "word": "obvious",
+      "ipa": "[ˈɑbvɪəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "明顯的，清楚的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "clear",
+          "ipa": "[klɪr]",
+          "meaning_zh": "明顯的；易懂的",
+          "pos": "adjective"
+        },
+        {
+          "word": "plain",
+          "ipa": "[plen]",
+          "meaning_zh": "明顯的；簡單的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "It is obvious that...",
+          "meaning_zh": "顯然……"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "It was obvious that the expansion plan wouldn't work out.",
+          "zh": "這個擴展計畫顯然行不通。"
+        }
+      ]
+    },
+    "individual": {
+      "word": "individual",
+      "ipa": "[ˌɪndəˈvɪdʒuəl]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 個人的，單獨的 / 名 個人"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "independent",
+          "ipa": "[ˌɪndɪˈpɛndənt]",
+          "meaning_zh": "獨立的，自立的",
+          "pos": "adjective"
+        },
+        {
+          "word": "sole",
+          "ipa": "[sol]",
+          "meaning_zh": "唯一的，獨自的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Always keep your individual workspace clean and tidy.",
+          "zh": "請隨時保持個人工作空間的乾淨整齊。"
+        }
+      ]
+    },
+    "overall": {
+      "word": "overall",
+      "ipa": "[ˈovɚˌɔl]",
+      "class_type": [
+        {
+          "pos": "adjective / adverb",
+          "meaning_zh": "形 總體的，全面的 / 副 全面地"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "general",
+          "ipa": "[ˈdʒɛnərəl]",
+          "meaning_zh": "總體的，普遍的",
+          "pos": "adjective"
+        },
+        {
+          "word": "universal",
+          "ipa": "[ˌjunəˈvɝsəl]",
+          "meaning_zh": "全體的，共同的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The doctor assured me that my overall health is quite sound.",
+          "zh": "醫生向我保證我的整體健康情況十分良好。"
+        }
+      ]
+    },
+    "particular": {
+      "word": "particular",
+      "ipa": "[pəˈtɪkjələr]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "特定的；特別的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "a particular region",
+          "meaning_zh": "特定區域"
+        },
+        {
+          "phrase": "be particular about A",
+          "meaning_zh": "對 A 很講究"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Pay particular attention to which letters and symbols you select for your password.",
+          "zh": "請特別注意您選擇哪些字母和符號當密碼。"
+        }
+      ]
+    },
+    "ongoing": {
+      "word": "ongoing",
+      "ipa": "[ˈɑnˌgoɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "持續進行的，不斷發展的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "advancing",
+          "ipa": "[ədˈvænsɪŋ]",
+          "meaning_zh": "前進的；年長的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The attached file contains the list of ongoing projects.",
+          "zh": "附件檔案涵蓋持續進行的企劃清單。"
+        }
+      ]
+    },
+    "punctual": {
+      "word": "punctual",
+      "ipa": "[ˈpʌŋktʃuəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "準時的；精確的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "timely",
+          "ipa": "[ˈtaɪmlɪ]",
+          "meaning_zh": "及時的，適時的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be punctual for A",
+          "meaning_zh": "某人按時出席 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "She is very punctual and never late for work.",
+          "zh": "她非常守時，上班從不遲到。"
+        }
+      ]
+    },
+    "challenging": {
+      "word": "challenging",
+      "ipa": "[ˈtʃælɪndʒɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有難度的，充滿挑戰的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "demanding",
+          "ipa": "[dɪˈmændɪŋ]",
+          "meaning_zh": "苛刻的；費時費力的；要求高的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This job may be a bit challenging for a new hire.",
+          "zh": "這份工作對於新進職員來說可能會有點難度。"
+        }
+      ]
+    },
+    "accurate": {
+      "word": "accurate",
+      "ipa": "[ˈækjərət]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "精確的，準確的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "precise",
+          "ipa": "[prɪˈsaɪs]",
+          "meaning_zh": "精確的，準確的",
+          "pos": "adjective"
+        },
+        {
+          "word": "exact",
+          "ipa": "[ɪgˈzækt]",
+          "meaning_zh": "精確的，正確的",
+          "pos": "adjective"
+        },
+        {
+          "word": "accuracy",
+          "ipa": "[ˈækjərəsɪ]",
+          "meaning_zh": "精確，準確",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The accountant gave an accurate estimate of the year-end figures.",
+          "zh": "會計師提供年終數據的準確估計。"
+        }
+      ]
+    },
+    "complete": {
+      "word": "complete",
+      "ipa": "[kəmˈplit]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "完整的，徹底的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "thorough",
+          "ipa": "[ˈθɝo]",
+          "meaning_zh": "完整的，徹底的",
+          "pos": "adjective"
+        },
+        {
+          "word": "incomplete",
+          "ipa": "[ˌɪnkəmˈplit]",
+          "meaning_zh": "不完整的，未完成的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We should eat three complete meals a day to maintain health and energy.",
+          "zh": "我們一天應進食三餐來維持健康和活力。"
+        }
+      ]
+    },
+    "favorite": {
+      "word": "favorite",
+      "ipa": "[ˈfevərɪt]",
+      "class_type": [
+        {
+          "pos": "adjective / noun",
+          "meaning_zh": "形 特別喜愛的 / 名 最喜歡的東西"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "favorable",
+          "ipa": "[ˈfevərəbəl]",
+          "meaning_zh": "贊同的；適合的",
+          "pos": "adjective"
+        },
+        {
+          "word": "favor",
+          "ipa": "[ˈfevɚ]",
+          "meaning_zh": "擁護；支持",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The Italian restaurant up the road is Jackie's favorite place to eat.",
+          "zh": "路邊那家義大利餐廳是傑姬最喜歡用餐的地方。"
+        }
+      ]
+    },
+    "appropriate": {
+      "word": "appropriate",
+      "ipa": "[əˈproprɪɪt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "合適的，適當的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "proper",
+          "ipa": "[ˈprɑpɚ]",
+          "meaning_zh": "合適的，適當的",
+          "pos": "adjective"
+        },
+        {
+          "word": "suitable",
+          "ipa": "[ˈsutəbəl]",
+          "meaning_zh": "合適的，適當的",
+          "pos": "adjective"
+        },
+        {
+          "word": "adequate",
+          "ipa": "[ˈædəkwɪt]",
+          "meaning_zh": "適當的；足夠的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The office is small, and doesn't have an appropriate place to hold a meeting.",
+          "zh": "這間辦公室很小，也沒有合適的地方開會。"
+        }
+      ]
+    }
+  }
+}

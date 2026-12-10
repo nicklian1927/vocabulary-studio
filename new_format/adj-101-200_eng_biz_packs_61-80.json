@@ -1,0 +1,579 @@
+{
+  "title": "形容詞 Level 2 第 1 組（頁碼 68-69）",
+  "active_pack_id": "adj_level2_sec_01_68_69",
+  "description": "",
+  "range": "61-80",
+  "words": {
+    "eligible": {
+      "word": "eligible",
+      "ipa": "[ˈɛlɪdʒəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "有資格的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "eligibility",
+          "ipa": "[ˌɛlɪdʒəˈbɪlətɪ]",
+          "meaning_zh": "適任；資格",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be eligible to + V",
+          "meaning_zh": "有資格做某事"
+        },
+        {
+          "phrase": "be eligible for A",
+          "meaning_zh": "符合 A 的資格"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "All employees are eligible to enter the national pension plan.",
+          "zh": "所有員工都有資格加入國家養老金計畫。"
+        }
+      ]
+    },
+    "prominent": {
+      "word": "prominent",
+      "ipa": "[ˈprɑmənənt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "著名的；卓越的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "notable",
+          "ipa": "[ˈnotəbəl]",
+          "meaning_zh": "顯著的；著名的",
+          "pos": "adjective"
+        },
+        {
+          "word": "eminent",
+          "ipa": "[ˈɛmənənt]",
+          "meaning_zh": "著名的；聲名顯赫的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our guest tonight is the prominent composer and pianist, David Mackenzie.",
+          "zh": "我們今晚的嘉賓是著名作曲家及鋼琴家大衛．麥肯齊。"
+        }
+      ]
+    },
+    "ultimate": {
+      "word": "ultimate",
+      "ipa": "[ˈʌltəmət]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "最終的；根本的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "eventual",
+          "ipa": "[ɪˈvɛntʃʊəl]",
+          "meaning_zh": "最終的；結果的",
+          "pos": "adjective"
+        },
+        {
+          "word": "fundamental",
+          "ipa": "[ˌfʌndəˈmɛntl]",
+          "meaning_zh": "基礎的；根本的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We must seek an ultimate solution to the problem.",
+          "zh": "我們必須找出這個問題的最終解決方案。"
+        }
+      ]
+    },
+    "intact": {
+      "word": "intact",
+      "ipa": "[ɪnˈtækt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "完好無損的，原封不動的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "unbroken",
+          "ipa": "[ʌnˈbrokən]",
+          "meaning_zh": "未受損的；完整的",
+          "pos": "adjective"
+        },
+        {
+          "word": "immaculate",
+          "ipa": "[ɪˈmækjʊlət]",
+          "meaning_zh": "無瑕疵的，完美的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Pack fragile goods securely to ensure they arrive intact.",
+          "zh": "請妥善包裝易碎物品，以確保物品送達時完好無損。"
+        }
+      ]
+    },
+    "utmost": {
+      "word": "utmost",
+      "ipa": "[ˈʌtˌmost]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "極度的；最大的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "uppermost",
+          "ipa": "[ˈʌpɚˌmost]",
+          "meaning_zh": "最看重的；最高的",
+          "pos": "adjective"
+        },
+        {
+          "word": "supreme",
+          "ipa": "[səˈprim]",
+          "meaning_zh": "最高的，至高無上的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "utmost hospitality",
+          "meaning_zh": "最高級的款待"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We assemble watch movements with the utmost precision.",
+          "zh": "我們以最高的精確度組裝手錶機芯。"
+        }
+      ]
+    },
+    "concerted": {
+      "word": "concerted",
+      "ipa": "[kənˈsɝtɪd]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "齊心協力的；一致的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "joint",
+          "ipa": "[dʒɔɪnt]",
+          "meaning_zh": "共有的，共同的",
+          "pos": "adjective"
+        },
+        {
+          "word": "collaborative",
+          "ipa": "[kəˈlæbərətɪv]",
+          "meaning_zh": "合作的，協作的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a concerted effort",
+          "meaning_zh": "齊心協力"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The two carmakers made a concerted effort to jointly develop a new engine.",
+          "zh": "兩家汽車製造商齊心協力，共同開發出一款新型引擎。"
+        }
+      ]
+    },
+    "exquisite": {
+      "word": "exquisite",
+      "ipa": "[ɪkˈskwɪzɪt]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "講究的；製作精良的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "elegant",
+          "ipa": "[ˈɛləgənt]",
+          "meaning_zh": "優雅的，優美的",
+          "pos": "adjective"
+        },
+        {
+          "word": "superb",
+          "ipa": "[sʊˈpɝb]",
+          "meaning_zh": "傑出的，極好的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Her flat is furnished with exquisite taste.",
+          "zh": "她的公寓布置得相當講究。"
+        }
+      ]
+    },
+    "iconic": {
+      "word": "iconic",
+      "ipa": "[aɪˈkɑnɪk]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "極度受歡迎的；非常有名的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "icon",
+          "ipa": "[ˈaɪkɑn]",
+          "meaning_zh": "偶像；圖示",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The Singapore Sling is an iconic cocktail of the colonial-style hotel.",
+          "zh": "新加坡司令是殖民風格酒店中相當受歡迎的一種雞尾酒。"
+        }
+      ]
+    },
+    "anonymous": {
+      "word": "anonymous",
+      "ipa": "[əˈnɑnəməs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "匿名的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "an anonymous source",
+          "meaning_zh": "匿名情報來源"
+        },
+        {
+          "phrase": "an anonymous gift",
+          "meaning_zh": "匿名贈禮"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Do you want your donation to be anonymous?",
+          "zh": "請問您希望匿名捐款嗎？"
+        }
+      ]
+    },
+    "commendable": {
+      "word": "commendable",
+      "ipa": "[kəˈmɛndəbəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "值得讚賞的；值得稱許的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "admirable",
+          "ipa": "[ˈædmərəbəl]",
+          "meaning_zh": "令人欽佩的",
+          "pos": "adjective"
+        },
+        {
+          "word": "laudable",
+          "ipa": "[ˈlɔdəbəl]",
+          "meaning_zh": "值得讚賞的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The rescue teams did commendable work in the flood-damaged area.",
+          "zh": "救災團隊在洪災區的行動值得讚賞。"
+        }
+      ]
+    },
+    "congenial": {
+      "word": "congenial",
+      "ipa": "[kənˈdʒinjəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "怡人的；友善的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The small village is a congenial place for raising children.",
+          "zh": "這個小村莊是個適合養育孩子的好地方。"
+        }
+      ]
+    },
+    "cumulative": {
+      "word": "cumulative",
+      "ipa": "[ˈkjumjʊlətɪv]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "累積的，漸增的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "cumulate",
+          "ipa": "[ˈkjumjəˌlet]",
+          "meaning_zh": "累積；收集",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "How do you plan to deal with your cumulative debts?",
+          "zh": "你打算怎麼處理日益累積的債務？"
+        }
+      ]
+    },
+    "touching": {
+      "word": "touching",
+      "ipa": "[ˈtʌtʃɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "動人的，感人的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "moving",
+          "ipa": "[ˈmuvɪŋ]",
+          "meaning_zh": "動人的，感人的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a touching speech",
+          "meaning_zh": "感人的演講"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Her singing was the most touching part of the ceremony.",
+          "zh": "她的演唱是整場典禮最動人的部分。"
+        }
+      ]
+    },
+    "sweeping": {
+      "word": "sweeping",
+      "ipa": "[ˈswipɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "寬闊的；影響廣泛的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "broad",
+          "ipa": "[brɔd]",
+          "meaning_zh": "寬闊的；各式各樣的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a sweeping victory",
+          "meaning_zh": "大獲全勝"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You can enjoy a sweeping view of the city from here.",
+          "zh": "你可以從這裡飽覽城市全景。"
+        }
+      ]
+    },
+    "optimal": {
+      "word": "optimal",
+      "ipa": "[ˈɑptəməl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "最佳的，最理想的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "optimize",
+          "ipa": "[ˈɑptəˌmaɪz]",
+          "meaning_zh": "優化；充分利用",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We must look for the optimal timing to promote our new product.",
+          "zh": "我們必須找個最佳時機推銷新產品。"
+        }
+      ]
+    },
+    "pivotal": {
+      "word": "pivotal",
+      "ipa": "[ˈpɪvətl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "關鍵的，核心的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Exposure to social media is pivotal to our sales campaigns.",
+          "zh": "在社群媒體上曝光對於我們的銷售活動來說非常重要。"
+        }
+      ]
+    },
+    "ubiquitous": {
+      "word": "ubiquitous",
+      "ipa": "[juˈbɪkwətəs]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "無所不在的，隨處可見的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "omnipresent",
+          "ipa": "[ˌɑmnɪˈprɛznt]",
+          "meaning_zh": "無所不在的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Free WiFi spots in the city are ubiquitous, from cafes to public spaces.",
+          "zh": "這座城市從咖啡廳到公共場所，到處都有免費無線網路。"
+        }
+      ]
+    },
+    "prevailing": {
+      "word": "prevailing",
+      "ipa": "[prɪˈvelɪŋ]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "流行的；占優勢的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prevalent",
+          "ipa": "[ˈprɛvələnt]",
+          "meaning_zh": "流行的；普遍的",
+          "pos": "adjective"
+        },
+        {
+          "word": "prevail",
+          "ipa": "[prɪˈvel]",
+          "meaning_zh": "流行；占優勢",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Visiting locations of famous scenes is a prevailing trend among young moviegoers.",
+          "zh": "拜訪著名場景的拍攝地點在年輕影迷族群中蔚為風潮。"
+        }
+      ]
+    },
+    "agile": {
+      "word": "agile",
+      "ipa": "[ˈædʒəl]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "敏銳的；敏捷的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "astute",
+          "ipa": "[əˈstjut]",
+          "meaning_zh": "敏銳的；精明的",
+          "pos": "adjective"
+        },
+        {
+          "word": "shrewd",
+          "ipa": "[ʃrud]",
+          "meaning_zh": "明智的，精明的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The investor was agile enough to sell all her stocks just before the crash.",
+          "zh": "那名投資人相當敏銳，在股市崩盤前夕賣掉所有股票。"
+        }
+      ]
+    },
+    "robust": {
+      "word": "robust",
+      "ipa": "[roˈbʌst]",
+      "class_type": [
+        {
+          "pos": "adjective",
+          "meaning_zh": "蓬勃發展的，茁壯的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "vigorous",
+          "ipa": "[ˈvɪgərəs]",
+          "meaning_zh": "充滿活力的，精力旺盛的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The CEO pledged the company would see robust growth next year.",
+          "zh": "執行長保證公司明年將強勁成長。"
+        }
+      ]
+    }
+  }
+}

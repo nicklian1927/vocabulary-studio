@@ -1,0 +1,809 @@
+{
+  "title": "名詞 Level 1 第 1 組（頁碼 90-91）",
+  "active_pack_id": "noun_level1_sec_01_90_91",
+  "description": "",
+  "range": "1-20",
+  "words": {
+    "duty": {
+      "word": "duty",
+      "ipa": "[ˈdjutɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "工作，職責；責任"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "task",
+          "ipa": "[tæsk]",
+          "meaning_zh": "任務；工作",
+          "pos": "noun"
+        },
+        {
+          "word": "mission",
+          "ipa": "[ˈmɪʃən]",
+          "meaning_zh": "任務，使命",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "on-call duty",
+          "meaning_zh": "值班職責（維運／SRE）"
+        },
+        {
+          "phrase": "core duty",
+          "meaning_zh": "核心職責"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The boss gave me an overseas duty.",
+          "zh": "老闆交給我一項海外的工作。"
+        },
+        {
+          "en": "Rotating on-call duty is shared across the backend engineering team.",
+          "zh": "後端工程團隊輪流分擔值班職責。"
+        }
+      ]
+    },
+    "policy": {
+      "word": "policy",
+      "ipa": "[ˈpɑləsɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "政策，方針"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "strategy",
+          "ipa": "[ˈstrætədʒɪ]",
+          "meaning_zh": "策略，對策",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an insurance policy",
+          "meaning_zh": "保險契約，保單"
+        },
+        {
+          "phrase": "retry policy",
+          "meaning_zh": "重試策略"
+        },
+        {
+          "phrase": "access control policy",
+          "meaning_zh": "存取控制政策"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Keep in mind that some company policies will change next week.",
+          "zh": "請記得公司的部分政策將在下週更動。"
+        },
+        {
+          "en": "We updated the API retry policy to prevent cascading failures during traffic spikes.",
+          "zh": "我們更新了 API 重試策略，以避免流量尖峰時發生連鎖故障。"
+        }
+      ]
+    },
+    "room": {
+      "word": "room",
+      "ipa": "[rum]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "空間；房間"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "space",
+          "ipa": "[spes]",
+          "meaning_zh": "空間；宇宙",
+          "pos": "noun"
+        },
+        {
+          "word": "capacity",
+          "ipa": "[kəˈpæsətɪ]",
+          "meaning_zh": "容納空間；能力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "room for growth",
+          "meaning_zh": "成長空間"
+        },
+        {
+          "phrase": "headroom",
+          "meaning_zh": "容量餘裕／效能空間"
+        },
+        {
+          "phrase": "room for optimization",
+          "meaning_zh": "最佳化空間"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We'll make room for new seasonal items.",
+          "zh": "我們會為新的季節性商品騰出空間。"
+        },
+        {
+          "en": "There is still room for optimization in our database query execution plans.",
+          "zh": "我們的資料庫查詢執行計畫仍有最佳化空間。"
+        }
+      ]
+    },
+    "factor": {
+      "word": "factor",
+      "ipa": "[ˈfæktɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "因素；要素"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "an important / key factor in A",
+          "meaning_zh": "A 的重要元素"
+        },
+        {
+          "phrase": "factor in A",
+          "meaning_zh": "將 A 算進去"
+        },
+        {
+          "phrase": "bottleneck factor",
+          "meaning_zh": "瓶頸因素"
+        },
+        {
+          "phrase": "factor in latency",
+          "meaning_zh": "將延遲算進去"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Price isn't the most important factor in selling furniture.",
+          "zh": "販售家具時，價格並非最重要的考量因素。"
+        },
+        {
+          "en": "We must factor in network latency when setting service timeouts.",
+          "zh": "設定服務逾時時間時，必須將網路延遲算進去。"
+        }
+      ]
+    },
+    "fun": {
+      "word": "fun",
+      "ipa": "[fʌn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "樂趣；玩笑"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "entertainment",
+          "ipa": "[ˌɛntɚˈtenmənt]",
+          "meaning_zh": "娛樂；餘興節目",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have fun",
+          "meaning_zh": "玩得高興"
+        },
+        {
+          "phrase": "for fun",
+          "meaning_zh": "為了好玩"
+        },
+        {
+          "phrase": "proof of concept for fun",
+          "meaning_zh": "純粹實驗性質的概念驗證"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I always have fun learning new things.",
+          "zh": "我總是樂於學習新事物。"
+        },
+        {
+          "en": "I built a small CLI tool for fun over the weekend to automate log parsing.",
+          "zh": "我週末為了好玩寫了一個小型 CLI 工具，用來自動化解析日誌。"
+        }
+      ]
+    },
+    "rest": {
+      "word": "rest",
+      "ipa": "[rɛst]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 休息 / 動 休息"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "break",
+          "ipa": "[brek]",
+          "meaning_zh": "暫停；休息",
+          "pos": "noun"
+        },
+        {
+          "word": "repose",
+          "ipa": "[rɪˈpoz]",
+          "meaning_zh": "休息；臥床",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "take a rest",
+          "meaning_zh": "休息"
+        },
+        {
+          "phrase": "take a brief rest",
+          "meaning_zh": "稍作休息"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You should go home and take a good rest.",
+          "zh": "你應該回家好好休息。"
+        },
+        {
+          "en": "Let's take a ten-minute rest before diving into the architecture review.",
+          "zh": "在深入架構審查之前，我们先休息十分鐘。"
+        }
+      ]
+    },
+    "fee": {
+      "word": "fee",
+      "ipa": "[fi]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "費用"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "charge",
+          "ipa": "[tʃɑrdʒ]",
+          "meaning_zh": "收費；費用",
+          "pos": "noun"
+        },
+        {
+          "word": "dues",
+          "ipa": "[djuz]",
+          "meaning_zh": "應付款",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "transaction fee",
+          "meaning_zh": "交易手續費"
+        },
+        {
+          "phrase": "API usage fee",
+          "meaning_zh": "API 使用費"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The admission fee is €6 for adults.",
+          "zh": "成人的入場費用是六歐元。"
+        },
+        {
+          "en": "The payment gateway charges a small processing fee per transaction.",
+          "zh": "金流閘道會針對每筆交易收取一筆小額處理費。"
+        }
+      ]
+    },
+    "role": {
+      "word": "role",
+      "ipa": "[rol]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "角色"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "part",
+          "ipa": "[pɑrt]",
+          "meaning_zh": "角色；部分",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "play a role in A",
+          "meaning_zh": "在 A 中扮演角色"
+        },
+        {
+          "phrase": "key role in architecture",
+          "meaning_zh": "在架構中扮演關鍵角色"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Mr. Taylor wasn't certain what his role in the project was.",
+          "zh": "泰勒先生不太確定自己在這項企劃中扮演什麼樣的角色。"
+        },
+        {
+          "en": "Message queues play a critical role in decoupling asynchronous services.",
+          "zh": "訊息佇列在解耦非同步服務中扮演關鍵角色。"
+        }
+      ]
+    },
+    "decade": {
+      "word": "decade",
+      "ipa": "[ˈdɛked]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "十年"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "over the past decade",
+          "meaning_zh": "過去十年來"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I've worked as a broadcaster for three decades.",
+          "zh": "我已經當廣播員 30 年了。"
+        },
+        {
+          "en": "Enterprise software has shifted from monoliths to cloud-native systems over the past decade.",
+          "zh": "過去十年來，企業軟體已從單體式架構轉向雲原生系統。"
+        }
+      ]
+    },
+    "delay": {
+      "word": "delay",
+      "ipa": "[dɪˈle]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 延誤，耽擱 / 動 延誤"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "delayed",
+          "ipa": "[dɪˈled]",
+          "meaning_zh": "延誤的，耽擱的",
+          "pos": "adjective"
+        },
+        {
+          "word": "postponement",
+          "ipa": "[postˈponmənt]",
+          "meaning_zh": "延期的，延遲",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "deployment delay",
+          "meaning_zh": "部署延誤"
+        },
+        {
+          "phrase": "without delay",
+          "meaning_zh": "立即、毫不延遲"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "After a delay of three hours, the plane finally took off.",
+          "zh": "飛機誤點三小時後終於起飛了。"
+        },
+        {
+          "en": "A failed migration script caused a two-hour release delay.",
+          "zh": "失敗的遷移腳本導致發布延誤了兩小時。"
+        }
+      ]
+    },
+    "field": {
+      "word": "field",
+      "ipa": "[fild]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "領域，範疇"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "area",
+          "ipa": "[ˈɛrɪə]",
+          "meaning_zh": "領域；面積",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "in the field of A",
+          "meaning_zh": "在 A 的領域"
+        },
+        {
+          "phrase": "in the field of distributed systems",
+          "meaning_zh": "在分散式系統領域"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "He hopes to find work in the field of advertising.",
+          "zh": "他想在廣告業找工作。"
+        },
+        {
+          "en": "She specializes in the field of high-concurrency backend engineering.",
+          "zh": "她專精於高併發後端工程領域。"
+        }
+      ]
+    },
+    "public": {
+      "word": "public",
+      "ipa": "[ˈpʌblɪk]",
+      "class_type": [
+        {
+          "pos": "noun / adjective",
+          "meaning_zh": "名 民眾，大眾 / 形 公眾的，公共的"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "the public",
+          "meaning_zh": "一般民眾、大眾"
+        },
+        {
+          "phrase": "in public",
+          "meaning_zh": "當眾；公開地"
+        },
+        {
+          "phrase": "public API",
+          "meaning_zh": "公開 API"
+        },
+        {
+          "phrase": "public release",
+          "meaning_zh": "公開發布"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The garden is closed to the public during the winter season.",
+          "zh": "這座花園在冬天不開放民眾參觀。"
+        },
+        {
+          "en": "We documented all breaking changes before opening the public beta.",
+          "zh": "在開放公開測試版之前，我們記錄了所有不相容變更。"
+        }
+      ]
+    },
+    "quality": {
+      "word": "quality",
+      "ipa": "[ˈkwɑlətɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "品質"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "quantity",
+          "ipa": "[ˈkwɑntətɪ]",
+          "meaning_zh": "數量",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "quality control",
+          "meaning_zh": "品質控管"
+        },
+        {
+          "phrase": "quality of life",
+          "meaning_zh": "生活品質"
+        },
+        {
+          "phrase": "code quality",
+          "meaning_zh": "程式碼品質"
+        },
+        {
+          "phrase": "data quality",
+          "meaning_zh": "資料品質"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "\"Quality first\" is our company's motto.",
+          "zh": "「品質第一」是我們公司的座右銘。"
+        },
+        {
+          "en": "Automated tests and code reviews keep our production code quality high.",
+          "zh": "自動化測試與程式碼審查讓我們的正式環境程式碼品質維持在高水準。"
+        }
+      ]
+    },
+    "addition": {
+      "word": "addition",
+      "ipa": "[əˈdɪʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "新增的人或物；附加"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "add",
+          "ipa": "[æd]",
+          "meaning_zh": "增加；相加",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a welcome addition to the team",
+          "meaning_zh": "團隊中受歡迎的新成員／新功能"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "You are a valuable addition to our department.",
+          "zh": "你是我們部門的重要新血。"
+        },
+        {
+          "en": "Real-time alerting is a valuable addition to our observability stack.",
+          "zh": "即時告警是我們可觀測性技術堆疊中很有價值的補充。"
+        }
+      ]
+    },
+    "move": {
+      "word": "move",
+      "ipa": "[muv]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "對策；移動"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "action",
+          "ipa": "[ˈækʃən]",
+          "meaning_zh": "行動",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a next move",
+          "meaning_zh": "下一步"
+        },
+        {
+          "phrase": "strategic move",
+          "meaning_zh": "策略性舉措"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I think buying that startup is a smart move.",
+          "zh": "我認為收購那間新創公司是明智之舉。"
+        },
+        {
+          "en": "Migrating to containerized deployments was a smart move for scalability.",
+          "zh": "為了擴充性而遷移至容器化部署是明智之舉。"
+        }
+      ]
+    },
+    "matter": {
+      "word": "matter",
+      "ipa": "[ˈmætɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "問題；事情"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "affair",
+          "ipa": "[əˈfɛr]",
+          "meaning_zh": "事情；事務",
+          "pos": "noun"
+        },
+        {
+          "word": "problem",
+          "ipa": "[ˈprɑbləm]",
+          "meaning_zh": "問題；麻煩人物",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a different matter",
+          "meaning_zh": "另一回事"
+        },
+        {
+          "phrase": "What's the matter?",
+          "meaning_zh": "怎麼回事？出了什麼問題？"
+        },
+        {
+          "phrase": "a critical matter",
+          "meaning_zh": "關鍵問題"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Lack of funds is another matter we must discuss.",
+          "zh": "缺乏資金是我們得討論的另一個問題。"
+        },
+        {
+          "en": "Data consistency across microservices is a matter we need to resolve early.",
+          "zh": "微服務之間的資料一致性是我們需要及早解決的問題。"
+        }
+      ]
+    },
+    "stuff": {
+      "word": "stuff",
+      "ipa": "[stʌf]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "東西；材料"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "sweet stuff",
+          "meaning_zh": "甜食"
+        },
+        {
+          "phrase": "fishing stuff",
+          "meaning_zh": "釣魚用具"
+        },
+        {
+          "phrase": "legacy stuff",
+          "meaning_zh": "遺留的舊系統／舊程式"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I have a weakness for sweet stuff.",
+          "zh": "我非常喜歡甜食。"
+        },
+        {
+          "en": "We still maintain some legacy stuff from the first product version.",
+          "zh": "我們仍在維護第一版產品留下的部分舊系統。"
+        }
+      ]
+    },
+    "line": {
+      "word": "line",
+      "ipa": "[laɪn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "商品類別；線條"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "brand",
+          "ipa": "[brænd]",
+          "meaning_zh": "品牌",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "product line",
+          "meaning_zh": "產品線"
+        },
+        {
+          "phrase": "command line",
+          "meaning_zh": "命令列"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our new line of sport shoes is selling well.",
+          "zh": "我們的新款運動鞋賣得很好。"
+        },
+        {
+          "en": "The new SaaS product line targets mid-sized enterprise clients.",
+          "zh": "這條新的 SaaS 產品線鎖定中型企業客戶。"
+        }
+      ]
+    },
+    "unit": {
+      "word": "unit",
+      "ipa": "[ˈjunɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "一個；單位"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "price per unit / unit price",
+          "meaning_zh": "單價"
+        },
+        {
+          "phrase": "a sink unit",
+          "meaning_zh": "整套洗手台設備"
+        },
+        {
+          "phrase": "unit test",
+          "meaning_zh": "單元測試"
+        },
+        {
+          "phrase": "business unit",
+          "meaning_zh": "事業單位"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We are still negotiating with the vendor on price per unit.",
+          "zh": "我們還在跟供應商商量商品的單價。"
+        },
+        {
+          "en": "Every core service module must have deterministic unit tests.",
+          "zh": "每個核心服務模組都必須具備可預測的單元測試。"
+        }
+      ]
+    },
+    "amount": {
+      "word": "amount",
+      "ipa": "[əˈmaʊnt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "總額；數量"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "sum",
+          "ipa": "[sʌm]",
+          "meaning_zh": "總和；金額",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "a large amount of data",
+          "meaning_zh": "大量資料"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Maggie couldn't pay the full amount of the bill.",
+          "zh": "梅姬沒辦法全額支付這筆帳單。"
+        },
+        {
+          "en": "The ingestion pipeline processes a huge amount of event logs every minute.",
+          "zh": "資料攝取管線每分鐘處理大量事件日誌。"
+        }
+      ]
+    }
+  }
+}

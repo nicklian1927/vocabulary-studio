@@ -1,0 +1,955 @@
+{
+  "title": "動詞 Level 1 第 1 組（頁碼 2-3）",
+  "active_pack_id": "verb_level1_sec_01_2_3",
+  "description": "",
+  "range": "1-20",
+  "words": {
+    "apply": {
+      "word": "apply",
+      "ipa": "",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "申請；應徵；應用"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "application",
+          "ipa": "[ˌæpləˈkeʃən]",
+          "meaning_zh": "申請（書）；應用",
+          "pos": "noun"
+        },
+        {
+          "word": "applicant",
+          "ipa": "[ˈæpləkənt]",
+          "meaning_zh": "申請者；應徵者",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "apply rate limits",
+          "meaning_zh": "套用速率限制"
+        },
+        {
+          "phrase": "apply a patch",
+          "meaning_zh": "套用修補程式"
+        },
+        {
+          "phrase": "apply for a role",
+          "meaning_zh": "應徵職位"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We should apply the rate limits to the public API immediately.",
+          "zh": "我們應該立即將速率限制套用到公開 API 上。"
+        },
+        {
+          "en": "The on-call engineer applied the hotfix to the production cluster right away.",
+          "zh": "值班工程師立刻將緊急修補程式套用到正式環境叢集。"
+        }
+      ]
+    },
+    "submit": {
+      "word": "submit",
+      "ipa": "[səbˈmɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提交；提案"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "submission",
+          "ipa": "[səbˈmɪʃən]",
+          "meaning_zh": "提交",
+          "pos": "noun"
+        },
+        {
+          "word": "hand in...",
+          "ipa": "",
+          "meaning_zh": "提交…",
+          "pos": "verb"
+        },
+        {
+          "word": "propose",
+          "ipa": "[prəˈpoz]",
+          "meaning_zh": "提案，建議",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "submit a PR",
+          "meaning_zh": "提交 Pull Request"
+        },
+        {
+          "phrase": "submit a ticket",
+          "meaning_zh": "提交工單"
+        },
+        {
+          "phrase": "submit the report",
+          "meaning_zh": "提交報告"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please submit your pull request before the code freeze this afternoon.",
+          "zh": "請在今天下午程式碼凍結前提交你的 Pull Request。"
+        },
+        {
+          "en": "Our customer support team submitted a high-priority ticket for the billing bug.",
+          "zh": "我們的客服團隊針對計費錯誤提交了一張高優先級工單。"
+        }
+      ]
+    },
+    "discuss": {
+      "word": "discuss",
+      "ipa": "[dɪˈskʌs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "討論；闡述"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "talk over...",
+          "ipa": "",
+          "meaning_zh": "討論…，商量…",
+          "pos": "verb"
+        },
+        {
+          "word": "debate",
+          "ipa": "[dɪˈbet]",
+          "meaning_zh": "議論；辯論",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "discuss trade-offs",
+          "meaning_zh": "討論技術取捨"
+        },
+        {
+          "phrase": "discuss scope",
+          "meaning_zh": "討論需求範圍"
+        },
+        {
+          "phrase": "architecture discussion",
+          "meaning_zh": "架構討論"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Let's discuss the architectural trade-offs before we finalize the design doc.",
+          "zh": "在定案設計文件之前，我們先討論一下架構上的取捨。"
+        },
+        {
+          "en": "The engineering lead discussed the project scope with the product manager yesterday.",
+          "zh": "工程主管昨天與產品經理討論了專案的需求範圍。"
+        }
+      ]
+    },
+    "ship": {
+      "word": "ship",
+      "ipa": "[ʃɪp]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "寄出；運送"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "shipment",
+          "ipa": "[ˈʃɪpmənt]",
+          "meaning_zh": "運輸；裝載的貨物",
+          "pos": "noun"
+        },
+        {
+          "word": "deliver",
+          "ipa": "[dɪˈlɪvɚ]",
+          "meaning_zh": "運送；投遞",
+          "pos": "verb"
+        },
+        {
+          "word": "transport",
+          "ipa": "[trænsˈpɔrt]",
+          "meaning_zh": "運輸；輸送",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "ship to production",
+          "meaning_zh": "發布至正式環境"
+        },
+        {
+          "phrase": "ship fast",
+          "meaning_zh": "快速交付上線"
+        },
+        {
+          "phrase": "shipped on schedule",
+          "meaning_zh": "依排程出貨／發布"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We are ready to ship the new payment service to the production environment.",
+          "zh": "我們已經準備好將新的支付服務發布到正式環境。"
+        },
+        {
+          "en": "Our backend team shipped the refactored notification pipeline right on schedule.",
+          "zh": "我們的後端團隊準時將重構後的通知管線交付上線了。"
+        }
+      ]
+    },
+    "release": {
+      "word": "release",
+      "ipa": "[rɪˈlis]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "發行，發布"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "announce",
+          "ipa": "[əˈnaʊns]",
+          "meaning_zh": "公開宣布，發布",
+          "pos": "verb"
+        },
+        {
+          "word": "launch",
+          "ipa": "[lɔntʃ]",
+          "meaning_zh": "推出；發起",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "release a hotfix",
+          "meaning_zh": "發布緊急修補"
+        },
+        {
+          "phrase": "release notes",
+          "meaning_zh": "版本發布說明"
+        },
+        {
+          "phrase": "canary release",
+          "meaning_zh": "金絲雀灰度發布"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The DevOps team will release the security patch during the maintenance window.",
+          "zh": "DevOps 團隊將在維護時段發布這個安全性修補程式。"
+        },
+        {
+          "en": "The canary release looks healthy across all regional Kubernetes clusters.",
+          "zh": "灰度發布在所有區域的 Kubernetes 叢集中看起來都很正常。"
+        }
+      ]
+    },
+    "promote": {
+      "word": "promote",
+      "ipa": "[prəˈmot]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "宣傳；升遷"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "promotion",
+          "ipa": "[prəˈmoʃən]",
+          "meaning_zh": "推銷；晉升",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "promote to production",
+          "meaning_zh": "晉升／推送至正式環境"
+        },
+        {
+          "phrase": "promote a feature",
+          "meaning_zh": "推廣功能"
+        },
+        {
+          "phrase": "get promoted",
+          "meaning_zh": "獲得升遷"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The release manager promoted the verified build from staging to production.",
+          "zh": "發布經理將通過驗證的建置版本從預備環境推送至正式環境。"
+        },
+        {
+          "en": "Our marketing team plans to promote this enterprise feature next quarter.",
+          "zh": "我們的行銷團隊計畫在下一季推廣這項企業級功能。"
+        }
+      ]
+    },
+    "provide": {
+      "word": "provide",
+      "ipa": "[prəˈvaɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "提供"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "provision",
+          "ipa": "[prəˈvɪʒən]",
+          "meaning_zh": "供給；條款",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "provide context",
+          "meaning_zh": "提供上下文背景"
+        },
+        {
+          "phrase": "provide stack traces",
+          "meaning_zh": "提供堆疊追蹤"
+        },
+        {
+          "phrase": "provide SLA guarantees",
+          "meaning_zh": "提供 SLA 保證"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Please provide the full error logs from the gateway so we can trace the failure.",
+          "zh": "請提供來自閘道器的完整錯誤日誌，以便我們追蹤失敗原因。"
+        },
+        {
+          "en": "The QA engineer provided clear reproduction steps in the bug report.",
+          "zh": "QA 工程師在錯誤報告中提供了清楚的重現步驟。"
+        }
+      ]
+    },
+    "charge": {
+      "word": "charge",
+      "ipa": "[tʃɑrdʒ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "收費；充電；控告"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "charge per request",
+          "meaning_zh": "按請求次數計費"
+        },
+        {
+          "phrase": "usage-based charge",
+          "meaning_zh": "用量計費"
+        },
+        {
+          "phrase": "charge a fee",
+          "meaning_zh": "收取費用"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our billing engine charges enterprise clients based on their monthly API calls.",
+          "zh": "我們的計費引擎會根據企業客戶每月的 API 呼叫次數收費。"
+        },
+        {
+          "en": "The payment gateway accidentally charged the customer's credit card twice today.",
+          "zh": "支付閘道今天意外對該客戶的信用卡重複扣款了兩次。"
+        }
+      ]
+    },
+    "appreciate": {
+      "word": "appreciate",
+      "ipa": "[əˈpriʃɪˌet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "感激；賞識；升值"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "praise",
+          "ipa": "[prez]",
+          "meaning_zh": "讚美；歌頌",
+          "pos": "verb"
+        },
+        {
+          "word": "laud",
+          "ipa": "[lɔd]",
+          "meaning_zh": "讚美",
+          "pos": "verb"
+        },
+        {
+          "word": "depreciate",
+          "ipa": "[dɪˈpriʃɪˌet]",
+          "meaning_zh": "貶值",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "appreciate the heads-up",
+          "meaning_zh": "感謝事前提醒"
+        },
+        {
+          "phrase": "appreciate the review",
+          "meaning_zh": "感謝協助審查"
+        },
+        {
+          "phrase": "appreciate your input",
+          "meaning_zh": "感謝提供意見"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "I really appreciate the quick heads-up regarding the upstream database maintenance.",
+          "zh": "我非常感謝你針對上游資料庫維護所做的及時事前提醒。"
+        },
+        {
+          "en": "We appreciate your thorough code review on the distributed lock implementation.",
+          "zh": "我們非常感謝你對分散式鎖實作所進行的詳細程式碼審查。"
+        }
+      ]
+    },
+    "accept": {
+      "word": "accept",
+      "ipa": "[əkˈsɛpt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "接受，同意"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "acceptable",
+          "ipa": "[əkˈsɛptəbəl]",
+          "meaning_zh": "可接受的",
+          "pos": "adjective"
+        },
+        {
+          "word": "acceptance",
+          "ipa": "[əkˈsɛptəns]",
+          "meaning_zh": "認同，接納",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "accept traffic",
+          "meaning_zh": "接收流量"
+        },
+        {
+          "phrase": "accept the offer",
+          "meaning_zh": "接受聘書／報價"
+        },
+        {
+          "phrase": "acceptance criteria",
+          "meaning_zh": "驗收標準"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The overloaded node stopped accepting new incoming traffic until its queue drained.",
+          "zh": "過載的節點在佇列消化完畢前，已停止接收新的連入流量。"
+        },
+        {
+          "en": "The enterprise client officially accepted our technical proposal this morning.",
+          "zh": "該企業客戶今天早上正式接受了我們的技術提案。"
+        }
+      ]
+    },
+    "approve": {
+      "word": "approve",
+      "ipa": "[əˈpruv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "贊成；批准"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "approval",
+          "ipa": "[əˈpruvəl]",
+          "meaning_zh": "贊成；批准",
+          "pos": "noun"
+        },
+        {
+          "word": "disapprove",
+          "ipa": "[ˌdɪsəˈpruv]",
+          "meaning_zh": "不贊成",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "approve the PR",
+          "meaning_zh": "核准 Pull Request"
+        },
+        {
+          "phrase": "approve budget",
+          "meaning_zh": "核准預算"
+        },
+        {
+          "phrase": "pending approval",
+          "meaning_zh": "待核准"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Could you please approve this pull request once the integration tests pass?",
+          "zh": "整合測試通過後，你可以幫忙核准這個 Pull Request 嗎？"
+        },
+        {
+          "en": "The finance committee approved our cloud infrastructure budget for next year.",
+          "zh": "財務委員會今天核准了我們明年的雲端基礎設施預算。"
+        }
+      ]
+    },
+    "adopt": {
+      "word": "adopt",
+      "ipa": "[əˈdɑpt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "採取，採納"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "adoption",
+          "ipa": "[əˈdɑpʃən]",
+          "meaning_zh": "採取，採納",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "adopt best practices",
+          "meaning_zh": "採用最佳實踐"
+        },
+        {
+          "phrase": "adopt a standard",
+          "meaning_zh": "採納標準"
+        },
+        {
+          "phrase": "wide adoption",
+          "meaning_zh": "廣泛採用"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We decided to adopt an asynchronous messaging architecture to decouple the services.",
+          "zh": "我們決定採用非同步訊息架構來解耦各個微服務。"
+        },
+        {
+          "en": "The entire engineering department adopted the new API security guidelines last month.",
+          "zh": "整個工程部門上個月採納了新的 API 資安規範。"
+        }
+      ]
+    },
+    "increase": {
+      "word": "increase",
+      "ipa": "[ɪnˈkris] / [ˈɪnkris]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 增加；增強 / 名 增加"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "boost",
+          "ipa": "[bust]",
+          "meaning_zh": "提高，增強",
+          "pos": "verb"
+        },
+        {
+          "word": "soar",
+          "ipa": "[sɔr]",
+          "meaning_zh": "驟升，暴增",
+          "pos": "verb"
+        },
+        {
+          "word": "decrease",
+          "ipa": "[dɪˈkris]",
+          "meaning_zh": "減少，下降",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "increase throughput",
+          "meaning_zh": "提升吞吐量"
+        },
+        {
+          "phrase": "increase concurrency",
+          "meaning_zh": "提高併發度"
+        },
+        {
+          "phrase": "increase conversion",
+          "meaning_zh": "提升轉換率"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We need to increase the worker thread pool size to handle the holiday traffic spike.",
+          "zh": "我們需要調大工作執行緒池的規模，以應對假期的流量高峰。"
+        },
+        {
+          "en": "Our system throughput increased by forty percent after we tuned the JVM garbage collector.",
+          "zh": "在我們調校 JVM 垃圾回收器之後，系統吞吐量提升了百分之四十。"
+        }
+      ]
+    },
+    "expand": {
+      "word": "expand",
+      "ipa": "[ɪkˈspænd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "擴大；擴張"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "expansion",
+          "ipa": "[ɪkˈspænʃən]",
+          "meaning_zh": "擴大；擴展",
+          "pos": "noun"
+        },
+        {
+          "word": "enlarge",
+          "ipa": "[ɪnˈlɑrdʒ]",
+          "meaning_zh": "擴大，放大",
+          "pos": "verb"
+        },
+        {
+          "word": "augment",
+          "ipa": "[ɔgˈmɛnt]",
+          "meaning_zh": "增加；提高",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "expand capacity",
+          "meaning_zh": "擴充容量"
+        },
+        {
+          "phrase": "expand test coverage",
+          "meaning_zh": "擴大測試覆蓋率"
+        },
+        {
+          "phrase": "market expansion",
+          "meaning_zh": "市場拓展"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The infrastructure team must expand the database storage capacity before the campaign.",
+          "zh": "基礎設施團隊必須在行銷活動前擴充資料庫的儲存容量。"
+        },
+        {
+          "en": "We should expand our unit test coverage before refactoring the core billing module.",
+          "zh": "在重構核心計費模組之前，我們應該先擴大單元測試的覆蓋率。"
+        }
+      ]
+    },
+    "require": {
+      "word": "require",
+      "ipa": "[rɪˈkwaɪr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "需要；要求"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "requirement",
+          "ipa": "[rɪˈkwaɪrmənt]",
+          "meaning_zh": "必要條件；必需品",
+          "pos": "noun"
+        },
+        {
+          "word": "necessitate",
+          "ipa": "[nəˈsɛsəˌtet]",
+          "meaning_zh": "使成為必要",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "require authentication",
+          "meaning_zh": "需要身分驗證"
+        },
+        {
+          "phrase": "system requirements",
+          "meaning_zh": "系統需求規格"
+        },
+        {
+          "phrase": "require rollback",
+          "meaning_zh": "需要回滾"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Every external API endpoint requires a valid authentication token in the header.",
+          "zh": "每個外部 API 端點都需要在標頭中帶入有效的驗證權杖。"
+        },
+        {
+          "en": "This critical schema migration error requires an immediate rollback to the previous version.",
+          "zh": "這個嚴重的資料庫結構遷移錯誤需要立即回滾到上一個版本。"
+        }
+      ]
+    },
+    "inquire": {
+      "word": "inquire",
+      "ipa": "[ɪnˈkwaɪr]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "詢問，打聽"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "inquiry",
+          "ipa": "[ˈɪnkwərɪ]",
+          "meaning_zh": "詢問，打聽",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "inquire about pricing",
+          "meaning_zh": "詢問定價方案"
+        },
+        {
+          "phrase": "inquire about status",
+          "meaning_zh": "詢問處理狀態"
+        },
+        {
+          "phrase": "customer inquiry",
+          "meaning_zh": "客戶詢問"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Several prospective clients called to inquire about our enterprise SLA pricing.",
+          "zh": "有幾位潛在客戶來電詢問我們的企業版 SLA 定價方案。"
+        },
+        {
+          "en": "The account manager inquired about the current status of the custom integration.",
+          "zh": "客戶經理詢問了客製化整合專案目前的處理進度。"
+        }
+      ]
+    },
+    "assign": {
+      "word": "assign",
+      "ipa": "[əˈsaɪn]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "指派；分配"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "allocate",
+          "ipa": "[ˈæləˌket]",
+          "meaning_zh": "分派；分配",
+          "pos": "verb"
+        },
+        {
+          "word": "appoint",
+          "ipa": "[əˈpɔɪnt]",
+          "meaning_zh": "任命；指定",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "assign an owner",
+          "meaning_zh": "指派負責人"
+        },
+        {
+          "phrase": "assign a priority",
+          "meaning_zh": "指派優先級"
+        },
+        {
+          "phrase": "assign a ticket",
+          "meaning_zh": "分派工單"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The engineering manager assigned a dedicated incident owner to coordinate the recovery.",
+          "zh": "工程經理指派了一位專責的事故負責人來協調系統復原工作。"
+        },
+        {
+          "en": "Please assign the P1 production outage ticket to me so I can start investigating.",
+          "zh": "請把這張 P1 正式環境中斷工單分派給我，讓我可以開始調查。"
+        }
+      ]
+    },
+    "designate": {
+      "word": "designate",
+      "ipa": "[ˈdɛzɪgˌnet]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "指派，指定"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "designation",
+          "ipa": "[ˌdɛzɪgˈneʃən]",
+          "meaning_zh": "指定",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "designate an on-call",
+          "meaning_zh": "指定值班人員"
+        },
+        {
+          "phrase": "designated backup",
+          "meaning_zh": "指定備援"
+        },
+        {
+          "phrase": "designate a lead",
+          "meaning_zh": "指定主責人"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We always designate a primary on-call engineer for each microservice domain.",
+          "zh": "我們都會為每個微服務領域指定一位主要的值班工程師。"
+        },
+        {
+          "en": "The consumer service reads messages directly from the designated dead-letter queue.",
+          "zh": "消費者服務會直接從指定的死信佇列中讀取訊息。"
+        }
+      ]
+    },
+    "indicate": {
+      "word": "indicate",
+      "ipa": "[ˈɪndəˌket]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "表明；標示"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "indicator",
+          "ipa": "[ˈɪndəˌketɚ]",
+          "meaning_zh": "指標",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "metrics indicate latency",
+          "meaning_zh": "指標顯示延遲"
+        },
+        {
+          "phrase": "logs indicate errors",
+          "meaning_zh": "日誌顯示錯誤"
+        },
+        {
+          "phrase": "key indicator",
+          "meaning_zh": "關鍵指標"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The Grafana metrics clearly indicate heavy row-level lock contention in the database.",
+          "zh": "Grafana 監控指標清楚顯示資料庫中存在嚴重的列級鎖競爭。"
+        },
+        {
+          "en": "The application logs indicate that the upstream payment gateway timed out repeatedly.",
+          "zh": "應用程式日誌顯示上游支付閘道器反覆發生連線逾時。"
+        }
+      ]
+    },
+    "imply": {
+      "word": "imply",
+      "ipa": "[ɪmˈplaɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "暗示，暗指"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "implicit",
+          "ipa": "[ɪmˈplɪsɪt]",
+          "meaning_zh": "委婉的",
+          "pos": "adjective"
+        },
+        {
+          "word": "suggest",
+          "ipa": "[səˈdʒɛst]",
+          "meaning_zh": "暗示；提議",
+          "pos": "verb"
+        },
+        {
+          "word": "allude",
+          "ipa": "[əˈlud]",
+          "meaning_zh": "影射，暗指",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "imply a breaking change",
+          "meaning_zh": "意味著破壞性變更"
+        },
+        {
+          "phrase": "imply higher cost",
+          "meaning_zh": "意味著更高成本"
+        },
+        {
+          "phrase": "implicit contract",
+          "meaning_zh": "隱含契約"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Removing that legacy field from the response implies a breaking change for mobile clients.",
+          "zh": "從回應中移除那個舊欄位意味著對行動端客戶會造成破壞性變更。"
+        },
+        {
+          "en": "A higher QPS target generally implies additional compute and caching infrastructure costs.",
+          "zh": "更高的 QPS 目標通常意味著需要額外的運算與快取基礎設施成本。"
+        }
+      ]
+    }
+  }
+}

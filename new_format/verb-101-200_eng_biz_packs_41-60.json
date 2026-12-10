@@ -1,0 +1,630 @@
+{
+  "title": "動詞 Level 2 第 1 組（頁碼 24-25）",
+  "active_pack_id": "verb_level2_sec_01_24_25",
+  "description": "",
+  "range": "41-60",
+  "words": {
+    "surround": {
+      "word": "surround",
+      "ipa": "[səˈraʊnd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "包圍，環繞"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "surroundings",
+          "ipa": "[səˈraʊndɪŋz]",
+          "meaning_zh": "周遭事物；生活環境",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be surrounded by A",
+          "meaning_zh": "被 A 包圍"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Allen is surrounded by paperwork every day and never seems to get things done.",
+          "zh": "艾倫每天被文書工作包圍，似乎永遠沒有做完的一天。"
+        }
+      ]
+    },
+    "reflect": {
+      "word": "reflect",
+      "ipa": "[rɪˈflɛkt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "反映；反射；深思"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reflective",
+          "ipa": "[rɪˈflɛktɪv]",
+          "meaning_zh": "反射的；沉思的",
+          "pos": "adjective"
+        },
+        {
+          "word": "mirror",
+          "ipa": "[ˈmɪrɚ]",
+          "meaning_zh": "反映；相似",
+          "pos": "verb"
+        },
+        {
+          "word": "contemplate",
+          "ipa": "[ˈkɑntəmˌplet]",
+          "meaning_zh": "沉思；打算",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Olivia's fine work reflects her intelligence.",
+          "zh": "奧莉維亞傑出的工作成果反映出她的聰明才智。"
+        }
+      ]
+    },
+    "persist": {
+      "word": "persist",
+      "ipa": "[pɚˈsɪst]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "執意；持續"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "persistent",
+          "ipa": "[pɚˈsɪstənt]",
+          "meaning_zh": "執意的；堅持不懈的",
+          "pos": "adjective"
+        },
+        {
+          "word": "persevere",
+          "ipa": "[ˌpɝsəˈvɪr]",
+          "meaning_zh": "鍥而不捨，堅持",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The president persists in his plan to move the headquarters to the city center.",
+          "zh": "董事長執意按照他的計畫，將公司總部遷到市中心。"
+        }
+      ]
+    },
+    "explore": {
+      "word": "explore",
+      "ipa": "[ɪkˈsplor]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "探測；探討"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exploration",
+          "ipa": "[ˌɛkspləˈreʃən]",
+          "meaning_zh": "探測；仔細研究",
+          "pos": "noun"
+        },
+        {
+          "word": "probe",
+          "ipa": "[prob]",
+          "meaning_zh": "追問；探測",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The scientists plan to explore every possibility of life on Mars.",
+          "zh": "科學家試圖探索火星上存在生命體的各種可能。"
+        }
+      ]
+    },
+    "strive": {
+      "word": "strive",
+      "ipa": "[straɪv]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "努力，力圖"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "strive to + V",
+          "meaning_zh": "努力做某事"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Hamwell Store clerks strive to answer all shopper questions.",
+          "zh": "漢威商店的店員努力回答所有顧客提出的問題。"
+        }
+      ]
+    },
+    "interact": {
+      "word": "interact",
+      "ipa": "[ˌɪntɚˈækt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "互動，交流"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "interactive",
+          "ipa": "[ˌɪntɚˈæktɪv]",
+          "meaning_zh": "交互的，互動的",
+          "pos": "adjective"
+        },
+        {
+          "word": "socialize",
+          "ipa": "[ˈsoʃəˌlaɪz]",
+          "meaning_zh": "交際，參加社交活動",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Robert was told that he should interact more with his colleagues.",
+          "zh": "羅伯特被提醒要多跟同事互動。"
+        }
+      ]
+    },
+    "accompany": {
+      "word": "accompany",
+      "ipa": "[əˈkʌmpənɪ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "陪伴；伴奏"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "go with...",
+          "ipa": "",
+          "meaning_zh": "伴隨…；同意…",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "an accompanying manual",
+          "meaning_zh": "附帶的使用手冊"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "My boss will accompany me to the client's office.",
+          "zh": "老闆會陪我去客戶的辦公室。"
+        }
+      ]
+    },
+    "stroll": {
+      "word": "stroll",
+      "ipa": "[strol]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 散步，閒逛 / 名 散步"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "wander",
+          "ipa": "[ˈwɑndɚ]",
+          "meaning_zh": "漫步，閒逛",
+          "pos": "verb"
+        },
+        {
+          "word": "saunter",
+          "ipa": "[ˈsɔntɚ]",
+          "meaning_zh": "漫步，閒逛",
+          "pos": "verb"
+        },
+        {
+          "word": "roam",
+          "ipa": "[rom]",
+          "meaning_zh": "漫步；遊蕩",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The couple strolled down the street toward the Seine.",
+          "zh": "那對夫妻沿著街道一路散步到塞納河畔。"
+        }
+      ]
+    },
+    "preside": {
+      "word": "preside",
+      "ipa": "[prɪˈzaɪd]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "主持；主導"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "chair",
+          "ipa": "[tʃɛr]",
+          "meaning_zh": "主持",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "preside over/at a meeting",
+          "meaning_zh": "主持會議"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "CEO Michelle Sykes will preside over the annual shareholders conference.",
+          "zh": "米雪．賽克斯執行長將主持年度股東大會。"
+        }
+      ]
+    },
+    "solicit": {
+      "word": "solicit",
+      "ipa": "[səˈlɪsɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "募資；請求"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "petition",
+          "ipa": "[pəˈtɪʃən]",
+          "meaning_zh": "請求；請願書",
+          "pos": "noun"
+        },
+        {
+          "word": "plead",
+          "ipa": "[plid]",
+          "meaning_zh": "求情；懇求",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The NPO is soliciting donations to raise and train guide dogs.",
+          "zh": "那個非營利組織正在募集捐款以飼養並訓練導盲犬。"
+        }
+      ]
+    },
+    "authorize": {
+      "word": "authorize",
+      "ipa": "[ˈɔθəˌraɪz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "授權；委託"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "authoritarian",
+          "ipa": "[əˌθɔrəˈtɛrɪən]",
+          "meaning_zh": "獨裁的，專制的",
+          "pos": "adjective"
+        },
+        {
+          "word": "authority",
+          "ipa": "[əˈθɔrətɪ]",
+          "meaning_zh": "當局；權威",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We are sorry, but you aren't authorized to access our website.",
+          "zh": "我們深感抱歉，但你並未取得造訪本網站的授權。"
+        }
+      ]
+    },
+    "endorse": {
+      "word": "endorse",
+      "ipa": "[ɪnˈdɔrs]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "認可；背書"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "endorsement",
+          "ipa": "[ɪnˈdɔrsmənt]",
+          "meaning_zh": "認可；背書",
+          "pos": "noun"
+        },
+        {
+          "word": "approve",
+          "ipa": "[əˈpruv]",
+          "meaning_zh": "認可；批准",
+          "pos": "verb"
+        },
+        {
+          "word": "support",
+          "ipa": "[səˈport]",
+          "meaning_zh": "支持；擁護",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "A plan to develop a new material has been endorsed by the board of directors.",
+          "zh": "開發新材料的計畫已經獲得董事會的認可。"
+        }
+      ]
+    },
+    "implement": {
+      "word": "implement",
+      "ipa": "[ˈɪmpləˌmɛnt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "付諸實行；貫徹"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "implementation",
+          "ipa": "[ˌɪmpləmɛnˈteʃən]",
+          "meaning_zh": "執行；實施",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "implement a policy",
+          "meaning_zh": "執行政策"
+        },
+        {
+          "phrase": "implement a reform",
+          "meaning_zh": "實施改革"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Our company gives awards for ideas that are implemented.",
+          "zh": "我們公司為付諸實行的點子提供獎勵。"
+        }
+      ]
+    },
+    "merge": {
+      "word": "merge",
+      "ipa": "[mɝdʒ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "企業合併；融合"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "merger",
+          "ipa": "[ˈmɝdʒɚ]",
+          "meaning_zh": "企業合併",
+          "pos": "noun"
+        },
+        {
+          "word": "affiliate",
+          "ipa": "[əˈfɪlɪˌet]",
+          "meaning_zh": "併入；附屬",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The car maker merged with its competitor after months of negotiations.",
+          "zh": "經過數月的協商後，那家汽車製造廠商跟競爭對手合併了。"
+        }
+      ]
+    },
+    "seal": {
+      "word": "seal",
+      "ipa": "[sil]",
+      "class_type": [
+        {
+          "pos": "verb / noun",
+          "meaning_zh": "動 達成協議；密封 / 名 印章；封（印）"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "finalize",
+          "ipa": "[ˈfaɪnəˌlaɪz]",
+          "meaning_zh": "最終敲定",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "seal a deal",
+          "meaning_zh": "達成協議"
+        },
+        {
+          "phrase": "seal an envelope",
+          "meaning_zh": "密封信件"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We finally sealed a deal with the city government.",
+          "zh": "我們總算和市政府達成協議了。"
+        }
+      ]
+    },
+    "unveil": {
+      "word": "unveil",
+      "ipa": "[ʌnˈvel]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "首次推出；揭幕；發表"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "conceal",
+          "ipa": "[kənˈsil]",
+          "meaning_zh": "隱藏，隱瞞",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Exhibitors at the International Telecom Show unveiled several interesting consumer services.",
+          "zh": "參展廠商在國際電信展上首次推出幾項有趣的顧客服務。"
+        }
+      ]
+    },
+    "expedite": {
+      "word": "expedite",
+      "ipa": "[ˈɛkspəˌdaɪt]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "加快；迅速完成"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "accelerate",
+          "ipa": "[ækˈsɛləˌret]",
+          "meaning_zh": "加速；促進",
+          "pos": "verb"
+        },
+        {
+          "word": "hasten",
+          "ipa": "[ˈhesn]",
+          "meaning_zh": "加快",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Customers may have orders expedited through an extra €5 charge.",
+          "zh": "顧客只要多付 5 歐元即可加快訂單完成速度。"
+        }
+      ]
+    },
+    "defer": {
+      "word": "defer",
+      "ipa": "[dɪˈfɝ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "延遲，延期"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "reschedule",
+          "ipa": "[riˈskɛdʒʊl]",
+          "meaning_zh": "延後還款；重新安排時間",
+          "pos": "verb"
+        },
+        {
+          "word": "shelve",
+          "ipa": "[ʃɛlv]",
+          "meaning_zh": "擱置；放在架上",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Mr. Forester deferred paying the bills until he got paid.",
+          "zh": "佛瑞斯特先生延遲繳納帳單，一直等到拿到薪水才付清。"
+        }
+      ]
+    },
+    "incur": {
+      "word": "incur",
+      "ipa": "[ɪnˈkɝ]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "遭受；引起"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "incur responsibility",
+          "meaning_zh": "承擔責任"
+        },
+        {
+          "phrase": "expenses incurred",
+          "meaning_zh": "產生的費用"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The corporation incurred substantial losses during the stock market crash.",
+          "zh": "這間公司在股市崩盤期間蒙受巨大損失。"
+        }
+      ]
+    },
+    "expose": {
+      "word": "expose",
+      "ipa": "[ɪkˈspoz]",
+      "class_type": [
+        {
+          "pos": "verb",
+          "meaning_zh": "使接觸；揭發"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "exposure",
+          "ipa": "[ɪkˈspoʒɚ]",
+          "meaning_zh": "接觸；曝光",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "be exposed to A",
+          "meaning_zh": "（常常）接觸 A"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Jan was always exposed to classical music as a child.",
+          "zh": "珍小時候常常接觸古典音樂。"
+        }
+      ]
+    }
+  }
+}

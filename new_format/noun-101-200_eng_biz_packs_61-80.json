@@ -1,0 +1,586 @@
+{
+  "title": "名詞 Level 2 第 1 組（頁碼 112-113）",
+  "active_pack_id": "noun_level2_sec_01_112_113",
+  "description": "",
+  "range": "61-80",
+  "words": {
+    "bias": {
+      "word": "bias",
+      "ipa": "[ˈbaɪəs]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "偏見；偏袒"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "prejudice",
+          "ipa": "[ˈprɛdʒədɪs]",
+          "meaning_zh": "偏見；歧視",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "have a bias against A",
+          "meaning_zh": "對 A 有偏見"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "We always hire or promote staff without any individual bias.",
+          "zh": "我們從不帶個人偏見雇用或提拔員工。"
+        }
+      ]
+    },
+    "fatigue": {
+      "word": "fatigue",
+      "ipa": "[fəˈtig]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "疲勞，勞累"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "tiredness",
+          "ipa": "[ˈtaɪərdnɪs]",
+          "meaning_zh": "疲勞，倦意",
+          "pos": "noun"
+        },
+        {
+          "word": "exhaustion",
+          "ipa": "[ɪgˈzɔstʃən]",
+          "meaning_zh": "精疲力竭，疲憊",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Neal had to quit his job because he was suffering from severe fatigue.",
+          "zh": "由於尼爾飽受極度疲勞所苦，不得不辭掉工作。"
+        }
+      ]
+    },
+    "plight": {
+      "word": "plight",
+      "ipa": "[plaɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "困境"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "difficulty",
+          "ipa": "[ˈdɪfəkʌltɪ]",
+          "meaning_zh": "困難，難處",
+          "pos": "noun"
+        },
+        {
+          "word": "predicament",
+          "ipa": "[prɪˈdɪkəmənt]",
+          "meaning_zh": "困境，窘境",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Our company is now in a terrible plight, as it has lost substantial market share.",
+          "zh": "我們公司喪失了龐大的市占率，現在的處境非常艱辛。"
+        }
+      ]
+    },
+    "remedy": {
+      "word": "remedy",
+      "ipa": "[ˈrɛmədɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "補救辦法；治療"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "remedial",
+          "ipa": "[rɪˈmɪdɪəl]",
+          "meaning_zh": "補救的；治療的",
+          "pos": "adjective"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The government can't seem to come up with a remedy for the ailing economy.",
+          "zh": "政府似乎想不出任何補救辦法，以挽救低迷經濟。"
+        }
+      ]
+    },
+    "proximity": {
+      "word": "proximity",
+      "ipa": "[prɑkˈsɪmətɪ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "鄰近，接近"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "vicinity",
+          "ipa": "[vəˈsɪnətɪ]",
+          "meaning_zh": "鄰近地區，附近",
+          "pos": "noun"
+        },
+        {
+          "word": "accessibility",
+          "ipa": "[ækˌsɛsəˈbɪlətɪ]",
+          "meaning_zh": "易到達，易接近",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Proximity to the railway terminal made Greenhills a prime residential area.",
+          "zh": "鄰近火車站的優點讓格林希爾變成高級住宅區。"
+        }
+      ]
+    },
+    "liaison": {
+      "word": "liaison",
+      "ipa": "[ˈlieˌzɑn]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "聯絡，聯繫"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "connection",
+          "ipa": "[kəˈnɛkʃən]",
+          "meaning_zh": "聯絡；連接；關聯",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "We'd like you to serve as a liaison between the R&D and production divisions.",
+          "zh": "我們想請你擔任研發部門與生產部門之間的聯絡人。"
+        }
+      ]
+    },
+    "protocol": {
+      "word": "protocol",
+      "ipa": "[ˈprotəˌkɑl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "規範；協議"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "formality",
+          "ipa": "[fɔrˈmælətɪ]",
+          "meaning_zh": "正式手續",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The accounting section set a new protocol for reimbursing expenses.",
+          "zh": "會計部門制定了經費報銷的新規範。"
+        }
+      ]
+    },
+    "conflict": {
+      "word": "conflict",
+      "ipa": "[ˈkɑnflɪkt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "衝突，矛盾"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "clash",
+          "ipa": "[klæʃ]",
+          "meaning_zh": "衝突；牴觸",
+          "pos": "noun"
+        },
+        {
+          "word": "friction",
+          "ipa": "[ˈfrɪkʃən]",
+          "meaning_zh": "摩擦；爭執",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "I have a scheduling conflict this Friday.",
+          "zh": "我這週五有行程撞期。"
+        }
+      ]
+    },
+    "ambience": {
+      "word": "ambience",
+      "ipa": "[ˈæmbrəns]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "氛圍，氣氛"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "atmosphere",
+          "ipa": "[ˈætməsˌfɪr]",
+          "meaning_zh": "氣氛；大氣",
+          "pos": "noun"
+        },
+        {
+          "word": "setting",
+          "ipa": "[ˈsɛtɪŋ]",
+          "meaning_zh": "環境；設定",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The restaurant is well-known for its relaxed ambience and splendid food.",
+          "zh": "這間餐廳以輕鬆的氛圍與美食聞名。"
+        }
+      ]
+    },
+    "allure": {
+      "word": "allure",
+      "ipa": "[əˈlʊr]",
+      "class_type": [
+        {
+          "pos": "noun / verb",
+          "meaning_zh": "名 誘惑；吸引 / 動 誘惑"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "charm",
+          "ipa": "[tʃɑrm]",
+          "meaning_zh": "魅力；咒語",
+          "pos": "noun"
+        },
+        {
+          "word": "temptation",
+          "ipa": "[tɛmpˈteʃən]",
+          "meaning_zh": "引誘，誘惑",
+          "pos": "noun"
+        },
+        {
+          "word": "lure",
+          "ipa": "[lʊr]",
+          "meaning_zh": "誘惑，魅力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "This booklet is a great introduction to the allure of Florence.",
+          "zh": "這本小冊子將佛羅倫斯介紹的很有魅力。"
+        }
+      ]
+    },
+    "bustle": {
+      "word": "bustle",
+      "ipa": "[ˈbʌsl]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "喧囂；忙亂"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "liveliness",
+          "ipa": "[ˈlaɪvlɪnɪs]",
+          "meaning_zh": "活潑，活力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "hustle and bustle",
+          "meaning_zh": "喧囂"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "Get away from the hustle and bustle of the city with Weekend Resorts.",
+          "zh": "歡迎來到週末度假村，遠離都市的喧囂。"
+        }
+      ]
+    },
+    "disclosure": {
+      "word": "disclosure",
+      "ipa": "[dɪsˈkloʒɚ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "公開，揭發"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "disclose",
+          "ipa": "[dɪsˈkloz]",
+          "meaning_zh": "公開，揭發",
+          "pos": "verb"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Investors are demanding full disclosure of the financial details.",
+          "zh": "投資人要求公開完整的財務細節。"
+        }
+      ]
+    },
+    "momentum": {
+      "word": "momentum",
+      "ipa": "[moˈmɛntəm]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "氣勢；推動力"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "impetus",
+          "ipa": "[ˈɪmpətəs]",
+          "meaning_zh": "推動力；衝力",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [
+        {
+          "phrase": "gain / pick up momentum",
+          "meaning_zh": "增加氣勢"
+        },
+        {
+          "phrase": "lose momentum",
+          "meaning_zh": "失去氣勢"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "The mystery novel loses momentum toward the end.",
+          "zh": "那本懸疑小說到最後草草結尾。"
+        }
+      ]
+    },
+    "leverage": {
+      "word": "leverage",
+      "ipa": "[ˈlɛvərɪdʒ]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "影響力；手段"
+        }
+      ],
+      "related_words": [],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "CFO Roslyn Harper has significant leverage with the board of directors.",
+          "zh": "財務長蘿絲琳．哈普對董事會有著舉足輕重的影響力。"
+        }
+      ]
+    },
+    "preoccupation": {
+      "word": "preoccupation",
+      "ipa": "[priˌɑkjəˈpeʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "全神貫注；專心的事物"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "preoccupied",
+          "ipa": "[priˈɑkjəˌpaɪd]",
+          "meaning_zh": "全神貫注的，入神的",
+          "pos": "adjective"
+        },
+        {
+          "word": "absorption",
+          "ipa": "[əbˈsɔrpʃən]",
+          "meaning_zh": "全神貫注",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "Julius has a preoccupation with languages, studying Arabic, Russian and Chinese daily.",
+          "zh": "朱利斯全神貫注地學習語言，天天讀阿拉伯文、俄文和中文。"
+        }
+      ]
+    },
+    "surplus": {
+      "word": "surplus",
+      "ipa": "[ˈsɝpləs]",
+      "class_type": [
+        {
+          "pos": "noun / adjective",
+          "meaning_zh": "名 剩餘；盈餘 / 形 過剩的"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "excess",
+          "ipa": "[ɪkˈsɛs]",
+          "meaning_zh": "過剩，過度",
+          "pos": "noun"
+        },
+        {
+          "word": "glut",
+          "ipa": "[glʌt]",
+          "meaning_zh": "過度供給",
+          "pos": "noun"
+        },
+        {
+          "word": "oversupply",
+          "ipa": "[ˌovɚsəˈplaɪ]",
+          "meaning_zh": "過度供給",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The farmers had a surplus of grain last year, but this year the supply is low.",
+          "zh": "去年農民還有剩餘的穀物，但今年的產量並不多。"
+        }
+      ]
+    },
+    "outfit": {
+      "word": "outfit",
+      "ipa": "[ˈaʊtˌfɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "全套服裝；全套裝備"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "attire",
+          "ipa": "[əˈtaɪɚ]",
+          "meaning_zh": "服裝，衣著",
+          "pos": "noun"
+        },
+        {
+          "word": "kit",
+          "ipa": "[kɪt]",
+          "meaning_zh": "成套工具",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The electrician had to wear a special outfit when performing his duties.",
+          "zh": "電工在工作時必須穿上特殊的全套服裝。"
+        }
+      ]
+    },
+    "turnout": {
+      "word": "turnout",
+      "ipa": "[ˈtɝnˌaʊt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "出席，到場人數"
+        }
+      ],
+      "related_words": [
+        {
+          "word": "attendance",
+          "ipa": "[əˈtɛndəns]",
+          "meaning_zh": "出席，到場人數",
+          "pos": "noun"
+        }
+      ],
+      "collocations": [],
+      "short_sentences": [
+        {
+          "en": "The convention turnout was remarkably high, with attendees drawn to the exciting product exhibits.",
+          "zh": "會議的到場人數相當踴躍，許多與會者深受精彩的新品展品吸引。"
+        }
+      ]
+    },
+    "oversight": {
+      "word": "oversight",
+      "ipa": "[ˈovɚˌsaɪt]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "疏忽，失察"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "by oversight",
+          "meaning_zh": "不小心"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "A clerical oversight left some important figures off the quarterly report.",
+          "zh": "文書工作的疏忽導致季度報告漏了一些重要數據。"
+        }
+      ]
+    },
+    "discretion": {
+      "word": "discretion",
+      "ipa": "[dɪˈskrɛʃən]",
+      "class_type": [
+        {
+          "pos": "noun",
+          "meaning_zh": "決定權；謹慎"
+        }
+      ],
+      "related_words": [],
+      "collocations": [
+        {
+          "phrase": "at one's discretion",
+          "meaning_zh": "由…斟酌決定"
+        },
+        {
+          "phrase": "with great discretion",
+          "meaning_zh": "極其謹慎"
+        }
+      ],
+      "short_sentences": [
+        {
+          "en": "All decisions are left to the manager's discretion.",
+          "zh": "所有決定全交由經理定奪。"
+        }
+      ]
+    }
+  }
+}
